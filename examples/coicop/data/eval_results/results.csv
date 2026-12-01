@@ -1,0 +1,41 @@
+,method,model,level,weighted_f1,micro_f1
+0,RAG agent,claude-haiku-5.5,1,0.984,0.981
+4,RAG agent,DeepSeek V4.1 Flash 1017,1,0.988,0.983
+8,RAG agent,gemma-4-31b-it,1,0.984,0.976
+12,RAG agent,qwen3.8-flash,1,0.982,0.97
+16,RAG agent,solar-mini-4-5,1,0.978,0.968
+20,Rephrase Retrieve Respond,claude-haiku-5.5,1,0.99,0.986
+24,Rephrase Retrieve Respond,DeepSeek V4.1 Flash 1017,1,0.993,0.991
+28,Rephrase Retrieve Respond,gemma-4-31b-it,1,0.977,0.966
+32,Rephrase Retrieve Respond,qwen3.8-flash,1,0.986,0.984
+36,Rephrase Retrieve Respond,solar-mini-4-5,1,0.973,0.967
+1,RAG agent,claude-haiku-5.5,2,0.968,0.964
+5,RAG agent,DeepSeek V4.1 Flash 1017,2,0.976,0.97
+9,RAG agent,gemma-4-31b-it,2,0.969,0.961
+13,RAG agent,qwen3.8-flash,2,0.966,0.954
+17,RAG agent,solar-mini-4-5,2,0.952,0.942
+21,Rephrase Retrieve Respond,claude-haiku-5.5,2,0.974,0.97
+25,Rephrase Retrieve Respond,DeepSeek V4.1 Flash 1017,2,0.975,0.973
+29,Rephrase Retrieve Respond,gemma-4-31b-it,2,0.96,0.949
+33,Rephrase Retrieve Respond,qwen3.8-flash,2,0.975,0.972
+37,Rephrase Retrieve Respond,solar-mini-4-5,2,0.952,0.945
+2,RAG agent,claude-haiku-5.5,3,0.89,0.883
+6,RAG agent,DeepSeek V4.1 Flash 1017,3,0.907,0.902
+10,RAG agent,gemma-4-31b-it,3,0.894,0.887
+14,RAG agent,qwen3.8-flash,3,0.892,0.882
+18,RAG agent,solar-mini-4-5,3,0.845,0.827
+22,Rephrase Retrieve Respond,claude-haiku-5.5,3,0.878,0.872
+26,Rephrase Retrieve Respond,DeepSeek V4.1 Flash 1017,3,0.871,0.867
+30,Rephrase Retrieve Respond,gemma-4-31b-it,3,0.864,0.847
+34,Rephrase Retrieve Respond,qwen3.8-flash,3,0.878,0.874
+38,Rephrase Retrieve Respond,solar-mini-4-5,3,0.818,0.8
+3,RAG agent,claude-haiku-5.5,4,0.854,0.838
+7,RAG agent,DeepSeek V4.1 Flash 1017,4,0.864,0.852
+11,RAG agent,gemma-4-31b-it,4,0.827,0.813
+15,RAG agent,qwen3.8-flash,4,0.849,0.832
+19,RAG agent,solar-mini-4-5,4,0.734,0.707
+23,Rephrase Retrieve Respond,claude-haiku-5.5,4,0.788,0.793
+27,Rephrase Retrieve Respond,DeepSeek V4.1 Flash 1017,4,0.779,0.783
+31,Rephrase Retrieve Respond,gemma-4-31b-it,4,0.749,0.746
+35,Rephrase Retrieve Respond,qwen3.8-flash,4,0.797,0.796
+39,Rephrase Retrieve Respond,solar-mini-4-5,4,0.673,0.671

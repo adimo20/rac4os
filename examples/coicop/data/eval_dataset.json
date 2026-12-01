@@ -1,0 +1,5002 @@
+[
+    {
+        "name": "almaverde bio polpa di mela 100 g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.8.3"
+    },
+    {
+        "name": "trancio di coppa di suino",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "9 lives chardonnay",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "vellutata di piselli italia 180g",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "carrefour bio mini corn cakes",
+        "category": "organic products",
+        "code": "01.1.1.4"
+    },
+    {
+        "name": "biona peanut butter crunchy 15% off",
+        "category": "organic products",
+        "code": "01.1.8.4"
+    },
+    {
+        "name": "pesche nettarine bianche italia cal. aa cat. i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "trippa fresca di bovino adulto",
+        "category": "carne bovina",
+        "code": "01.1.2.4"
+    },
+    {
+        "name": "grace coconut water smooth",
+        "category": "water",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "mele golden italia cal. 70/75 cat. i vassoio 650g melinda",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "conad percorso qualita radicchio verde tagliato 150 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "sapori & dintorni conad prosciutto di parma dop stagionatura minima 24 mesi 0.100 kg",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "moo choccy rocks raisins",
+        "category": "organic products",
+        "code": "01.1.8.5"
+    },
+    {
+        "name": "chateau la tuilerie du puy",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "destination hot choc powder 46%",
+        "category": "organic products",
+        "code": "01.1.8.5"
+    },
+    {
+        "name": "conad percorso qualita mele golden delicious italia cal. 70/75 1500 g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "amadori salsicce di pollo, tacchino e suino 0,650 kg",
+        "category": "carne confezionata",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "gran castello red 2l",
+        "category": "wine cellar | wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "coscio di agnello con carre",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "rauch bravo arancia rossa (red orange) 2ltr",
+        "category": "drinks | smoothies & juice drinks | long life juice",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "te verde aromatizzato lampone e frutto della passione 20 filtri",
+        "category": "caffè, tea e zucchero | tea e infusi",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "kiwi zespri sungold 500g.it.i cat.",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "plenish  organic soya unsweetened drink only EUR2.99",
+        "category": "organic products",
+        "code": "01.1.4.4"
+    },
+    {
+        "name": "pfanner green apple juice 2l",
+        "category": "beverages | juices & ice-teas",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "luigi bianchi carenzo sciac & tra ormanesco doc 750 ml",
+        "category": "acqua, bevande, alcolici | vini",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "lemonsoda la limonata 330 ml",
+        "category": "acqua, bevande, alcolici | bevande analcoliche",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "golfera il golfetta",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "chateau roquefort bordeaux sauvignon",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "food for all artigiano del bio mix semi tostati",
+        "category": "organic products",
+        "code": "01.1.9.4"
+    },
+    {
+        "name": "costolette di agnello",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "hamburger di vitello",
+        "category": "carne bovina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "santal (ab) coconut water",
+        "category": "juices",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "conad verso natura bio pesche gialle bio cal. b 0,750 kg",
+        "category": "ortofrutta frutta e verdure biologiche",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "tagliata di petto di pollo 400 g allevato senza uso di antibiotici percorso qualita conad",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "bistecca di vitello",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "san giuliano l'originale olio extra vergine di oliva",
+        "category": "olio e conserve | olio",
+        "code": "01.1.5.1"
+    },
+    {
+        "name": "conad freschi & soffici prosciutto crudo stagionato 60 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "simmenthal 2 x 215 g",
+        "category": "scatolame carne in gelatina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "sud primitivo di manduria dop",
+        "category": "acqua, bevande, alcolici | vini",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "aureli organic carrot juice",
+        "category": "organic drinks",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "vellutata di piselli e zucchine con ricotta bonta di stagione gr 350",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "patate viola 500g italia i cat",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.5"
+    },
+    {
+        "name": "prosc.cotto a.qualita'fr&conv.conad",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "salsiccia -50% grassi amadori g.320",
+        "category": "carne altre specie",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "budweiser budweiser bottle 330ml",
+        "category": "beer & cider",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "rio d'oro fruchtsaft 2 l, apfel-kirsch",
+        "category": "saft & nektar",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "agnello spalla intera .",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "semi di zucca decorticati 150g verso natura bio",
+        "category": "ortofrutta frutta e verdure biologiche",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "percorsi di gusto primia nettare di frutti di bosco",
+        "category": "acqua, bevande, alcolici | succhi di frutta",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "health&heather organic imperial matcha green tea 40 grms",
+        "category": "tea",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "filetto di petto di pollo",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "spritz party",
+        "category": "vini, birra e liquori | liquori",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "hell zero energy drink 250ml",
+        "category": "soft drinks",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "prosciutto cotto gran biscotto rovagnati",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "carrefour extra tuna fillets in olive oil  200g",
+        "category": "tins cans & packets",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "biona organic tempeth",
+        "category": "organic products",
+        "code": "01.1.7.9"
+    },
+    {
+        "name": "aia viennese cotoletta di filetti di pollo 0,300 kg",
+        "category": "carne avicunicola",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "heineken silver beer can",
+        "category": "beer",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "colfiorito lenticchie rosse decorticate 400 g",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.7.6"
+    },
+    {
+        "name": "milsani kaffeesahne 200 g",
+        "category": "milchprodukte",
+        "code": "01.1.4.3"
+    },
+    {
+        "name": "cuori di sedano 500g cpq it.i cat",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "stella artois 25cl bottle",
+        "category": "beverages | beer & cider",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "conad percorso qualita limoni femminello italia calibro 5 0,500 kg",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "f&v mango tommy atkins brasile al pz",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "ricossa nebbiolo d'alba rose brut doc 750 ml",
+        "category": "acqua, bevande, alcolici | spumanti e champagne",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "macinato per ragu di bovino adulto al kg",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "red zinfandel",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "prosciutto cotto per toast conad",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "fratelli beretta fresca salumeria salame milano 100 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "yellow tail merlot 75cl",
+        "category": "drinks | wine | red wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "mix uva vaschetta",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "heath & heather green tea with manuka 40 grms",
+        "category": "tea",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "citterio sofficette pancetta arrotolata 80 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "rocchetta brioblu larossa sparkling 1.5ltr single",
+        "category": "drinks | water | water - sparkling",
+        "code": "01.2.5.0"
+    },
+    {
+        "name": "pesche percoche italia cal. a cat. i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "costasera amarone classico docg",
+        "category": "vini, birra e liquori | vini",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "albicocche cat.i cal.40+ orig.ita",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "prosecco margherita  extra dry 750ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "pancetta affumicata salumificio trentino",
+        "category": "formaggi e salumi salumi stagionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "carapelli il nobile olio extra vergine di oliva 1 lt",
+        "category": "olio e conserve | olio",
+        "code": "01.1.5.1"
+    },
+    {
+        "name": "safari peach juice",
+        "category": "juices",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "zucche verdi(delica) orig.italia",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "rio d'oro(r) orangensaft 1 l",
+        "category": "saft & nektar",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "ciliegia bigarroux it i 24/26 gr500",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "ciliege cal.28+ cile 3x4 i cat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "carcassa di pollo",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "bietola costa fina italia i categoria",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "l'or espresso decaffeinato ristretto 52 gr",
+        "category": "zucchero, caffe', te', infusi | caffe'",
+        "code": "01.2.2.0"
+    },
+    {
+        "name": "cavolo cappuccio orig.italia",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "mont valentino 2021 merlot",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "pera con varieta' williams",
+        "category": "acqua, bibite e succhi | succhi",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "3 leaves corned beef light 340 grms",
+        "category": "tins cans & packets",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "cuore carciofo 4pz cpq 300g ita ict",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "cavolo cappuccio tondi bianchi cat. i",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "the balvenie single malt whisky 17 year old double wood",
+        "category": "alcohol",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "healty people energy apple-ginger-lemon",
+        "category": "juices",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "castello del poggio del poggio moscato d' asti",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "conad mix & gusta pomodoro datterino noci grana padana dop crostini 145 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "aglio bianco umbria 200g. it.i cat.",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.7"
+    },
+    {
+        "name": "fratelli beretta il cotto cubetti 120 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "conad cpq ananas ct i al kg",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "conad percorso qualita funghi champignon bianco italia cal. fiorone 500 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.4"
+    },
+    {
+        "name": "pfanner lemon lychee juice 500 ml",
+        "category": "juices & smoothies",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "mayor tomato pulp 35c off 3x400g",
+        "category": "tins cans & packets",
+        "code": "01.1.9.3"
+    },
+    {
+        "name": "patate novelle iodi kg. 1,5 italia",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.5"
+    },
+    {
+        "name": "petto di pollo a fette 0,400 kg percorso qualita conad",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "step sugar free pineapple & coconut + vitamins 10gr",
+        "category": "drinks | squashes | fruit & milk squashes",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "la canva barbera d'asto docg 750 ml",
+        "category": "acqua, bevande, alcolici | vini",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "conad noci jumbo provenienza california 500 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.8"
+    },
+    {
+        "name": "albicocche cat.i cal.50-60 orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "acqua panna still water 1.5ltr",
+        "category": "bottled water",
+        "code": "01.2.5.0"
+    },
+    {
+        "name": "suinetto in parti",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "mele gala italia cal.70/75 0,600 kg verso natura conad",
+        "category": "ortofrutta frutta e verdure biologiche",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "broccoletto baresano gr 500 ita",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "arachidi jumbo tostate e salate 200 g conad",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "pjazza regina valetta rose 750 ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "semplicemente frutta pesca essiccata 10 g",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.6.7"
+    },
+    {
+        "name": "more 125g conad p.q. 3x4 i cat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.4"
+    },
+    {
+        "name": "eagle creek zinfandel rose 750ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "aia aequilibrium fior di mediterraneo petto di tacchino con erbette provenzali 120 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "conad percorso qualita carote julienne 200 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "conad verso natura bio farro perlato biologico 300 g",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.1.1"
+    },
+    {
+        "name": "bresaola tagliere delle tradizioni",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "percorso qualita uva red globe italia cat. i conad",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "fegato a fette di vitello",
+        "category": "carne bovina",
+        "code": "01.1.2.4"
+    },
+    {
+        "name": "melanzane tonde viola italia i categoria",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "tequila 35deg 700ml la revancha",
+        "category": "tequila & rum",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "carrefour bio basil sauce",
+        "category": "organic products",
+        "code": "01.1.9.3"
+    },
+    {
+        "name": "ciliege c.24/26 grecia 500g i cat.",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "conad percorso qualita cipolla dorata italia cal. 50/70 0,800 kg",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.4"
+    },
+    {
+        "name": "pere abate cat. i cal. 65/70",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "ossa con carne di suino tkw",
+        "category": "carne suina",
+        "code": "01.1.2.4"
+    },
+    {
+        "name": "gimoka caffe espresso cremoso 275 gr",
+        "category": "zucchero, caffe', te', infusi | caffe'",
+        "code": "01.2.2.0"
+    },
+    {
+        "name": "conad mandorle sgusciate 250 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.8"
+    },
+    {
+        "name": "peperoni gialli italia cal. 80/110 cat. i",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "garganega muller thurgau igt",
+        "category": "vini, birra e liquori | vini",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "arance tarocco italia cal. 5/7 1 kg verso natura bio conad",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "stemmari 2019 passiata  750ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "o'hara's irish red traditional ale birra rossa 500 ml",
+        "category": "acqua, bevande, alcolici | birra",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "porto porto ruby",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "fettine scelte vitello  cpq",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "g.r.salsiccia picc. stag. s/v",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "mirtilli rossi gr 200 la montanara",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.4"
+    },
+    {
+        "name": "salsiccia casareccia dolce salpi",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "albicocche cal.35+ kg.1 italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "sant'anna still water  x1 2ltr",
+        "category": "drinks | water | water - still",
+        "code": "01.2.5.0"
+    },
+    {
+        "name": "rauch yippy apple juice",
+        "category": "juices",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "prosciutto cotto san giovanni capitelli",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "7up zero bottle",
+        "category": "soft drinks",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "san valentino rose .75l",
+        "category": "wine cellar | wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "lurpak spread salted 56c off",
+        "category": "spreads",
+        "code": "01.1.5.2"
+    },
+    {
+        "name": "banane ecuador cat. l",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "nestle coffee mate original 180g",
+        "category": "coffee",
+        "code": "01.2.2.0"
+    },
+    {
+        "name": "mayor butter bean save EUR0.08c 435 grms",
+        "category": "tins cans & packets",
+        "code": "01.1.7.9"
+    },
+    {
+        "name": "pomodori datterino italia i cat.",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "succo arancia",
+        "category": "acqua, bibite e succhi | succhi",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "cicorino misto 300g italia i cat",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "capocollo dolce madeo s.v.",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "pere conference 70/75 italia i categoria",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "carne di bovino in gelatina 3 x 140 g conad",
+        "category": "scatolame carne in gelatina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "salsiccia di tacchino e di pollo conad",
+        "category": "carne confezionata",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "carrefour lemon tea",
+        "category": "iced tea",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "fratelli beretta guanciale a cubetti 100 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "tagliata di bovino adulto con guarnizione di rosmarino",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "douglas green sauvignon blanc 750 ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "cumbres de gredos vino trinto brik",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "sainsbury's nas ginger beer 2ltr",
+        "category": "drinks | beers & ciders | beers & lagers",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "pomodoro ciliegino italia 0,500 kg verso natura conad",
+        "category": "ortofrutta frutta e verdure biologiche",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "ortopronto mista piu finocchi 200 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "conad verso natura bio insalata classica biologica 150 g",
+        "category": "ortofrutta frutta e verdure biologiche",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "conad noci jumbo cile 500 g",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.6.8"
+    },
+    {
+        "name": "sapori & idee conad percorso qualita pomodoro datterino giallo grappolo italia cat. \"i\" 200 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "petto di pollo a fette .",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "petto di tacchino a fette sottili al kg take awai",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "prosecco millesimato doc",
+        "category": "vini, birra e liquori | spumanti e champagne",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "noberasco frutta selezionata zenzero 250 g",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "grolsch 33cl",
+        "category": "drinks | beers & ciders | beers & lagers",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "madama oliva frutto del mediterraneo olive verdi dolci giganti 250 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.9"
+    },
+    {
+        "name": "conad cotechino 500 g",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "dimmidisi le zuppe fresche vellutata di asparagi 620 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "\"funghi secchi spec\"\"re porcino\"\"100g\"",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.7.7"
+    },
+    {
+        "name": "extra blond birra chiara 330 ml",
+        "category": "acqua, bevande, alcolici | birra",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "soyavit bio tofu herbal",
+        "category": "organic products",
+        "code": "01.1.7.9"
+    },
+    {
+        "name": "conad rape rosse cotte a vapore 500 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "susina di dro d.o.p 28+ cs.500g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "bonduelle carta delle insalate ricetta deliziosa 90 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "coniglio mezzo senza testa .",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "avena italiana senza zuccheri",
+        "category": "latticini | latte, uova e burro",
+        "code": "01.1.4.4"
+    },
+    {
+        "name": "lavazza rossa tins 250gr",
+        "category": "food cupboard groceries | coffee | coffee beans, ground, instant & speciality coffee",
+        "code": "01.2.2.0"
+    },
+    {
+        "name": "piselli freschi vs.500g italia icat",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.3"
+    },
+    {
+        "name": "conad percorso qualita patate per tutti gli usi vivaldi italia cal. 45/75 2,0 kg",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.5"
+    },
+    {
+        "name": "conad tagliata di petti di pollo 350 g",
+        "category": "carne confezionata",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "melanzane striate 850g (vassoio)",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "bietolina costa rossa umbria it.ict",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "conad verso natura bio semi di girasole biologici 150 g",
+        "category": "ortofrutta frutta e verdure biologiche",
+        "code": "01.1.9.4"
+    },
+    {
+        "name": "papaya golden brasile s&i gr 380  categoria i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "mix uva orig.varia",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "banane conad p.q.pr.",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "orange",
+        "category": "acqua, bibite e succhi | bibite",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "twinings te english breakfast classico 50 filtri",
+        "category": "infusi",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "mele fuji cat.i cal.85-90 orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "conad freschi & convenienti salame milano 100 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "pere decana italia cal. 70/75 cat. i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "strongbow apple ciders british dry 330 ml",
+        "category": "beer & cider",
+        "code": "02.1.2.2"
+    },
+    {
+        "name": "pesca tabacchiera aa italia i cat.",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "pleomax sherry pepe sherry",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "latt.cappuccia i 150g.ita  rossa",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "koppaberg alcohol free pear cider 50cl",
+        "category": "drinks | beers & ciders | non-alcoholic beers & ciders",
+        "code": "02.1.2.2"
+    },
+    {
+        "name": "costolette di agnello 12/14 kg",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "gusto limone",
+        "category": "acqua, bibite e succhi | bibite",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "frisian flag creamy evaporated milk 170g",
+        "category": "tins cans & packets",
+        "code": "01.1.4.3"
+    },
+    {
+        "name": "caol ila islay single malt scotch whisky 12 years",
+        "category": "acqua, bevande, alcolici | liquori",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "pesche bianche aa cpq i cat.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "countre chocolate milk 0.5l",
+        "category": "beverages | hot chocolate & flavoured millk",
+        "code": "01.1.4.7"
+    },
+    {
+        "name": "noberasco viva la pera 120 g",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.6.7"
+    },
+    {
+        "name": "costine spuntature di suino",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "limoni primofiore rt 500g sp i cat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "bollito  di bovino adulto \"locale\"",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "melinda mousse 100% mela golden 100 g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.8.3"
+    },
+    {
+        "name": "conad percorso qualita uva da tavola italia italia 2000 g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "petto di pollo a fette formato convenienza",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "macinato di suino scelto",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "mortadella bologna igp con pistacchio casa modena",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "salsiccia di suino prod.propria",
+        "category": "carne suina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "salsiccia macinata \"battisti\"",
+        "category": "carne suina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "conad noci sgusciate california 170 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.8"
+    },
+    {
+        "name": "dimmidisi le zuppe fresche pasta e fagioli 620 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "lurpak spreadble unsalted 250 grms",
+        "category": "milk, butter & eggs",
+        "code": "01.1.5.2"
+    },
+    {
+        "name": "bresaola della valtellina i.g.p. 100 g sapori & dintorni conad",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "rio mare tuna with lemon 3+1 80g",
+        "category": "tins cans & packets",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "gran castello white 75cl",
+        "category": "wine cellar | wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "cocomere crimson orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "lauretana mineral natural sparkling water",
+        "category": "water",
+        "code": "01.2.5.0"
+    },
+    {
+        "name": "madama oliva frutto d'italia olive verdi bella di cerignola 480 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.9"
+    },
+    {
+        "name": "uva nera cpq.or.italia i cat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "f&v broccoletti ct i al kg",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "brescia le pronte in tavola le filissime cicorino & porro 150 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "uva bianca s/semi 500g sud africa",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "cavolfiore cpq orig.italia",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "albicocche 35/45 750g t.sab.it.ict",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "albicocche 600g valfrutta it.icat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "foster clark orange powder 30g",
+        "category": "beverages | juices & ice-teas",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "fabiano valpolicella storica 2019",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "mele cripps pink lady 75/80 it.icat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "salsiccia di suino s/finocchio al kg",
+        "category": "carne suina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "\"vellutata pomodoro\"\"mutti\"\" 550g.\"",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "percorso qualita macinato di vitello conad",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "ron barcelo' cream rum 700 ml",
+        "category": "spirits",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "banfi mandrielle sangiovese",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "sainsbury's chateau tanunda chard 75cl",
+        "category": "drinks | wine | red wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "spinaci orig.italia",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "latte alta digeribilita scremato zero grassi",
+        "category": "latticini | latte, uova e burro",
+        "code": "01.1.4.2"
+    },
+    {
+        "name": "arista di suino a fette",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "stowford mixed berries 4 x 440ml",
+        "category": "beverages | beer & cider",
+        "code": "02.1.2.2"
+    },
+    {
+        "name": "the classic collection rossini syrah rose 750 ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "carne di vitello fracosta con osso",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "maynards fine porto ruby",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "tuborg birra chiara",
+        "category": "acqua, bevande, alcolici | birra",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "amaroy entkoffeiniert 500g",
+        "category": "kaffee",
+        "code": "01.2.2.0"
+    },
+    {
+        "name": "the berry company superberries purple juice drink 1 ltr",
+        "category": "juices & smoothies",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "pesca noce gialla i a ita cpq",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "fatina snack frutta secca tostata al naturale anacardi 150 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "dimmidisi il burger fresco con quinoa e zucchine grigliate 2 x 100 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "borges extra light olive oil 750ml",
+        "category": "groceries | oil & vinegar",
+        "code": "01.1.5.1"
+    },
+    {
+        "name": "ty-phoo gold tea  80 pcs.",
+        "category": "tea",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "ananas gialla percorso qualita conad",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "copura coconut oil organic extra virgin",
+        "category": "organic products",
+        "code": "01.1.5.1"
+    },
+    {
+        "name": "cyprina exotic juice 1l",
+        "category": "beverages | juices & ice-teas",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "bonduelle stuzzichiamo? crema ai carciofi 150 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.9"
+    },
+    {
+        "name": "mirtilli italia cat. i vaschetta 300g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.4"
+    },
+    {
+        "name": "sol beer + ice bucket free 8x 330ml",
+        "category": "beer & cider",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "ribolla gialla friuli doc",
+        "category": "vini, birra e liquori | vini",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "petto di pollo naturissimo fiorucci",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "mortadella bologna igp esselusso veroni",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "sprite bottle 5+1",
+        "category": "soft drinks",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "john west tuna chunks in sunflower oil 145 grms",
+        "category": "tins cans & packets",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "prugne fiocco",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "negroni negronetto 75 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "sapori & dintorni conad cipolla rossa di tropea calabria igp italia 500 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.4"
+    },
+    {
+        "name": "percorso qualita banane costarica cat. i conad",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "conad percorso qualita petto di pollo circa 400 g",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "funghi porcini secchi gr 10 pellino",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.7.7"
+    },
+    {
+        "name": "kiwi zespri sungold 125/135 italia i categoria",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "ammasso rosso sicilia",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "coca cola zero zuccheri and zero caffeina",
+        "category": "soft drinks",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "f&v pomodoro datterino ct i al kg",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "bottega bottega prosecco rose' 75cl",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "pesca bianca saturnia cat.i cal.aa orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "lombatine di vitello percorso qualita conad",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "noberasco EUR 0,99 arachidi cotte al forno 100 g",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "hardys vr chardonnay",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "cicoria pronta bst.250g italia i ct",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "panna acqua naturale 750 ml",
+        "category": "acqua, bevande, alcolici | acqua",
+        "code": "01.2.5.0"
+    },
+    {
+        "name": "birra blanche 7 luppoli",
+        "category": "vini, birra e liquori | birra",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "latte accadi' senza lattosio",
+        "category": "latticini | latte, uova e burro",
+        "code": "01.1.4.1"
+    },
+    {
+        "name": "casa de campo chile 2018 premium cabernet sauvignon",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "4 salsicce cinghiale/suino viani",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "moo free premium original rice milk bar",
+        "category": "organic products",
+        "code": "01.1.4.4"
+    },
+    {
+        "name": "dilmoor alcool puro extra fino 2 lt",
+        "category": "acqua, bevande, alcolici | liquori",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "bistec.fracosta c/o vitello cpq",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "salamella ariccina cioli affumicato",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "rauch ice tea peach 1 ltr",
+        "category": "soft drinks",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "lurisia sparkling water glass",
+        "category": "water",
+        "code": "01.2.5.0"
+    },
+    {
+        "name": "\"gold.\"\"i\"\"80-85 ita igp s&d.vs.0,90kg\"",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "braciola collo suino s/osso cpq",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "mandorla pinot grigio  x",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "fratelli beretta il guanciale stick 2 x 60 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "nocciolino",
+        "category": "caffè, tea e zucchero | caffè e solubili",
+        "code": "01.2.2.0"
+    },
+    {
+        "name": "san benedetto ice tea peach zero 1.5ltr",
+        "category": "drinks | ice tea | ice tea",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "meloni gialli 7/8 frutti ita.icat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "arance valencia kg1,5 conad p.q.",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "banane or.africa 700g fasciate i ct",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "corata di agnello",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.4"
+    },
+    {
+        "name": "prosciutto crudo take away",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "clementine foglia 2/3 calabria it.i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "bolero instant drink red sangria",
+        "category": "drinks | squashes | fruit & milk squashes",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "rum galleon white spirit 38deg 70cl noi&voi",
+        "category": "tequila & rum",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "conad percorso qualita filetto di suino a fette circa 300 g",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "peroni stile capri birra chiara",
+        "category": "acqua, bevande, alcolici | birra",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "pesche gialle b cest.kg.1 it.i cat.",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "asparagi coltivati gr 500 italia i categoria",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "asparagi colt.420g peru'v/aerea ict",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "cotto cubetti 2 x 100 g conad",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "succo essential multivitaminico",
+        "category": "acqua, bibite e succhi | succhi",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "camomilla con melatonina 14 filtri",
+        "category": "caffè, tea e zucchero | tea e infusi",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "primia camomilla solubile con melatonina",
+        "category": "zucchero, caffe', te', infusi | te' e infusi",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "percorso qualita banane cat. i conad costa rica",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "banane colombia cat. i f.lli orsero",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "bonduelle sweet corn & olives  x2 300g",
+        "category": "tins cans & packets",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "patate piccoli ortolani francia cl45/75",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.5"
+    },
+    {
+        "name": "zironda amarone della valpolicella",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "fatina fitness mix snack ideale per lo sport 150 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "derby zero zuccheri aggiunti multifrutti 330 ml",
+        "category": "acqua, bevande, alcolici | succhi di frutta",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "nocciole in granella 30 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "pasqua lettere chardonnay trevenezie igt 75cl",
+        "category": "drinks | wine | white wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "conad percorso qualita pere william bianche argentina cal. 65/70 cat. i 650g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "susina nera cat.i cal.a orig.sud africa",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "bonduelle french beans 400 grms",
+        "category": "tins cans & packets",
+        "code": "01.1.7.9"
+    },
+    {
+        "name": "conad percorso qualita mele pinova italia cal. 70/75 1500 g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "percorso qualita bocconcini di suino conad",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "conad percorso qualita arance navelina italia calibro 9 3 kg",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "noberasco EUR 0,99 misto piccante 100 g",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "conad piacersi cranberries, prugne, mandorle e nocciole 40 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "carne di vitello fettine di coscio",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "beavertown stone buenaveza salt n lime lager",
+        "category": "beer",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "conad piacersi noci pecan, mandorle e uva di corinto 40 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "lachryma vitis white 75cl carton",
+        "category": "wine cellar | wine  ",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "sunsweet prugne california premium denocciolate 250 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.7"
+    },
+    {
+        "name": "starbucks white mocha x12cap",
+        "category": "beverages | coffee & tea",
+        "code": "01.2.4.0"
+    },
+    {
+        "name": "selenella la carota 0,600 kg",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.4"
+    },
+    {
+        "name": "mirinda 1.5 ltr single",
+        "category": "drinks | soft drinks | soft drinks",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "bonduelle carta delle insalate ricetta olive 140 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "saquella italla espresso gran creama 500 g",
+        "category": "coffee",
+        "code": "01.2.2.0"
+    },
+    {
+        "name": "albicocche cal.35+ kg.1 ita.i cat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "coldpress valencia orange",
+        "category": "juices",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "sainsbury's house pinot grigio blush 75cl",
+        "category": "drinks | wine | rose wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "dalla torre la montanara burro di centrifuga",
+        "category": "latte, yogurt, burro, uova | latticini e burro",
+        "code": "01.1.5.2"
+    },
+    {
+        "name": "aquavitamin arancia",
+        "category": "acqua, bibite e succhi | bibite",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "aia wudy classico 2 x 250 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "yoga pear juice  1 ltr",
+        "category": "juices & smoothies",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "pere abate cat.i cal.70-75 orig.sud africva",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "coca cola zero 1,32 lt",
+        "category": "acqua, bevande, alcolici | bevande analcoliche",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "\"mele ambrosia\"\"i\"\" 75-80 ita vs.800g\"",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "nettarine b.piatte  i a ita 600g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "quargentan rosso",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "mandarini cat i cal 1-1xx orig.sud africa",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "colfiorito orzo perlato 400 g",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.1.1"
+    },
+    {
+        "name": "spuntatura /doppia bovino adulto .",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "fini il cotechino 500 g",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "spinaci umbria or.italia icat.",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "pera dolce di natura",
+        "category": "acqua, bibite e succhi | succhi",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "melanzane al forno tura 200g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "san miguel birra chiara 1 lt",
+        "category": "acqua, bevande, alcolici | birra",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "okf coco natural coconut drink 1.5 ltr",
+        "category": "bottled water",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "conad cotolette con pollo e spinaci 220 g",
+        "category": "carne confezionata",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "fettine scelte vitellina",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "quargentan red wine 1ltr",
+        "category": "drinks | wine | red wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "karlsberg helles 0,5 l",
+        "category": "bier",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "cubetti di guanciale beretta",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "bresaola punta d'anca take away",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "corte al passo primitivo puglia 2022",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "doppione bovino adulto .",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "mele evelina 80-85 ita vs.900g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "\"funghi secchi spec\"\"re porcino\"\"50g\"",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.7.7"
+    },
+    {
+        "name": "percorso qualita arance valencia sudafrica cal. 6 cat. i conad",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "braciole di coppa c/osso di suino al kg",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "il montu' grappa di bonarda oltrepo pavese",
+        "category": "acqua, bevande, alcolici | liquori",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "peter & peter riesling mosel trocken 750 ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "cicoria catalogna italia cat. i",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "primia the deteinato alla pesca",
+        "category": "acqua, bevande, alcolici | bevande analcoliche",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "conad freschi & soffici bresaola della valtellina i.g.p. 60 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "arrosto di suino coscia",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "conad verso natura veg passato di verdure 620 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "confezione mista agnello sardo igp",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "zucchine scure italia cal. 14/21 cat. i",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "cuori di cavolo nero ita  200g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "cicoria cimata italia cat. i",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "petto di pollo a fette sottili",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "salame milano galbani",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "pomodoro costoluto verde italia cal. 57/67 cat. i",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "chef crema di latte 250 ml",
+        "category": "latte, yogurt, burro, uova | latticini e burro",
+        "code": "01.1.4.3"
+    },
+    {
+        "name": "zucca a cubetti ita vs.400g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "polmone e milza crudi bovino adulto",
+        "category": "carne bovina",
+        "code": "01.1.2.4"
+    },
+    {
+        "name": "select i legumi lenticchie mignon 400 g",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.7.6"
+    },
+    {
+        "name": "pancetta fresca di suino senza cotenna",
+        "category": "carne suina",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "fatina beauty mix snack bellezza e benessere 150 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "fegato di vitello a fette cfx4 alip",
+        "category": "carne bovina",
+        "code": "01.1.2.4"
+    },
+    {
+        "name": "succo e polpa di pera",
+        "category": "acqua, bibite e succhi | succhi",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "capretto intero",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "conad verso natura bio mix per insalata biologico 150 g",
+        "category": "ortofrutta frutta e verdure biologiche",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "pesche gialle cal.a italia i cat.",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "arance navel ribera cat.i cal.4 orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "cavolo verza verde italia cat. i",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "madama oliva frutto d'italia olive verdi denocciolate nocellara etnea 200 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.9"
+    },
+    {
+        "name": "simmenthal carne mediterranea gr.135x2",
+        "category": "scatolame carne in gelatina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "carrefour lattina limonata",
+        "category": "soft drinks",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "trippa bov.tagliata conf.atmx4 alip",
+        "category": "carne bovina",
+        "code": "01.1.2.4"
+    },
+    {
+        "name": "pesche percoche italia cal. aa cat. i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "arrosto di bovino adulto \"locale\"",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "lattuga gentilina cat.i cal.150 orig.italia",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "john west boneless sardines in olive oil 95 grms",
+        "category": "tins cans & packets",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "entrecote senza osso bovino adulto",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "salsiccia cinghiale norcia lanzi",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "albicocche rubysole gr 500 italia i categoria",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "carne di vitello girello",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "pesche bianche italia cal. aa cat. i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "limoni igp italia i cat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "funghi porcini essicati vasch.50 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.7"
+    },
+    {
+        "name": "pesche bianche spagna aa i cat.",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "evian mineral water glass bottle",
+        "category": "water",
+        "code": "01.2.5.0"
+    },
+    {
+        "name": "fettine sottile di posteriore di vitello",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "martini rossini strawberry",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "san paolo red 75cl",
+        "category": "drinks | wine | red wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "sapori & idee conad percorso qualita pomodoro costoluto italia cat. \"i\" 400 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "mirtilli cat. i vaschetta 125g conad spagna",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.4"
+    },
+    {
+        "name": "pomodoro rosso a grappolo italia cat. i",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "anacardi sgusciati tostati senza sale gr 150 fatina",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "peperoni misti italia cal. 70/90 cat. i",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "bocconcini panati di pollo 300 g conad",
+        "category": "carne confezionata",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "conad anacardi tostati e salati 200 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "coca cola can 330ml",
+        "category": "drinks | soft drinks | soft drinks",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "cafe chic instant coffee 20% off 100g",
+        "category": "coffee",
+        "code": "01.2.2.0"
+    },
+    {
+        "name": "pancetta cub.dolce beretta gr.75 x2",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "arachidi salate tostate gemme bonta",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "somerdale pure british butter salted",
+        "category": "spreads",
+        "code": "01.1.5.2"
+    },
+    {
+        "name": "aquav. kiw/apple/melog.pet 40cl",
+        "category": "drinks | water | water - flavoured ",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "galbani galbanella la mortadella 430 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "mortadella tagliere d/tradizioni",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "conad percorso qualita mele royal gala italia cal. 70/75 1500 g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "salamella ariccina cioli piccante",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "gallina a busto confezione",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "ciliege duroni cal 30+ gr 400 italia i categoria",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "biona organic red kidney beans",
+        "category": "organic products",
+        "code": "01.1.7.9"
+    },
+    {
+        "name": "fratelli beretta salamini tartufo 85 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "anacardi tostati 40 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "foster clark's pineapple drink  20g",
+        "category": "juices & smoothies",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "sapori & dintorni conad spianata piccante 0.90 kg",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "conad percorso qualita finocchi italia cal. 80-100 650g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.4"
+    },
+    {
+        "name": "conad kebab di pollo 350 g",
+        "category": "carne confezionata",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "conad verso natura bio petto di pollo a fette sottili biologico circa 300 g",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "nastro azzurro birra chiara 660 ml",
+        "category": "acqua, bevande, alcolici | birra",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "macinato di vitello",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "burro fedelino 250g",
+        "category": "burro & margarina",
+        "code": "01.1.5.2"
+    },
+    {
+        "name": "costa doro grezzo ev olive oil 750ml e1 off",
+        "category": "groceries | oil & vinegar",
+        "code": "01.1.5.1"
+    },
+    {
+        "name": "banane vs.620g bio conad vn.ec.i ct",
+        "category": "ortofrutta frutta e verdure biologiche",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "petto di pollo a fette",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "piselli freschi italia i cat.",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.3"
+    },
+    {
+        "name": "prosciutto cotto alta qualita gelsomino riva",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "pera williams bianca cat.i cal.65-70 orig.sudafrica",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "sterilgarda juice  pear juice",
+        "category": "juices",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "pere kaiser 70/75 vass.gr.750 it.ic",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "conad stinco 650 g",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "conad percorso qualita arance navelina italia calibro 6 1,5 kg",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "pesca ice tea",
+        "category": "acqua, bibite e succhi | bibite",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "sapori & dintorni conad finocchiona igp 110 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "simmenthal 90 g",
+        "category": "scatolame carne in gelatina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "lavazza caffe qualita oro 750 gr",
+        "category": "zucchero, caffe', te', infusi | caffe'",
+        "code": "01.2.2.0"
+    },
+    {
+        "name": "peperone grigliato riverfrut 250g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "3 leaves corned beef light 198g",
+        "category": "tins cans & packets",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "tetley super fruits tea immune peach & orange EUR1 off 20pcs.",
+        "category": "tea",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "/*cetrioli italia i cat.",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "conad percorso qualita lattughino 90 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "trippa cotta bianca gr.500 x 8",
+        "category": "carne bovina",
+        "code": "01.1.2.4"
+    },
+    {
+        "name": "melanzane obl/tonde italia it.ict",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "banane orsero costa rica colombia i categoria",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "percorso qualit filetti di petto di pollo 0,400 kg conad",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "kopparberg premium cider alcohol free pear",
+        "category": "cider",
+        "code": "02.1.2.2"
+    },
+    {
+        "name": "chef panna al tartufo",
+        "category": "latticini | latte, uova e burro",
+        "code": "01.1.4.3"
+    },
+    {
+        "name": "just blackcurrant 1ltr",
+        "category": "drinks | squashes | fruit & milk squashes",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "mele nicoter kanzi italia cal. 75/80 cat. i vassoio 750g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "j&b scotch whisky",
+        "category": "alcohol",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "bonduelle red kidney beans 400g",
+        "category": "tins cans & packets",
+        "code": "01.1.7.9"
+    },
+    {
+        "name": "spinaci cotta vapore tura 250g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "filetto equino a fette atm 250g",
+        "category": "carne altre specie",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "yoga multivitamin juice",
+        "category": "juices",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "salsiccia o salamino di suino martelli(ricetta della rosa)",
+        "category": "carne suina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "bonta di stagione le invernali zuppa di cicoria con patate e ceci 350 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "cicoria lessata la campagnola gr250",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "knorr soup zuppa 5 cereali 109 grms",
+        "category": "tins cans & packets",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "sapori & dintorni conad pere coscia della sicilia italia cal. 45/50 750 g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "simmenthal 3 x 90 g",
+        "category": "scatolame carne in gelatina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "fileni bio bocconcini di petto di pollo bio 0,220 kg",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "teneroni di prosciutto cotto gr.150",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "lonza in trancio di suino",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "carrefour selection te verde nilgiri 15 p",
+        "category": "tea",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "\"lattuga iceberg\"\"i\"\" ita 300g filmata\"",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "banane chiquita ecuador i categoria",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "percorso qualita pesche gialle italia cal. aa cat. i conad",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "bollito di bovino adulto",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "strongbow rose 50cl",
+        "category": "drinks | beers & ciders | cider",
+        "code": "02.1.2.2"
+    },
+    {
+        "name": "malteser's hot chocolate  powder",
+        "category": "hot drinks",
+        "code": "01.2.4.0"
+    },
+    {
+        "name": "j&b whisky 700 ml",
+        "category": "acqua, bevande, alcolici | liquori",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "fettine di fesa bovino adulto",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "cipolle rosse treccia cann italia ii categoria gr 500",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.4"
+    },
+    {
+        "name": "old jamaican ginger beer",
+        "category": "beer",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "girello di vitello",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "capretto intero/in parti al kg",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "pomodori secchi vasch. reitano gr.3",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "go and fun isotonic 500ml",
+        "category": "drinks | energy drinks | energy drinks",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "sacla pizza sauce 350 grms",
+        "category": "tins cans & packets",
+        "code": "01.1.9.3"
+    },
+    {
+        "name": "guanciale  stagionato aromatizzato fumagalli",
+        "category": "formaggi e salumi salumi stagionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "lonza di suino a trancio",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "clementine foglia cal.2/3 spagna ic",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "simmenthal trippa al sugo 420 g",
+        "category": "scatolame carne senza gelatina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "fratelli beretta salamini snack salamini classici & taralli 60 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "zucche(delica) orig.sud africa",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "bio3 camomile tea  25 pcs.",
+        "category": "tea",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "caffe motta dolce gusto arabica x16 120gr",
+        "category": "food cupboard groceries | coffee | coffee sachets & pods",
+        "code": "01.2.2.0"
+    },
+    {
+        "name": "mela fuji mela piu' calibro 75 80 italia i categoria gr 750",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "pere conference italia cal. 65/70 cat. i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "mortadella bologna igp 500 g conad",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "pere abate vass.650g 60/65 ita.i ct",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "fettine di coscia suino",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "finocchio selvatico ita vasch.30gr.",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.4"
+    },
+    {
+        "name": "baccicchetto pinot grigio igt 750 ml",
+        "category": "acqua, bevande, alcolici | vini",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "conad verso natura veg farro e orzo con verdure 200 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "carne di vitello fracosta senza osso",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "dante classico olio di oliva 750 ml",
+        "category": "olio e conserve | olio",
+        "code": "01.1.5.1"
+    },
+    {
+        "name": "coscio d'agnello italiano",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "insalata indivia belga francia  gr 500",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "rio d'oro apfelsaft aus apfelsaftkonzentrat 1 l",
+        "category": "saft & nektar",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "melinda mousse 100% mela e pesca 100 g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.8.3"
+    },
+    {
+        "name": "nestle aero hot chocolate  EUR2.99",
+        "category": "hot drinks",
+        "code": "01.2.4.0"
+    },
+    {
+        "name": "agnello it/it",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "albicocche italia rosse cal. 45 cat. i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "albicocche camp.600g valf.it.i cat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "conad percorso qualita pere williams italia cal. 70/75 0,750 kg",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "sapori & dintorni conad percorso qualita cipolla rossa di tropea calabria igp italia cal. 60-80 500g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.4"
+    },
+    {
+        "name": "conad verso natura bio lenticchie biologiche 300 g",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.7.6"
+    },
+    {
+        "name": "select i legumi lenticchie rosse 400 g",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.7.6"
+    },
+    {
+        "name": "bocconcini di petto di pollo 0,400 kg allevato senza uso di antibiotici percorso qualita conad",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "kafer shiraz australia",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "limoni sorrento igp italia i cat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "conad mix & gusta mozzarella pomodoro datterino crostini 135 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "culatello t.a.sapori&dintorni 90g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "zucchina grigliata riverfrut 250g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "conad percorso qualita sedano bianco spagna cal. medio 500 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "simmenthal 3 x 70 g",
+        "category": "scatolame carne in gelatina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "bietole chiare ita",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "conad carne di bovino in gelatina 6 x 90 g",
+        "category": "scatolame carne in gelatina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "arance tarocco italia cal. 6 cat. i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "ins.iceberg cpq 300g italia icat",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "nesquik",
+        "category": "caffè, tea e zucchero | caffè e solubili",
+        "code": "01.1.8.5"
+    },
+    {
+        "name": "broccoletti del lago umbria it.i ct",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "carne simmenthal gr90x6",
+        "category": "scatolame carne in gelatina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "bolero instant drink pear",
+        "category": "drinks | squashes | fruit & milk squashes",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "the berry juice  blueberry with baobab & grape",
+        "category": "juices",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "ravanelli cono 125g italia i cat.",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.4"
+    },
+    {
+        "name": "conad percorso qualita vitello fettine di spalla",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "amadori tagliata di petto di pollo 0,280 kg",
+        "category": "carne confezionata",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "lamponi vasch.gr.125 italia i cat.",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.4"
+    },
+    {
+        "name": "del campo salsiccia con tacchino e pollo 0,400 kg",
+        "category": "carne confezionata",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "diamante red kidney beans 390 g",
+        "category": "tins cans & packets",
+        "code": "01.1.7.9"
+    },
+    {
+        "name": "f&v lattuga romana it ct ii cl 150 al pz",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "albicocche s&i 45/50 500g ita.icat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "cinzano prosecco dry",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "pistacchi in granella 15 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "pesca gialla cat.i cal.a orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "magic rock brewing cannonball india pale ale",
+        "category": "beer",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "fragole candonga t.qual.500g it.ict",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.4"
+    },
+    {
+        "name": "foot of africa chenin blanc 750 ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "conad percorso qualita patate ideali per fritture vivaldi italia cal. 45/75 1,5 kg",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.5"
+    },
+    {
+        "name": "f&v banane",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "rolle' di vitello porchettato",
+        "category": "carne altre specie",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "rio d'oro fruchtsaft 2 l, orange",
+        "category": "saft & nektar",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "the green packet large eggs 15each",
+        "category": "milk, butter & eggs",
+        "code": "01.1.4.8"
+    },
+    {
+        "name": "carne di vitello lombatina con osso",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "petto di pollo ruspante v/a",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "fiorentini rice snack chili organic bio  gluten free ( g. f. s)",
+        "category": "organic products",
+        "code": "01.1.1.9"
+    },
+    {
+        "name": "tagua tagua family reserve cabarnet sauvignon 750ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "braciola di agnello confezionata",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "johannes egberts liebfraumilch 8.5% 750 ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "conad percorso qualita ananas gold selection costa rica",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "kean fruit cocktail juice",
+        "category": "juices",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "tinto   de toro",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "colfiorito ceci 400 g",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.7.6"
+    },
+    {
+        "name": "percorso qualita arance navel spagna cal. 3 cat. ii conad",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "ciliege cal.22/24 500g italia icat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "fegato di vitello tkw",
+        "category": "carne bovina",
+        "code": "01.1.2.4"
+    },
+    {
+        "name": "mele red delicius melinda calibro 75 80 italia i categoria gr 750",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "poppenburger bock wurst 5pcs 380 grms",
+        "category": "tins cans & packets",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "alexis lichine chevalier sauvignon blanc",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "cuori di carciofo cpq 300g(4frutti)",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "pere coscia or.cile 45+ 500g icat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "dani mussles in brine 114 g",
+        "category": "tins cans & packets",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "fettine sottili bovino adulto",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "albicocche valfrutta vass.gr 600",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "conad mini cotechino 300 g",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "carrefour squeezed blond oranges",
+        "category": "juices",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "prosecco margherita  extra dry",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "conad freschi & convenienti dolce crudo 100 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "sambuca romana",
+        "category": "vini, birra e liquori | liquori",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "moscato tenimenti d asti ca` bianca",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "simmenthal insalata di pollo 5 cereali 160 g",
+        "category": "scatolame carne in gelatina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "vellutata asparagi verso nat. 620gr",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "fiorentina bovino adulto scottona",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "pfanner frutti rossi 2 lt",
+        "category": "acqua, bevande, alcolici | succhi di frutta",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "martini spritz bianco 75cl",
+        "category": "drinks | wine | champagne & sparkling wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "malibu rum",
+        "category": "alcohol",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "baron darignac rouge 75cl",
+        "category": "drinks | wine | red wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "twix hot choc dolce gusto pods x8 136gr",
+        "category": "food cupboard groceries | coffee | coffee sachets & pods",
+        "code": "01.2.4.0"
+    },
+    {
+        "name": "petto di pollo intero italia",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "vellutata carciofi verso nat. 620gr",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "groot chicken luncheon meat 340 grms",
+        "category": "tins cans & packets",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "bacardi carta oro superior gold rum 700 ml",
+        "category": "acqua, bevande, alcolici | liquori",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "arance valencia grecia cal. 4/6 cat. i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "sapori & dintorni conad percorso qualita pesche saturnia delle colline marchigiane italia cal.a 500g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "arance navel cpq cat.i cal.4 orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "lamponi italia conad vs.125g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.4"
+    },
+    {
+        "name": "lombatine di suino",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "muscolo di bovino adulto \"locale\"",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "g.h.mumm champagne brut cordon rouge",
+        "category": "acqua, bevande, alcolici | spumanti e champagne",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "anterra moscato sicilia",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "amadori il campese tagliata di petto di pollo campese 0,300 kg",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "meloni retati italia i categoria",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "pomodoro torpedino verde  italia i categoria gr 400",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "horlicks malted drink light 500gr",
+        "category": "food cupboard groceries | hot chocolate & malted drinks | malted drinks",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "cody's export beer",
+        "category": "beer",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "petto di pollo a fette famiglia conad percorso qualita",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "conad percorso qualita arance tarocco italia cal. 8 3 kg",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "posteriore di capretto",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "fiorentina di bovino adulto\"locale\"",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "natur green hazelnut cocoa creamy dessert",
+        "category": "organic products",
+        "code": "01.1.8.5"
+    },
+    {
+        "name": "cottin tavola ortaggi grigliati finocchi grigliati 230 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "confezione di budellina di ovino",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.4"
+    },
+    {
+        "name": "sapori & dintorni conad speck alto adige igp 100 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "nesquik caramel 500gr",
+        "category": "food cupboard groceries | hot chocolate & malted drinks | hot chocolate & flavoured drinks",
+        "code": "01.1.8.5"
+    },
+    {
+        "name": "pesca percoche aa spagna i cat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "somersby blackberry cider bottle",
+        "category": "cider",
+        "code": "02.1.2.2"
+    },
+    {
+        "name": "coldpress smoothie pineapple coconut & banana",
+        "category": "juices",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "russo maraschino liquore per dolci 500 ml",
+        "category": "acqua, bevande, alcolici | liquori",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "carciofi violetti vass.italia ii ct",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "sapori & dintorni conad mele golden delicious val venosta mela alto adige igp cal. 80-85 mm 0,90 kg",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "green vie spread original 200gr",
+        "category": "fresh | dairy, eggs & cheese | butter, margarine & spreads",
+        "code": "01.1.4.5"
+    },
+    {
+        "name": "prosciutto cotto alta qualitat.a.",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "pompelmi rossi kg.1 sud africa icat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "lipton peppermint tea 25 pcs.",
+        "category": "tea",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "pomodoro oblungo verde 700g ita.ict",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "smirnoff apple twist 70cl",
+        "category": "beverages | spirits",
+        "code": "02.1.9.0"
+    },
+    {
+        "name": "\"asparagi verdi\"\"i\"\"12-16 ita cpq.500g\"",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "sovracoscia di tacchino",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "pere carmen cal.60/65 c.ap.ita.i ct",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "avonmore pure irish unsalted butter",
+        "category": "spreads",
+        "code": "01.1.5.2"
+    },
+    {
+        "name": "conad percorso qualita cipolla bianca italia cal. 50/70 0,300 kg",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.4"
+    },
+    {
+        "name": "kiwi green light italia cal. 85/100g 0,500 kg verso natura conad",
+        "category": "ortofrutta frutta e verdure biologiche",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "jamon serrano t.away tello gr.100",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "sapori e dintorni arance tarocco sicilia igp italia cal. 5 cat. i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "cavolo+broccolo ivi 500g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "bitburger winterbock 0,5 l",
+        "category": "spirituosen",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "colfiorito zuppa d'orzo e legumi 400 g",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "salsiccia di suino pizzaiola tkw",
+        "category": "carne suina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "natrue oat & almond 1ltr",
+        "category": "chilled and dairy | milk, butter & eggs",
+        "code": "01.1.4.4"
+    },
+    {
+        "name": "sapori & dintorni conad salsiccia curva piccante 300 g",
+        "category": "formaggi e salumi salumi stagionati",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "evian natural mineral water 750 ml",
+        "category": "bottled water",
+        "code": "01.2.5.0"
+    },
+    {
+        "name": "cerreto i semi semi di finocchio bio 150 g",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.9.4"
+    },
+    {
+        "name": "lenticchie piccole 400g conad",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.7.6"
+    },
+    {
+        "name": "insal'arte smile mango 250 ml",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "percorso qualita arance navel italia cal. 8 cat. i rete 2,5kg conad",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "mango kent or.brasile 380g conad ic",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "calvo tuna steak in sunflower oil with chilli 3+1 free 080 grms",
+        "category": "tins cans & packets",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "fettine di i taglio bovino adulto",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "melagrana italia cat. i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "melanzane a fette",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "gran sud syrah 1ltr",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "gurgo nero d'avola doc",
+        "category": "vini, birra e liquori | vini",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "palatino sauvignon blanc",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "polpa scelta vitello spalla cpq",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "peperoni al forno tura 200g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "cavolfiore bianco italia cat. i",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "salsiccia grossa di suino",
+        "category": "carne suina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "mele golden melinda vss ita ct.i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "kwak birra strong ale ambrata 330 ml",
+        "category": "acqua, bevande, alcolici | birra",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "fegato a fette bovino adulto",
+        "category": "carne bovina",
+        "code": "01.1.2.4"
+    },
+    {
+        "name": "kopke 10 years old porto",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "carrefour anchovies paste 60g",
+        "category": "tins cans & packets",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "sapori & dintorni conad mele alto adige igp golden delicious italia cal. i 80-85 mm 0,900 kg",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "zero caffeina",
+        "category": "acqua, bibite e succhi | bibite",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "coscio di agnello confezionato",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "coppini olive oil 250ml",
+        "category": "groceries | oil & vinegar",
+        "code": "01.1.5.1"
+    },
+    {
+        "name": "albicocche i 40-45 ita cs.1kg",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "bresaola equina salumificio francia corta",
+        "category": "formaggi e salumi salumi stagionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "pesche gialle cal.a italia i cat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "magro tranci bovino adulto \"locale\"",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "moet & chandon imperial champagne 750ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "ananas senza zuccheri aggiunti",
+        "category": "acqua, bibite e succhi | succhi",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "melinda mousse 100% mela e albicocca 100 g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.8.3"
+    },
+    {
+        "name": "indivia belga cat. i vassoio 500g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "pfanner apple juice",
+        "category": "juices",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "food for all artigiano del bio farina di kamut biologica",
+        "category": "organic products",
+        "code": "01.1.1.2"
+    },
+    {
+        "name": "la mancha caliza chardonnay",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "conad freschi & convenienti prosciutto cotto di praga 120 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "hacker-pschorr munchner hell 0,5 l",
+        "category": "bier",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "conad percorso qualita asparagi verdi italia cal. 10/12 mm 500 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "carne macinata di suino e bovino adulto",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "arance valencia  i  8 zaf bs.2kg",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "ciliege cat.i cal.26+ orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "yellow tail sauvignon blanc 75cl",
+        "category": "drinks | wine | white wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "broccoletti italia gr.500 bio ii ct",
+        "category": "ortofrutta frutta e verdure biologiche",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "senfter speck alto adige igp gusto delicato 100 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "sant anna frizzante",
+        "category": "water",
+        "code": "01.2.5.0"
+    },
+    {
+        "name": "pomodoro torpedino rosso gr 400 italia i categoria",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "biona organic dijon mustard",
+        "category": "organic products",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "verdeca puglia igp",
+        "category": "vini, birra e liquori | vini",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "mandarini cat.i cal.1-2 orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "fuzetea tea lemon 400 ml",
+        "category": "acqua, bevande, alcolici | bevande analcoliche",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "petto di pollo intero",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "lion brand strawberry yoghurt & cream green tea 44 g",
+        "category": "tea",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "albicocche sicilia 500g it.i cat.",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "patate naturella x bollito kg 1.5 francia ii categoria",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.5"
+    },
+    {
+        "name": "mela carota zenzero e limone 250 ml conad",
+        "category": "ortofrutta verdure",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "agnello intero",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "kruger chai latte exotic india 250 grms",
+        "category": "tea",
+        "code": "01.1.4.4"
+    },
+    {
+        "name": "\"funghi secchi spec\"\"re porcino\"\"30g\"",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.7.7"
+    },
+    {
+        "name": "teekanne turkish apple tea bags 20 pcs.",
+        "category": "tea",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "misto bosco 125 g i cat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.4"
+    },
+    {
+        "name": "cavolini bruxelles gr 350 olanda",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "cetrioli mini snack ndl 150g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "petto di pollo fette sottili al kg",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "prosc.cotto a.q.m.doro riva 120g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "peperone corno di capra",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "casillero del diablo carmenere",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "petto di tacchino a fette tkw",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "arance tarocco italia cal. 8 2,5 kg percorso qualita conad",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "ginger a fette orig. cina",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "pere kaiser cile cal.70+c.org.icat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "percorso qualita mele granny smith italia cal. 75/80 cat. i conad",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "lunetta rose cavit 750ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "pancetta steccata salumificio piroli",
+        "category": "formaggi e salumi salumi stagionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "bolero almond",
+        "category": "beverages | juices & ice-teas",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "insalata iceberg cpq gr 400 germania i categoria",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "ortopronto da cuocere cicoria 500 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "carotine baby vass.300g.italia i ct",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.4"
+    },
+    {
+        "name": "farro perlato g 300 verso natura bio conad",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.1.1"
+    },
+    {
+        "name": "la cheteau sancerre",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "fracosta con osso di vitello",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "pompelmi bianchi cat.i cal.4-5 orig.cipro",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "conad percorso qualita aglio rosso secco spagna cal. 45/60 200 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.7"
+    },
+    {
+        "name": "meridiana melqart red wine 750 ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "semplicemente frutta cocco essiccato 25 g",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.6.7"
+    },
+    {
+        "name": "salsiccia di pollo amadori gr.430",
+        "category": "carne confezionata",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "melone giallo  i  brasile",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "schooner black label rum",
+        "category": "alcohol",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "rosa dell'angelo salame felino igp",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "clementine senza semi cat.i cal.2 orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "the berry company blueberry juice 1 ltr",
+        "category": "juices & smoothies",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "mela shinano gold yello 750g it.ict",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "sangallo limoncino cinque terre 500 ml",
+        "category": "acqua, bevande, alcolici | liquori",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "meloni retati sapori&idee ita.i cat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "valsoia condisoia da cucina 200 gr",
+        "category": "latte, yogurt, burro, uova | latticini e burro",
+        "code": "01.1.4.3"
+    },
+    {
+        "name": "alpro bio soya original",
+        "category": "organic products",
+        "code": "01.1.4.4"
+    },
+    {
+        "name": "funghi porc.secchi spec.valnerina",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.7.7"
+    },
+    {
+        "name": "mezzo agnello 100% calabria cfx2",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "melanzane tonde italia cat. i",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "ciliege bigarreaux cat.i cal.26/28 orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "cerreto i cereali mais per pop corn bio 500 g",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.1.1"
+    },
+    {
+        "name": "corona extra birra chiara",
+        "category": "acqua, bevande, alcolici | birra",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "corvo rosso 75cl",
+        "category": "drinks | wine | red wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "sanpellegrino aranciata 1,25 lt",
+        "category": "acqua, bevande, alcolici | bevande analcoliche",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "melone giallo orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "conad percorso qualita pomodoro cocktail datterino italia cal. 20-30 mm 250 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "desira joghurt crisp 175g",
+        "category": "milchprodukte",
+        "code": "01.1.4.6"
+    },
+    {
+        "name": "rosa dell'angelo pancetta nostrana",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "beluga noble highball vodka + glass",
+        "category": "drinks | spirits & liqueurs | vodka",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "petto di pollo a fette 0,250 kg allevato senza uso di antibiotici percorso qualita conad",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "percorso qualita fettine di anteriore di vitello conad",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "conad freschi & convenienti bresaola della valtellina i.g.p. 90 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "mais pop corn bio 500g",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.1.1"
+    },
+    {
+        "name": "cipolle rosse treccia origine italia i categoria",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.4"
+    },
+    {
+        "name": "pesca percoca ct i cal aa al kg",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "coolee lemon no added sugar 1l",
+        "category": "beverages | soft drinks & mixers",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "carne di suino braciola collo con confezione risparmio",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "conad percorso qualita radicchio e valeriana 150 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "twinings selezione di pregiati te 80 gr",
+        "category": "zucchero, caffe', te', infusi | te' e infusi",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "conad verso natura bio semi di zucca biologici 150 g",
+        "category": "ortofrutta frutta e verdure biologiche",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "braciole di vitello (vitellina) s/filett",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "trippa di bovino adulto",
+        "category": "carne bovina",
+        "code": "01.1.2.4"
+    },
+    {
+        "name": "diamir tina pouch 085 grms",
+        "category": "tins cans & packets",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "spuntature di suino cpq",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "citterio sofficette petto di pollo al forno 60 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "conad verso natura veg minestrone di verdure 620 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "piselli sgusciati select ast.400g",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.7.6"
+    },
+    {
+        "name": "cranberries, prugne, mandorle e nocciole 40 g conad",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "fettine di girello di bovino adulto",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "melanz.tonde vass.700g italia i cat",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "clementine igp cal.2 kg.1 s&d it.ic",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "cisk lager beer 33cl 8 pack",
+        "category": "beverages | beer & cider",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "nescafe gold blend decaff 100g",
+        "category": "coffee",
+        "code": "01.2.2.0"
+    },
+    {
+        "name": "asparagina coltivata gr.500",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "ciliege i 28+ argentina(2,5kg cir)",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "prosciutto cotto cubetti conad gr 100 x2",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "la gioiosa sprizzoso aperitivo italiano 750 ml",
+        "category": "acqua, bevande, alcolici | liquori",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "sainsbury's blanc de noirs brut champagne 75cl",
+        "category": "drinks | wine | champagne & sparkling wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "conad verso natura bio mix gustoso uva sultanina, mandorle, nocciole e noci biologico 150 g",
+        "category": "ortofrutta frutta e verdure biologiche",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "citterio tagliofresco il salame di milano l'originale 70 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "lime mex conad vs.300g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "conad verso natura bio nettarine gialle bio italia cal. a 0,750 kg",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "natur green naturgreen biocoffee",
+        "category": "organic products",
+        "code": "01.2.2.0"
+    },
+    {
+        "name": "pere abate cal.65/70 cpq it.i cat.",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "sant orsola spumante ice 11% 750ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "funghi cardoncelli vass.200g.i cat",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.4"
+    },
+    {
+        "name": "f&v arance navel prov.za cti cl3/4 al kg",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "food for all grosso sale himalayano",
+        "category": "organic products",
+        "code": "01.1.9.3"
+    },
+    {
+        "name": "bollito senza osso di bovino adulto",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "capsule per caffe espresso decaffeinato",
+        "category": "caffè, tea e zucchero | caffè e solubili",
+        "code": "01.2.2.0"
+    },
+    {
+        "name": "stone go to ipa",
+        "category": "beer",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "burro tradizionale",
+        "category": "latticini | latte, uova e burro",
+        "code": "01.1.5.2"
+    },
+    {
+        "name": "southern comfort 70cl",
+        "category": "beverages | spirits",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "mele golden delicious val venosta mela alto adige igp cal. 80-85 mm 0,90 kg sapori & dintorni conad",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "clementine calabria cal.2/3 it.icat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "noci sgusciate 40 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.8"
+    },
+    {
+        "name": "patate italia cat. i",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.5"
+    },
+    {
+        "name": "percorso qualita lonza di suino a fette conad",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "carne di vitello filetto",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "casa del arco tinto 75cl",
+        "category": "drinks | wine | red wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "carne di bovino adulto macinato sceltissimo",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "kiwi hayward cpq cat.i cal.105-115 orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "spinaci busta 500g lazio it.i cat",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "grand fermage unsalted french butter 200 grms",
+        "category": "milk, butter & eggs",
+        "code": "01.1.5.2"
+    },
+    {
+        "name": "preparato a base carne bovino suino",
+        "category": "carne suina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "3 leaves capers jar 420 grms",
+        "category": "tins cans & packets",
+        "code": "01.1.9.9"
+    },
+    {
+        "name": "lavazza a modo mio delizioso caffe espresso 270 gr",
+        "category": "zucchero, caffe', te', infusi | caffe'",
+        "code": "01.2.2.0"
+    },
+    {
+        "name": "kiwi hayward nuova zelanda cal. 115/125 cat. l zespri",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "mandorle sgusciate tostate leggermente salate 40 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "ventura i nostri fichi lerida 250 g",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.6.7"
+    },
+    {
+        "name": "conad verso natura bio mix per pane semi di sesamo, papavero e lino biologico 150 g",
+        "category": "ortofrutta frutta e verdure biologiche",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "salame napoli tagliere d/tradizioni",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "carpano mi -to 100 ml",
+        "category": "acqua, bevande, alcolici | liquori",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "polpa scelta bovino adulto(spalla- muscoli)",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "monster vr46 energy drink the doctor 500 ml",
+        "category": "acqua, bevande, alcolici | bevande analcoliche",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "spalla di capretto",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "broccoletti ita 500g(2 teste)",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "salsiccia piccante galbanetto",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "finocchi prov.italia i cat.",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.4"
+    },
+    {
+        "name": "milsani speisequark 40 % 250 g",
+        "category": "milchprodukte",
+        "code": "01.1.4.5"
+    },
+    {
+        "name": "leffe rituel 9 birra chiara",
+        "category": "acqua, bevande, alcolici | birra",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "dimmidisi il mini burger fresco con carote, piselli e miglio 4 x 50 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "semi di zucca tostati salati 80 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.9.4"
+    },
+    {
+        "name": "melanzane lunghe 650g (vassoio)",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "cicoria campagnola or.italia i cat",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "mortadella santo villani con pist.",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "tetley super green detox mint EUR1 off 20pcs.",
+        "category": "tea",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "diet kinnie 1ltr",
+        "category": "drinks | soft drinks | soft drinks",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "coolee ice tea peach 1ltr",
+        "category": "soft drinks",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "fettine di suino",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "pietre antiche colli albani bianco doc 750 ml",
+        "category": "acqua, bevande, alcolici | vini",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "conad verso natura bio petto di pollo biologico a fette circa 270 g",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "destination coffee breakfast",
+        "category": "organic products",
+        "code": "01.2.2.0"
+    },
+    {
+        "name": "braciola di lombo suino conf.rispar",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "le coq sex on the beach",
+        "category": "acqua, bevande, alcolici | liquori",
+        "code": "02.1.9.0"
+    },
+    {
+        "name": "albicocche cat.i cal.40-50 orig.ita",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "cachaca caicara 38% 1l",
+        "category": "amari",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "ciliege cat.i cal.26-28 orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "belte lemon 50cl",
+        "category": "drinks | ice tea | ice tea",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "conad lenticchie piccole 400 g",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.7.6"
+    },
+    {
+        "name": "straccetti di vitello cpq",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "powerade tropical berry",
+        "category": "energy drinks",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "fragole 300g or.italia i cat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.4"
+    },
+    {
+        "name": "rad.cicorino grumolo vs.100g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "montana la trippa tradizionale 420 g",
+        "category": "scatolame carne in gelatina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "mandorle pelate 70g verso natura bio conad",
+        "category": "ortofrutta frutta e verdure biologiche",
+        "code": "01.1.6.8"
+    },
+    {
+        "name": "pere coscia cile c.50/55 i cat",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "uva bianca italia s.semi 500gr cona",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "carrefour bio whole cane sugar",
+        "category": "organic products",
+        "code": "01.1.8.1"
+    },
+    {
+        "name": "aglio bianco vogh.dop 150g s&d ic",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.7"
+    },
+    {
+        "name": "pesca gialla (percoche) cat.i cal.aa orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "cetrioli italia i cat.",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "frescobaldi remole toscana bianco 75cl 750ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "coldpress golden delicious apple juice 250 ml",
+        "category": "juices & smoothies",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "salsiccia secca di suino",
+        "category": "carne suina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "glassa classica all'aceto balsamico di modena igp",
+        "category": "conserve | olio, aceto e sale",
+        "code": "01.1.9.3"
+    },
+    {
+        "name": "noci jumbo california 500 g conad",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.6.8"
+    },
+    {
+        "name": "estathe' estathe al limone 1,5 lt",
+        "category": "acqua, bevande, alcolici | bevande analcoliche",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "duchessa lia moscato 750 ml",
+        "category": "acqua, bevande, alcolici | spumanti e champagne",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "coniglio in parti",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "tartare vitello fiorani skin 210g",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "sapori & dintorni conad meraner 3 pezzi 220 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "trippa di bovino semi cotta chiara tkw",
+        "category": "carne bovina",
+        "code": "01.1.2.4"
+    },
+    {
+        "name": "prugne jumbo 20/30 francia kg.5",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "coppa fresca di suino trancio .",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "san benedetto zero ginger biondo 750 ml",
+        "category": "acqua, bevande, alcolici | bevande analcoliche",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "pomodoro datterino nickel free gr 250 italia i categoria",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "mayor provista sugu 1.125 ltr",
+        "category": "tins cans & packets",
+        "code": "01.1.9.3"
+    },
+    {
+        "name": "bolero instant drink raspberry",
+        "category": "drinks | squashes | fruit & milk squashes",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "valdoglio limoncello 700ml",
+        "category": "spirits",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "carrefour bio succo di ananas",
+        "category": "organic drinks",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "mela e mirtillo 250 ml conad",
+        "category": "ortofrutta verdure",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "dragon pink himalayan salt fine",
+        "category": "organic products",
+        "code": "01.1.9.3"
+    },
+    {
+        "name": "melone charentais",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.5"
+    },
+    {
+        "name": "decana 75/80  i  cile  ct.",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "pomodoro oblungo cat.i cal.47-57 orig.italia",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "gatorade orange 500ml",
+        "category": "soft drinks",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "hardys vr chardonnay  75cl",
+        "category": "drinks | wine | white wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "kristal frutaqua lemon",
+        "category": "water",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "peperoncino piccante x 10 pz italia",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.4"
+    },
+    {
+        "name": "old mount cider berries & cherries",
+        "category": "cider",
+        "code": "02.1.2.2"
+    },
+    {
+        "name": "r whites lemonade 3ltr",
+        "category": "drinks | soft drinks | soft drinks",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "ribena blackcurrant 600ml",
+        "category": "beverages | juices & ice-teas",
+        "code": "01.2.9.0"
+    },
+    {
+        "name": "panna accadi' senza lattosio",
+        "category": "latticini | latte, uova e burro",
+        "code": "01.1.4.3"
+    },
+    {
+        "name": "carpineto castaldo chianti",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "carrefour preparato per cioccolata",
+        "category": "hot drinks",
+        "code": "01.1.8.5"
+    },
+    {
+        "name": "cuore di sedano cpq 500g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "percorso qualita arance navel cal. 3 cat. i conad spagna",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "muller kafe cappucino EUR1.49",
+        "category": "cold coffee",
+        "code": "01.1.4.7"
+    },
+    {
+        "name": "ventura misto in guscio 350 g",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.6.8"
+    },
+    {
+        "name": "kristal still water 6x2ltr",
+        "category": "bottled water",
+        "code": "01.2.5.0"
+    },
+    {
+        "name": "aia wudy classico 250 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "ciliege italia vaschetta gr 250 i categoria",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "citterio sofficette prosciutto crudo 60 g",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "\"pr.crudo.aff.st.30m\"\"angelo\"\"100gca*\"",
+        "category": "formaggi e salumi salumi confezionati",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "carrefour peach juice 3x",
+        "category": "juices",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "conad percorso qualita fagiolini filiformi fini italia 500 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.3"
+    },
+    {
+        "name": "sapori & idee conad percorso qualita albicocche orange rubis italia cal: 50/55 500 g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "fettine di coniglio cs x 5",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "fattoria teddi yogurt bio intero banana",
+        "category": "organic products",
+        "code": "01.1.4.6"
+    },
+    {
+        "name": "victoria heights merlot gozo 750 ml",
+        "category": "wine",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "dairy pride skimmed milk 1l",
+        "category": "chilled and dairy | milk, butter & eggs",
+        "code": "01.1.4.2"
+    },
+    {
+        "name": "belvedere vodka 700 ml",
+        "category": "spirits",
+        "code": "02.1.1.0"
+    },
+    {
+        "name": "conad percorso qualita petto di pollo a fette sottili",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "conad mix tropicale 250 ml",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "masina sapore salute controfiletto equino 0,300 kg",
+        "category": "carne altre specie",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "pfanner succo b+c+e fr.bosco 30% 2ltr",
+        "category": "drinks | smoothies & juice drinks | long life juice",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "latte crescita 3",
+        "category": "mondo baby | latte e tisane",
+        "code": "01.1.9.2"
+    },
+    {
+        "name": "carne di suino arista a fette",
+        "category": "carne suina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "conad percorso qualita mele morgenduft italia cal. 75/80 2,00 kg",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "cervello di vitello benpi confezionato in atp",
+        "category": "carne bovina",
+        "code": "01.1.2.4"
+    },
+    {
+        "name": "percorso qualita limoni italia cal. 4 cat. i rete 500g conad",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.2"
+    },
+    {
+        "name": "elan sparkling water 1.5l x6",
+        "category": "beverages | bottled water",
+        "code": "01.2.5.0"
+    },
+    {
+        "name": "f&v pesca gialla i scelta cal a al kg",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "salsiccia romana amadori gr 320",
+        "category": "carne suina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "banane cat. l",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "ciliege duroni c.26+ita ces.ap.i ct",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "mandorle pelate 40 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.8"
+    },
+    {
+        "name": "sciroppo d'acero bio",
+        "category": "acqua, bibite e succhi | sciroppi",
+        "code": "01.1.8.2"
+    },
+    {
+        "name": "knorr country vegetable soup 72g",
+        "category": "groceries | soups",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "agnello da latte intero/in parti i scelt",
+        "category": "carne ovi-caprina",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "pancetta arrotol.picc.san vincenzo",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "fragole cat.i cal.25 orig.italia",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.4"
+    },
+    {
+        "name": "mista+finocchio bst.200g\"sc.per te\"",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "lombardi polpa di pomodoro 690 grms",
+        "category": "tins cans & packets",
+        "code": "01.1.9.3"
+    },
+    {
+        "name": "salsiccia macinata \"marte",
+        "category": "carne suina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "trs yellow split peas 500g",
+        "category": "tins cans & packets",
+        "code": "01.1.7.9"
+    },
+    {
+        "name": "pepsi cola 330 ml",
+        "category": "acqua, bevande, alcolici | bevande analcoliche",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "deli prosciutto cotto delicato di alta qualita rovagnati",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "finocchi italia conad p.q.i cat",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.4"
+    },
+    {
+        "name": "fesa di tacchino a fette .",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "insalata scarola",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "carrefour peach tea brick",
+        "category": "iced tea",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "tetley the blend collection extra strong teabags 75 pcs.",
+        "category": "tea",
+        "code": "01.2.3.0"
+    },
+    {
+        "name": "nuova terra scelti per te cous cous 400 g",
+        "category": "ortofrutta legumi e cereali",
+        "code": "01.1.1.5"
+    },
+    {
+        "name": "pere abate estero cat. i cal. 65/70",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "natrue oat barista drink 1ltr",
+        "category": "chilled and dairy | milk, butter & eggs",
+        "code": "01.1.4.4"
+    },
+    {
+        "name": "conad nocciole tostate e pelate 250 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "pom.tondo ciliegino 500g cpq it.ict",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "7up special offer EUR5.50 500ml",
+        "category": "soft drinks",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "salsiccia o salamino di suino- martelli(ricetta della rosa)",
+        "category": "carne suina",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "8.6 red can beer  500ml",
+        "category": "beer & cider",
+        "code": "02.1.3.0"
+    },
+    {
+        "name": "melinda squeez 100% frutta passata di mela & banana 90 g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.8.3"
+    },
+    {
+        "name": "ali di pollo non separate",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "noberasco EUR 0,99 mandorle pelate 40 g",
+        "category": "ortofrutta frutta e vegetali secchi",
+        "code": "01.1.6.8"
+    },
+    {
+        "name": "lattuga romana italia i cat.",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.1"
+    },
+    {
+        "name": "bonta di stagione risotto agli asparagi 300 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "zucchine scure orig.italia",
+        "category": "ortofrutta verdure",
+        "code": "01.1.7.2"
+    },
+    {
+        "name": "zonin prosecchino 600 ml",
+        "category": "acqua, bevande, alcolici | spumanti e champagne",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "ribes italia conad vs.125g",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.4"
+    },
+    {
+        "name": "amadori qualita 10+ petto di pollo a fette",
+        "category": "carne avicunicola",
+        "code": "01.1.2.2"
+    },
+    {
+        "name": "tenimenti civa pinot grigio doc",
+        "category": "acqua, bevande, alcolici | vini",
+        "code": "02.1.2.1"
+    },
+    {
+        "name": "conad piacersi semi di girasole, mandorle, goji e mirtilli 40 g",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.9"
+    },
+    {
+        "name": "pere abate calibro 65 70 italia i categoria",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "banane bonita ecuador i cat.",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "cicoria cotta vapore tura 250g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.9.1"
+    },
+    {
+        "name": "amadori polpettine 0,240 kg",
+        "category": "carne avicunicola",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "salame ungherese citterio",
+        "category": "formaggi e salumi salumi freschi",
+        "code": "01.1.2.3"
+    },
+    {
+        "name": "pesche gialle italia cal. a cat. i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.3"
+    },
+    {
+        "name": "banane cat. i",
+        "category": "ortofrutta frutta fresca",
+        "code": "01.1.6.1"
+    },
+    {
+        "name": "uova collection cioccolato al latte t3 220g ferrero",
+        "category": "whisky cognac & brandy",
+        "code": "01.1.4.7"
+    },
+    {
+        "name": "zuegg skipper arancia 1 lt",
+        "category": "acqua, bevande, alcolici | succhi di frutta",
+        "code": "01.2.1.0"
+    },
+    {
+        "name": "kinnie bottle",
+        "category": "soft drinks",
+        "code": "01.2.6.0"
+    },
+    {
+        "name": "dimmidisi il burger fresco bocconcini con spinaci e patate 200 g",
+        "category": "ortofrutta verdure",
+        "code": "01.1.2.5"
+    },
+    {
+        "name": "uva sultanina 250 g conad",
+        "category": "ortofrutta frutta secca",
+        "code": "01.1.6.7"
+    },
+    {
+        "name": "ossobuco di bovino adulto",
+        "category": "carne bovina",
+        "code": "01.1.2.2"
+    }
+]
