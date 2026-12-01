@@ -49,6 +49,38 @@ cs.get_code_trace("101010")
 # [('10', 'Office supplies and consumables'), ('1010', 'Paper and paper products'), ...]
 ```
 
+## Benchmark results
+
+Measured on COICOP 2018 against a 1,000-example subsample (25%) of the public
+[Palumbo et al. (2026) dataset](https://doi.org/10.5281/zenodo.18459651). Candidates
+were retrieved with `qwen3-embedding:0.6b`; the models named in the figures are the
+generators that chose among them. F1 is micro-averaged over exact code matches at each
+level of the hierarchy.
+
+![F1 score by COICOP level](img/1_f1_by_level.png)
+
+Accuracy is governed by how fine the target level is. Every model stays above 0.96 at
+the two-digit division, where they are within 0.016 of each other, and the spread only
+opens up further down: at the four-digit subclass it reaches 0.145, between 0.852 for
+DeepSeek V4.1 Flash and 0.707 for Solar Mini 4.5. Choosing the level you actually need
+is worth more than choosing the model.
+
+![Subclass-level F1: RAG agent vs. Rephrase-Retrieve-Respond pipeline](img/2_f1_agent_vs_pipeline_subclass.png)
+
+At the most detailed level the agentic approach beats the linear
+Rephrase-Retrieve-Respond pipeline for every model tested, by between 0.036 and 0.069
+F1. Letting the model judge its candidates and search again recovers cases that a single
+retrieval on the raw item misses — which is the bottleneck the linear pipeline cannot
+work around, at the cost of more model calls per item.
+
+One classification, one dataset, one subsample: read these as how the approaches compare
+to each other here, not as a leaderboard.
+
+The experiments behind both figures are in [`examples/coicop`](examples/coicop):
+`sample.py` draws the subsample from the published dataset, `main.py` runs the RAG agent
+and the Rephrase-Retrieve-Respond pipeline over it, and the per-model predictions and
+scores are kept under `data/eval_results/`.
+
 ## Where to go next
 
 |                                                                              |                                             |

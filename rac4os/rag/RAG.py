@@ -3,10 +3,9 @@ import json
 import dspy
 from .BaseRAG import BaseRAGCoT
 from . import registry
-    
+
 
 class RAGChainOfThought(BaseRAGCoT):
-    
     """
     `BaseRAGCoT` with the bundled configurations in front of it.
 
@@ -19,35 +18,37 @@ class RAGChainOfThought(BaseRAGCoT):
         classification_name (str): a key of `CONFIGS`.
         **kwargs (Any): forwarded to `BaseRAGCoT`, e.g. `store`, `api_key`, `model_name`.
     """
-    CONFIGS = {
-        "COICOP_2018":{
-            "signature":registry.CoicopRAGChainOfThoughtSignature,
-            "query_field":"input_expense",
-            "context_field":"retrieved_candidates"
+
+    CONFIGS = {  # noqa: RUF012
+        "COICOP_2018": {
+            "signature": registry.CoicopRAGChainOfThoughtSignature,
+            "query_field": "input_expense",
+            "context_field": "retrieved_candidates",
         },
-        "ICATUS_2016":{
-            "signature":registry.IcatusRAGChainOfThoughtSignature,
-            "query_field":"input_activity",
-            "context_field":"retrieved_candidates"
-        },    
-        "SEA_2021":{
-            "signature":registry.SeaRAGChainOfThoughtSignature,
-            "query_field":"input_expense",
-            "context_field":"retrieved_candidates"
+        "ICATUS_2016": {
+            "signature": registry.IcatusRAGChainOfThoughtSignature,
+            "query_field": "input_activity",
+            "context_field": "retrieved_candidates",
         },
-        "SEA_2021_REPHRASED":{
-            "signature":registry.SeaRAGChainOfThoughtSignature,
-            "query_field":"input_expense",
-            "context_field":"retrieved_candidates"
+        "SEA_2021": {
+            "signature": registry.SeaRAGChainOfThoughtSignature,
+            "query_field": "input_expense",
+            "context_field": "retrieved_candidates",
+        },
+        "SEA_2021_REPHRASED": {
+            "signature": registry.SeaRAGChainOfThoughtSignature,
+            "query_field": "input_expense",
+            "context_field": "retrieved_candidates",
         },
     }
-    
+
     def __init__(
         self,
-        classification_name:Literal["COICOP_2018", "ICATUS_2016", "SEA_2021", "SEA_2021_REPHRASED"],
+        classification_name: Literal[
+            "COICOP_2018", "ICATUS_2016", "SEA_2021", "SEA_2021_REPHRASED"
+        ],
         **kwargs,
     ) -> None:
-        
         """
         Looks the configuration up in `CONFIGS` and hands it to `BaseRAGCoT`.
 
@@ -65,7 +66,7 @@ class RAGChainOfThought(BaseRAGCoT):
             **self.CONFIGS[classification_name],
             **kwargs,
         )
-        
+
 
 # ---------------------------------------------------------------------------
 # Rewrite step: QueryRephraser
@@ -90,8 +91,8 @@ class QueryRephraser(dspy.Module):
     def __init__(
         self,
         lm: dspy.LM,
-        classification_name: str|None,
-        signature: dspy.Signature|None=None,
+        classification_name: str | None,
+        signature: dspy.Signature | None = None,
     ) -> None:
         """
         Picks the rephrasing signature and builds the one-shot predictor that runs it.
@@ -112,14 +113,14 @@ class QueryRephraser(dspy.Module):
             "SEA_2021": registry.SeaRephrasingSignature,
             "SEA_2021_REPHRASED": registry.SeaRephrasingSignature,
         }
-        
+
         assert classification_name in self.mapping or signature is not None, (
             f"No rephrasing signature for '{classification_name}'"
         )
-        
+
         self.classification_name = classification_name
         self.signature = self.mapping.get(classification_name, signature)
-        
+
         self.input_field = next(iter(self.signature.input_fields))
         self.rephrase = dspy.Predict(self.signature)
 
@@ -163,7 +164,7 @@ class RRR_RAGChainOfThought(RAGChainOfThought):
 
     Parameters (on top of `RAGChainOfThought`):
         rephraser_lm (dspy.LM | None) - LM for the rewrite step; None reuses
-            the Read step's `self.lm`.        
+            the Read step's `self.lm`.
     """
 
     def __init__(
@@ -184,13 +185,7 @@ class RRR_RAGChainOfThought(RAGChainOfThought):
 
         self.rephrasing_module = rephraser
 
-    
-    def forward(
-        self, 
-        query: str, 
-        k: int, 
-        where: dict | None = None
-    ) -> dspy.Prediction:
+    def forward(self, query: str, k: int, where: dict | None = None) -> dspy.Prediction:
         """
         Rewrite the item, retrieve on the rewritten query, then classify the original item.
 
@@ -214,10 +209,12 @@ class RRR_RAGChainOfThought(RAGChainOfThought):
             retrieved_context, indent=4, ensure_ascii=False
         )
         with dspy.context(lm=self.lm, track_usage=True):
-            prediction = self.CoT(**{
-                self.query_field: query,
-                self.context_field: retrieved_context_str,
-            })
+            prediction = self.CoT(
+                **{
+                    self.query_field: query,
+                    self.context_field: retrieved_context_str,
+                }
+            )
         # Keep the rewritten query for logging and info later
         prediction.rephrased_query = rephrased_query
         return prediction

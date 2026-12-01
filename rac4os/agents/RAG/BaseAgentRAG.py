@@ -3,8 +3,8 @@ import dspy
 from ...classification_system import get_classification_system
 from ..._vector_database.Retriever import Retriever
 
+
 class BaseRAGAgent(dspy.Module):
-    
     """
     Classifies an item with the retriever exposed to the model as a tool.
 
@@ -33,17 +33,19 @@ class BaseRAGAgent(dspy.Module):
         agent (dspy.ReAct): the reasoning loop over the search tool.
         lm (dspy.LM): the language model this module pins for its own calls.
     """
+
     def __init__(
         self,
-        classification_name:str,
-        api_key:str,
-        model_name:str,
-        signature:type[dspy.Signature],
-        search_category_tool_doc:str,
-        store:Retriever,
-        codes_to_include:list[str]|None=None,
-        api_base:str|None=None           
-    )->None:
+        classification_name: str,
+        api_key: str,
+        model_name: str,
+        signature: type[dspy.Signature],
+        search_category_tool_doc: str,
+        store: Retriever,
+        codes_to_include: list[str] | None = None,
+        api_base: str | None = None,
+        **generation_kwargs,
+    ) -> None:
         """
         Builds the LM, loads the classification system and wraps the store's `search_category`
         into the agent's single tool.
@@ -54,45 +56,37 @@ class BaseRAGAgent(dspy.Module):
         """
         super().__init__()
 
-
         assert model_name is not None
         assert classification_name is not None
         assert signature is not None
-        
+
         self.signature = signature
         self.search_category_tool_doc = search_category_tool_doc
         self.codes_to_include = codes_to_include
 
         self.lm = dspy.LM(
-            api_key=api_key,
-            api_base=api_base,
-            model=model_name
+            api_key=api_key, api_base=api_base, model=model_name, **generation_kwargs
         )
-        dspy.configure(
-            lm=self.lm,
-            track_usage=True
-        )
+        dspy.configure(lm=self.lm, track_usage=True)
 
         self.classification_name = classification_name
-        self.classification_system = get_classification_system(
-            classification_name
-        )
+        self.classification_system = get_classification_system(classification_name)
 
         self.store = store
-        
+
         self.signature = self.signature
-        
+
         self.agent = dspy.ReAct(
             self.signature,  # type: ignore
             tools=[
                 dspy.Tool(
                     self.store.search_category,
                     name="search_category",
-                    desc= self.search_category_tool_doc
+                    desc=self.search_category_tool_doc,
                 )
             ],
         )
-        
+
     def forward(self, **kwargs: Any) -> dspy.Prediction:
         """
         Classify one item.
@@ -118,8 +112,3 @@ class BaseRAGAgent(dspy.Module):
 
         with dspy.context(lm=self.lm, track_usage=True):
             return self.agent(**kwargs)
-        
-        
-        
-            
-       
