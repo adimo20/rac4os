@@ -52,9 +52,11 @@ cs.get_code_trace("101010")
 ## Benchmark results
 
 Measured on COICOP 2018 against a 1,000-example subsample (25%) of the public
-[Palumbo et al. (2026) dataset](https://doi.org/10.5281/zenodo.18459651). Candidates
-were retrieved with `qwen3-embedding:0.6b`; the models named in the figures are the
-generators that chose among them. Prediction were made on COICOP level 4.
+[Palumbo et al. (2026) dataset](https://doi.org/10.5281/zenodo.18459651); for the work
+behind it, see
+[Palumbo et al. at UNECE (2025)](https://unece.org/sites/default/files/2025-05/GenAI2025_S3_Italy_Palumbo_P.pdf).
+Candidates were retrieved with `qwen3-embedding:0.6b`; the models named in the figures
+are the generators that chose among them. Predictions were made on COICOP level 4.
 
 ![F1 score by COICOP level](img/1_f1_by_level.png)
 
@@ -73,7 +75,7 @@ work around, at the cost of more model calls per item.
 
 One classification, one dataset, one subsample: read these as how the approaches compare
 to each other here, not as a leaderboard. Also note the distribution of the coicop dataset; 
-The dataset only consists out of products in the devision `01` and `02`.
+The dataset only consists out of products in the division `01` and `02`.
 
 The experiments behind both figures are in [`examples/coicop`](examples/coicop):
 `sample.py` draws the subsample from the published dataset, `main.py` runs the RAG agent
