@@ -54,7 +54,7 @@ cs.get_code_trace("101010")
 Measured on COICOP 2018 against a 1,000-example subsample (25%) of the public
 [Palumbo et al. (2026) dataset](https://doi.org/10.5281/zenodo.18459651); for the work
 behind it, see
-[Palumbo et al. at UNECE (2025)](https://unece.org/sites/default/files/2025-05/GenAI2025_S3_Italy_Palumbo_P.pdf).
+[Palumbo & Nunes at UNECE (2025)](https://unece.org/sites/default/files/2025-05/GenAI2025_S3_Italy_Palumbo_P.pdf).
 Candidates were retrieved with `qwen3-embedding:0.6b`; the models named in the figures
 are the generators that chose among them. Predictions were made on COICOP level 4.
 
