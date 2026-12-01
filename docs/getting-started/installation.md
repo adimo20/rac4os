@@ -78,12 +78,42 @@ classifier = SomeClassifier(
 
 Nothing is sent anywhere until you call a classifier.
 
-## Building the documentation
+### Generation settings
 
-```bash
-pip install -e . -r docs/requirements.txt
+The retrieval-based classifiers take any further keyword argument as
+`**generation_kwargs` and forward it to `dspy.LM`, so the decoding parameters are set
+where you build the classifier rather than through a separate LM object:
+
+```python
+classifier = SomeClassifier(
+    classification_name="SPEND_2026",
+    model_name="openai/gpt-4o-mini",
+    api_key="...",
+    temperature=0.0,     # reproducible coding decisions
+    max_tokens=2000,     # headroom for reasoning plus the answer
+    cache=False,         # dspy caches identical calls by default
+    num_retries=3,       # retries on 429 and 5xx, dspy's default
+    seed=42,             # if your provider honours it
+)
 ```
 
-```bash
-mkdocs serve
-```
+`temperature` and `max_tokens` are the two that matter for classification. `dspy.LM`
+leaves both at `None` unless you set them, which means the provider's own defaults
+apply — so if you want coding decisions to be reproducible, set `temperature=0.0`
+yourself rather than assuming it. Give `max_tokens` enough room for the reasoning as
+well as the answer: a chain of thought that is cut off mid-sentence costs a call and
+returns nothing usable, and an agent that runs many steps needs considerably more.
+
+Anything `dspy.LM` does not name itself — `top_p`, `stop`, `reasoning_effort`, a
+provider-specific flag — is handed on to LiteLLM, so whatever your provider accepts can
+be set the same way. An argument your provider does not recognise fails at the first
+call, not at construction.
+
+!!! note
+
+    This applies to the two retrieval-based classifiers, `BaseRAGCoT` and `BaseRAGAgent`,
+    and to everything built on them, including `RAGChainOfThought`, `RAGAgent` and
+    `RRR_RAGChainOfThought`, which forward their keyword arguments down. The hierarchy
+    traversal agent does not take generation settings; it builds its `dspy.LM` from
+    `model_name`, `api_key` and `api_base` alone.
+

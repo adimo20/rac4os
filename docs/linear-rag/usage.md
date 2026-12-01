@@ -37,6 +37,8 @@ classifier = BaseRAGCoT(
     query_field="input_item",                   # which input field is the item
     context_field="retrieved_candidates",       # which input field is the candidate list
     store=store,                                # a filled Retriever
+    temperature=0.0,                            # any further kwarg goes to dspy.LM
+    max_tokens=2000,
 )
 
 prediction = classifier(query="two boxes of A4 paper for the printer", k=3)
@@ -48,6 +50,12 @@ prediction.spend_code
 `forward(query, k, where=None)` performs the retrieval, serialises the candidates to
 JSON, and passes item and context to the generation under the two field names you
 declared. Both `k` and the optional metadata filter are yours to choose per call.
+
+Every keyword argument beyond the ones listed above is collected as
+`**generation_kwargs` and forwarded to `dspy.LM`, which is how decoding is configured —
+`temperature=0.0` for reproducible coding decisions, `max_tokens` large enough that the
+chain of thought and the answer both fit. See
+[Generation settings](../getting-started/installation.md#generation-settings).
 
 ### With a registered configuration
 

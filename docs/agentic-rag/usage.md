@@ -53,6 +53,8 @@ agent = BaseRAGAgent(
         "return. Call it again with different wording if the results do not fit."
     ),
     store=store,
+    temperature=0.0,            # any further kwarg goes to dspy.LM
+    max_tokens=8000,            # a trajectory needs more room than a single generation
 )
 
 prediction = agent(input_item="docking station for the new laptops")

@@ -35,6 +35,7 @@ class BaseRAGCoT(dspy.Module):
         store (Retriever): a filled retriever; this class never indexes.
         codes_to_include (list[str]|None): accepted for symmetry with the other classifiers and otherwise unused. Restrict the candidate space when you fill the store, with `store.index(codes_to_include=[...])`.
         api_base (str|None): base URL of a self-hosted or proxied endpoint; None uses the provider's own.
+        **generation_kwargs (Any): forwarded to `dspy.LM`, e.g. `temperature`, `max_tokens`, `top_p`, `seed`, `cache` or `num_retries`. Anything `dspy.LM` does not name itself is handed on to LiteLLM, so whatever your provider accepts can be set here.
 
     Attributes:
         classification_system (ClassificationSystem): the taxonomy behind `classification_name`.

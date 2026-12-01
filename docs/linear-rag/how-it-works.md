@@ -72,6 +72,7 @@ directions: [Rewrite-Retrieve-Read](rrr.md) improves the single query,
 | `query_field` / `context_field` | which input field holds the item, which the candidates | your signature's field names                       |
 | `dspy.ChainOfThought`           | the generation                                         | built from the signature                           |
 | LM                              | `model_name`, `api_key`, `api_base`                    | [Installation](../getting-started/installation.md) |
+| generation settings             | `temperature`, `max_tokens` and any other `dspy.LM` kwarg | [Generation settings](../getting-started/installation.md#generation-settings) |
 
 The classification system is loaded even though the linear pipeline never traverses it:
 it is there so that the same `classification_name` means the same thing across all

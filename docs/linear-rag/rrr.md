@@ -68,7 +68,8 @@ RAGChainOfThought.CONFIGS["SPEND_2026"] = {
 }
 
 rephraser = QueryRephraser(
-    lm=dspy.LM(api_key="...", model="openai/gpt-4o-mini"),   # the small model
+    lm=dspy.LM(api_key="...", model="openai/gpt-4o-mini",    # the small model
+               temperature=0.7),                             # its own decoding settings
     classification_name=None,                                 # not using the bundled map
     signature=SpendRephrasingSignature,
 )
@@ -79,6 +80,7 @@ classifier = RRR_RAGChainOfThought(
     api_key="...",
     model_name="openai/gpt-4o-mini",             # the classifying model
     store=store,
+    temperature=0.0,                             # settings for the Read step only
 )
 
 prediction = classifier(query="2x A4 Papier Kopierer", k=3)
@@ -87,6 +89,14 @@ prediction = classifier(query="2x A4 Papier Kopierer", k=3)
 `RRR_RAGChainOfThought` subclasses `RAGChainOfThought`, so it reads its signature and
 field names from `CONFIGS` — hence the entry above. The rephraser is passed separately
 because it is a module with its own LM and its own prompt.
+
+That separation extends to the decoding settings: the two steps are configured
+independently. Anything you pass to the classifier reaches the Read step's `dspy.LM` as
+`**generation_kwargs`, while the rewrite step takes its settings from the `dspy.LM` you
+hand to `QueryRephraser`. The two want different things — the Read step benefits from
+`temperature=0.0`, because picking a code is a decision that should not vary between
+runs, whereas a little freedom in the rewrite can help it reach for vocabulary the
+item's own wording does not contain.
 
 !!! tip
 
