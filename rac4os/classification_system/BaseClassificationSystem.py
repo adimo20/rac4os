@@ -3,9 +3,7 @@ from ..dataloaders.BaseDataLoader import ClassificationLoader
 from .._shared.Code import Code
 
 
-
 class ClassificationSystem(ABC):
-
     """
     The uniform interface every `rac4os` classifier is typed against. A classification
     system wraps a loaded taxonomy and answers the structural questions the classifiers
@@ -23,11 +21,8 @@ class ClassificationSystem(ABC):
         loader (ClassificationLoader): the loader that was passed in.
         codes (list[Code]): every record the loader returned.
     """
-    def __init__(
-        self,
-        loader:ClassificationLoader
-    )->None:
 
+    def __init__(self, loader: ClassificationLoader) -> None:
         """
         Loads the taxonomy through the loader and builds the internal registers.
 
@@ -38,10 +33,7 @@ class ClassificationSystem(ABC):
         self.codes = self.loader.load()
         self.__initialise()
 
-    def __initialise(
-        self
-    )->None:
-
+    def __initialise(self) -> None:
         """
         Builds the two registers the derived accessors rely on.
 
@@ -51,24 +43,22 @@ class ClassificationSystem(ABC):
         code's parent.
         """
         self._lookup: dict[str, Code] = {c.code: c for c in self.codes}
-        self._children_register:dict[str, list[Code]] = {c.code: [] for c in self.codes}
-        
+        self._children_register: dict[str, list[Code]] = {
+            c.code: [] for c in self.codes
+        }
+
         for child in self.codes:
-            
             prefixes = self.get_prefixes(code=child.code)
             num_prefixes = len(prefixes)
-            
+
             if (
-                num_prefixes >= 2 and
-                prefixes[num_prefixes-2] in self._children_register
+                num_prefixes >= 2
+                and prefixes[num_prefixes - 2] in self._children_register
             ):
-                self._children_register[prefixes[num_prefixes-2]].append(child)
+                self._children_register[prefixes[num_prefixes - 2]].append(child)
 
     @abstractmethod
-    def get_prefixes(
-        self,
-        code:str
-    )->list[str]:
+    def get_prefixes(self, code: str) -> list[str]:
         """
         Return every prefix of a code, from the broadest level down to the code itself.
 
@@ -83,12 +73,11 @@ class ClassificationSystem(ABC):
             list[str]: the code's prefixes, broadest first, ending with the code itself.
         """
         ...
-    
-    
+
     @abstractmethod
     def get_root_categories(
-        self,        
-    )->list[dict]:
+        self,
+    ) -> list[dict]:
         """
         Return the first level of the taxonomy.
 
@@ -100,11 +89,7 @@ class ClassificationSystem(ABC):
         """
         ...
 
-    def _is_child(
-        self,
-        parent:str,
-        potential_child:str
-    )->bool:
+    def _is_child(self, parent: str, potential_child: str) -> bool:
         """
         Whether one code sits directly below another.
 
@@ -120,15 +105,11 @@ class ClassificationSystem(ABC):
         """
         potential_child_prefixes = self.get_prefixes(potential_child)
         num_prefixes = len(potential_child_prefixes)
-        if num_prefixes < 2: return False
-        return parent == potential_child_prefixes[num_prefixes-2]        
-      
-    def add_code(
-        self, 
-        code:dict,
-        parent:str|None=None
-    ):
-        
+        if num_prefixes < 2:
+            return False
+        return parent == potential_child_prefixes[num_prefixes - 2]
+
+    def add_code(self, code: dict, parent: str | None = None):
         """
         Add a single code to the live system without rebuilding it.
 
@@ -143,17 +124,12 @@ class ClassificationSystem(ABC):
         _code = Code.from_dict(code)
         self._lookup[_code.code] = _code
         if parent:
-            if parent in self._children_register.keys(): 
+            if parent in self._children_register.keys():
                 self._children_register[parent].append(_code)
-            else: 
-                self._children_register[parent] =[_code]
-        
-    
-    def get_code(
-        self,
-        code:str
-    )->Code:
+            else:
+                self._children_register[parent] = [_code]
 
+    def get_code(self, code: str) -> Code:
         """
         Look up the full record for a code.
 
@@ -173,12 +149,8 @@ class ClassificationSystem(ABC):
                 f"Code {code!r} is not in the classification system. "
                 f"Check if your formatting was correct."
             ) from e
-    
-    def get_children(
-        self,
-        code:str
-    )->list[Code]:
-        
+
+    def get_children(self, code: str) -> list[Code]:
         """
         Return the categories directly below a code.
 
@@ -194,11 +166,7 @@ class ClassificationSystem(ABC):
             print(f"Code {code!r} hat no children.")
             raise ValueError(f"Code {code!r} hat no children. Exeption: {e}")
 
-    def get_parent(
-        self, 
-        parent:str
-    )->Code|None:
-        
+    def get_parent(self, parent: str) -> Code | None:
         """
         Return the category directly above a code.
 
@@ -211,15 +179,9 @@ class ClassificationSystem(ABC):
         prefixes = self.get_prefixes(parent)
         num_prefixes = len(prefixes)
         if num_prefixes > 1:
-            return self.get_code(
-                code=prefixes[num_prefixes-2]
-            )
-        
+            return self.get_code(code=prefixes[num_prefixes - 2])
 
-    def get_code_trace(
-        self,
-        code:str
-    )->list[tuple[str, str]]:
+    def get_code_trace(self, code: str) -> list[tuple[str, str]]:
         """
         Return the path from the first level down to a code.
 
@@ -238,8 +200,25 @@ class ClassificationSystem(ABC):
         trace = []
         for prefix in prefixes:
             try:
-                trace.append((prefix,self._lookup[prefix].description))
+                trace.append((prefix, self._lookup[prefix].description))
             except (ValueError, KeyError):
                 continue
         return trace
-           
+
+    def is_valid_code(self, code: str | None) -> bool:
+        """
+        Whether a code belongs to this classification system.
+
+        This is what the classifiers check a generated code against, so it decides what
+        counts as a usable answer. The comparison is exact: a code in the wrong notation,
+        with stray whitespace, or carrying a separator the system does not use is not
+        valid, even when the category it refers to exists. Codes added at runtime with
+        `add_code` are included.
+
+        Parameters:
+            code (str|None): the code to check. None and the empty string are not valid.
+
+        Returns:
+            bool: True if the code is one of this system's codes.
+        """
+        return code in self._lookup

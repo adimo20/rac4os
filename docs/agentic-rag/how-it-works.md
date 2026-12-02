@@ -74,6 +74,7 @@ the classification.
 | `dspy.ReAct`               | the loop                                             | built from signature + tool                        |
 | LM                         | `model_name`, `api_key`, `api_base`                  | [Installation](../getting-started/installation.md) |
 | generation settings        | `temperature`, `max_tokens` and any other `dspy.LM` kwarg | [Generation settings](../getting-started/installation.md#generation-settings) |
+| code validation            | checks the answer is a code of the taxonomy, sets `status` | `output_validation`, `is_valid_code` |
 
 Note the asymmetry with the linear approach: there is no `context_field`, because the
 candidates do not arrive as an input field. They arrive as observations inside the

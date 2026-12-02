@@ -68,7 +68,7 @@ strings works — a hosted API, a self-hosted endpoint, or a local server:
 
 ```python
 classifier = SomeClassifier(
-    classification_name="SPEND_2026",
+    classification_name="SPEND_2026",   # base classes take classification_system=cs
     model_name="openai/gpt-4o-mini",   # provider/model
     api_key="...",
     api_base=None,                      # set for a self-hosted or compatible endpoint
@@ -86,7 +86,7 @@ where you build the classifier rather than through a separate LM object:
 
 ```python
 classifier = SomeClassifier(
-    classification_name="SPEND_2026",
+    classification_name="SPEND_2026",   # base classes take classification_system=cs
     model_name="openai/gpt-4o-mini",
     api_key="...",
     temperature=0.0,     # reproducible coding decisions

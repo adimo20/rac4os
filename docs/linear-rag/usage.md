@@ -20,16 +20,19 @@ call per item, which makes it the approach to try first.
 | Model calls per item | one                                           |
 | Needs a retriever    | yes, filled by you                            |
 | `k` chosen by        | you, per call                                 |
-| Output               | your code field + `explanation` + `reasoning` |
+| Output               | your code field + `explanation` + `reasoning` + `status` |
 
 ## Running it
 
 ```python
 import dspy
+from rac4os.classification_system import get_classification_system
 from rac4os.rag.BaseRAG import BaseRAGCoT
 
+cs = get_classification_system("SPEND_2026")    # or build one yourself
+
 classifier = BaseRAGCoT(
-    classification_name="SPEND_2026",          # a registered dataset name
+    classification_system=cs,                   # the taxonomy object, not a name
     api_key="...",
     model_name="openai/gpt-4o-mini",
     api_base=None,                              # set for a self-hosted endpoint
@@ -50,6 +53,11 @@ prediction.spend_code
 `forward(query, k, where=None)` performs the retrieval, serialises the candidates to
 JSON, and passes item and context to the generation under the two field names you
 declared. Both `k` and the optional metadata filter are yours to choose per call.
+
+The classifier takes the classification system as an object rather than a name, so one
+loaded taxonomy can be shared between several classifiers instead of each parsing the
+source file again. `RAGChainOfThought` below still accepts a name and resolves it for
+you.
 
 Every keyword argument beyond the ones listed above is collected as
 `**generation_kwargs` and forwarded to `dspy.LM`, which is how decoding is configured —
@@ -130,6 +138,43 @@ production coding context the second one is what a human reviewer reads.
     returns, not a measured result. The retrieved candidates and all non-model output
     shown in these docs are real output from the example taxonomy.
 
+## Validating the predicted code
+
+Nothing stops a model from answering with a code that is not in your classification —
+an invented one, a real code written in the wrong notation, or no code at all. The
+classifier checks the answer against the classification system after every call and
+records the outcome on the prediction as `status`:
+
+```python
+prediction = classifier(query="two boxes of A4 paper for the printer", k=3)
+
+prediction.status
+# 'valid_code'
+```
+
+| `status` | what happened |
+| --- | --- |
+| `valid_code` | the predicted code is a code of the classification system |
+| `invalid_code` | it is not — invented, wrongly formatted, or empty |
+| `no_validation` | the check was switched off with `output_validation=False` |
+
+The check is `ClassificationSystem.is_valid_code`, an exact lookup, so a code that is
+right but written differently — `'101010 '` with a trailing space, or the dotted form of
+a taxonomy that writes its codes without separators — counts as invalid. That is
+deliberate: a code you cannot look up is a code you cannot use.
+
+**An invalid prediction is still returned.** The classifier does not raise and does not
+substitute anything, so `status` has to be filtered on rather than caught:
+
+```python
+rows = [{"item": item, "code": p.spend_code, "status": p.status} for item, p in results]
+review = [r for r in rows if r["status"] != "valid_code"]
+```
+
+That is the honest end state for a coding pipeline: auto-code what validated, route the
+rest to a human. Pass `output_validation=False` to skip the lookup and get the model's
+raw answer untouched — `status` is then `no_validation` and nothing has been checked.
+
 ## Classifying many items
 
 A loop is the simplest usage, and `dspy` handles one call at a time:
@@ -206,8 +251,8 @@ the work — every classifier in `rac4os` is a `dspy.Module`, so you can also dr
 
 - **An empty candidate list** almost always means an empty or wrongly named collection.
   `BaseRAGCoT` never indexes — see [Retrievers](../taxonomy/retrievers.md).
-- **`codes_to_include` on the constructor is inert.** It is accepted for symmetry with
-  the other classifiers; restrict the candidate space at `store.index` instead.
+- **The constructor takes no `codes_to_include`.** Restrict the candidate space when
+  you fill the store, with `store.index(codes_to_include=[...])`.
 - **A missing input field raises immediately.** `forward` checks the signature's input
   fields first, so a typo surfaces as
   `ValueError: Missing input fields: ['input_item']` rather than as an obscure failure

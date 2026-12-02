@@ -153,7 +153,7 @@ One retrieval call, one generation call.
 from rac4os.rag.BaseRAG import BaseRAGCoT
 
 classifier = BaseRAGCoT(
-    classification_name="SPEND_2026",
+    classification_system=cs,
     api_key="...",
     model_name="openai/gpt-4o-mini",
     signature=SpendRAGCoTSignature,
@@ -237,7 +237,7 @@ class SpendRAGAgentSignature(dspy.Signature):
     explanation: str = dspy.OutputField(desc="why this category and not the others")
 
 agent = BaseRAGAgent(
-    classification_name="SPEND_2026",
+    classification_system=cs,
     api_key="...",
     model_name="openai/gpt-4o-mini",
     signature=SpendRAGAgentSignature,

@@ -97,7 +97,7 @@ Either pass the two prose pieces to the base class:
 from rac4os.agents.RAG.BaseAgentRAG import BaseRAGAgent
 
 agent = BaseRAGAgent(
-    classification_name="SPEND_2026",
+    classification_system=cs,
     api_key="...",
     model_name="openai/gpt-4o-mini",
     signature=SpendRAGAgentSignature,
@@ -134,7 +134,7 @@ Assuming `cs` and `store` from
 from rac4os.agents.RAG.BaseAgentRAG import BaseRAGAgent
 
 agent = BaseRAGAgent(
-    classification_name="SPEND_2026",
+    classification_system=cs,
     api_key="...",
     model_name="openai/gpt-4o-mini",
     signature=SpendRAGAgentSignature,

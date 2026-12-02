@@ -30,9 +30,9 @@ class FictionRephrasing(dspy.Signature):
 
 
 @pytest.fixture
-def fiction_rag(register_fiction, fiction_store):
+def fiction_rag(fiction, fiction_store):
     return BaseRAGCoT(
-        classification_name=register_fiction,
+        classification_system=fiction,
         api_key=None,                       # local models need no key since v0.2.8
         model_name="ollama_chat/test-model",
         signature=FictionSignature,
@@ -50,9 +50,9 @@ def test_construction_without_api_key(fiction_rag):
     assert fiction_rag.lm.model == "ollama_chat/test-model"
 
 
-def test_construction_does_not_index(register_fiction, make_store):
+def test_construction_does_not_index(fiction, make_store):
     store = make_store()
-    BaseRAGCoT(classification_name=register_fiction, api_key=None, model_name="openai/x",
+    BaseRAGCoT(classification_system=fiction, api_key=None, model_name="openai/x",
                signature=FictionSignature, query_field="character",
                context_field="retrieved_candidates", store=store)
     assert store.collection.count() == 0
@@ -62,16 +62,16 @@ def test_construction_does_not_index(register_fiction, make_store):
     ("not_a_field", "retrieved_candidates"),
     ("character", "not_a_field"),
 ])
-def test_field_names_must_exist_on_signature(register_fiction, make_store, query_field, context_field):
+def test_field_names_must_exist_on_signature(fiction, make_store, query_field, context_field):
     with pytest.raises(AssertionError):
-        BaseRAGCoT(classification_name=register_fiction, api_key=None, model_name="openai/x",
+        BaseRAGCoT(classification_system=fiction, api_key=None, model_name="openai/x",
                    signature=FictionSignature, query_field=query_field,
                    context_field=context_field, store=make_store())
 
 
-def test_model_name_is_required(register_fiction, make_store):
+def test_model_name_is_required(fiction, make_store):
     with pytest.raises(AssertionError):
-        BaseRAGCoT(classification_name=register_fiction, api_key=None, model_name=None,  # type: ignore[arg-type]
+        BaseRAGCoT(classification_system=fiction, api_key=None, model_name=None,  # type: ignore[arg-type]
                    signature=FictionSignature, query_field="character",
                    context_field="retrieved_candidates", store=make_store())
 

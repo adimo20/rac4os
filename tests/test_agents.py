@@ -15,10 +15,21 @@ from rac4os.classification_system.mapping import mapping
 # ---------------------------------------------------------------------------
 
 def _required_config_keys(base_cls) -> set[str]:
-    params = inspect.signature(base_cls.__init__).parameters
-    generic = {"self", "classification_name", "api_key", "model_name", "api_base",
-               "store", "codes_to_include"}
-    return {p for p in params if p not in generic}
+    """What a registry entry has to supply.
+
+    Everything the caller passes at construction time is excluded, as is anything
+    with a default or the **generation_kwargs catch-all, so the set is exactly the
+    parameters that would otherwise be missing.
+    """
+    caller_supplied = {"self", "classification_name", "classification_system",
+                       "api_key", "model_name", "api_base", "store"}
+    return {
+        name
+        for name, p in inspect.signature(base_cls.__init__).parameters.items()
+        if name not in caller_supplied
+        and p.default is inspect.Parameter.empty
+        and p.kind is not inspect.Parameter.VAR_KEYWORD
+    }
 
 
 @pytest.mark.parametrize("name, config", list(nav_registry.items()))

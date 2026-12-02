@@ -121,11 +121,18 @@ prediction.spend_code
 prediction.explanation
 # 'Chosen 101010 because the item is copying paper for a printer; 101020 covers hygiene
 #  paper and was rejected.'
+
+prediction.status
+# 'valid_code'
 ```
 
 !!! note
 
     Illustrative output — the shape of the prediction, not a measured result.
+
+Read `status` together with `rephrased_query`: an `invalid_code` next to a rewrite that
+drifted away from the item points at the rewrite step rather than at the generator. See
+[Validating the predicted code](usage.md#validating-the-predicted-code).
 
 `rephrased_query` is the diagnostic that makes this approach worth its extra call. Log
 it. If the rewrites read like labels from your taxonomy, the step is doing its job; if

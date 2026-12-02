@@ -1,8 +1,11 @@
-from typing import Literal
 import json
+from typing import Literal
+
 import dspy
-from .BaseRAG import BaseRAGCoT
+
+from ..classification_system.registry import get_classification_system
 from . import registry
+from .BaseRAG import BaseRAGCoT
 
 
 class RAGChainOfThought(BaseRAGCoT):
@@ -14,9 +17,15 @@ class RAGChainOfThought(BaseRAGCoT):
     either add an entry to `CONFIGS` or construct `BaseRAGCoT` directly and pass the
     signature and field names yourself; both are the same code path.
 
+    The classification system is resolved from `classification_name` unless you pass a
+    `classification_system` of your own, which is what lets one already-built taxonomy be
+    shared between classifiers instead of being loaded again per classifier.
+
     Parameters:
         classification_name (str): a key of `CONFIGS`.
-        **kwargs (Any): forwarded to `BaseRAGCoT`, e.g. `store`, `api_key`, `model_name`.
+        **kwargs (Any): forwarded to `BaseRAGCoT`, e.g. `store`, `api_key`, `model_name`,
+            `output_validation`, or a `classification_system` to use instead of the one
+            `classification_name` would resolve to.
     """
 
     CONFIGS = {  # noqa: RUF012
@@ -53,7 +62,9 @@ class RAGChainOfThought(BaseRAGCoT):
         Looks the configuration up in `CONFIGS` and hands it to `BaseRAGCoT`.
 
         Anything you pass yourself is forwarded unchanged, so a bundled signature or field name
-        can be overridden per call.
+        can be overridden per call. The classification system is built from
+        `classification_name`, unless one was passed in, in which case that one is used and
+        the name only selects the configuration.
 
         Raises:
             ValueError: if `classification_name` has no entry in `CONFIGS`.
@@ -62,10 +73,12 @@ class RAGChainOfThought(BaseRAGCoT):
             raise ValueError(f"Unknown classification system: {classification_name}")
 
         super().__init__(
-            classification_name=classification_name,
+            classification_system=kwargs.pop("classification_system", None)
+            or get_classification_system(classification_name),
             **self.CONFIGS[classification_name],
             **kwargs,
         )
+        self.classification_name = classification_name
 
 
 # ---------------------------------------------------------------------------
@@ -92,7 +105,7 @@ class QueryRephraser(dspy.Module):
         self,
         lm: dspy.LM,
         classification_name: str | None,
-        signature: dspy.Signature | None = None,
+        signature: type[dspy.Signature] | None = None,
     ) -> None:
         """
         Picks the rephrasing signature and builds the one-shot predictor that runs it.
@@ -163,8 +176,10 @@ class RRR_RAGChainOfThought(RAGChainOfThought):
        dropped is not lost.
 
     Parameters (on top of `RAGChainOfThought`):
-        rephraser_lm (dspy.LM | None) - LM for the rewrite step; None reuses
-            the Read step's `self.lm`.
+        rephraser (QueryRephraser) - the rewrite step, with its own LM and prompt. The
+            two steps are configured independently: `**generation_kwargs` passed here
+            reach the Read step, while the rewrite step takes its settings from the
+            `dspy.LM` given to the rephraser.
     """
 
     def __init__(
@@ -201,7 +216,11 @@ class RRR_RAGChainOfThought(RAGChainOfThought):
             where (dict|None): metadata filter passed straight to the store.
 
         Returns:
-            dspy.Prediction: the signature's output fields, `reasoning`, and `rephrased_query`.
+            dspy.Prediction: the signature's output fields, `reasoning`, `rephrased_query`, and `status`.
+
+        `status` is set exactly as in `BaseRAGCoT.forward`. Read it together with
+        `rephrased_query`: an `"invalid_code"` next to a rewrite that drifted away from the
+        item points at the rewrite step, not at the generator.
         """
         rephrased_query = self.rephrasing_module(query=query).rephrased_query
         retrieved_context = self.store.search_category(rephrased_query, k, where=where)
@@ -217,4 +236,17 @@ class RRR_RAGChainOfThought(RAGChainOfThought):
             )
         # Keep the rewritten query for logging and info later
         prediction.rephrased_query = rephrased_query
+
+        if not self.output_validation:
+            prediction.status = "no_validation"
+            return prediction
+
+        predicted_code = prediction.get(self.output_code_key)
+
+        prediction.status = (
+            "valid_code"
+            if self.classification_system.is_valid_code(code=predicted_code)
+            else "invalid_code"
+        )
+
         return prediction

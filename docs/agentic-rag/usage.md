@@ -19,13 +19,16 @@ came back, and searches again when the results do not fit.
 | Model calls per item | several (one per step, plus the final answer) |
 | Needs a retriever | yes, filled by you |
 | `k` chosen by | the model, per call |
-| Output | your code field + `explanation` + `trajectory` |
+| Output | your code field + `explanation` + `trajectory` + `status` |
 
 ## Running it
 
 ```python
 import dspy
+from rac4os.classification_system import get_classification_system
 from rac4os.agents.RAG.BaseAgentRAG import BaseRAGAgent
+
+cs = get_classification_system("SPEND_2026")    # or build one yourself
 
 
 class SpendRAGAgentSignature(dspy.Signature):
@@ -42,7 +45,7 @@ class SpendRAGAgentSignature(dspy.Signature):
 
 
 agent = BaseRAGAgent(
-    classification_name="SPEND_2026",
+    classification_system=cs,       # the taxonomy object, not a name
     api_key="...",
     model_name="openai/gpt-4o-mini",
     api_base=None,
@@ -137,6 +140,43 @@ then `_1`, and so on. Three things are worth logging from it:
 - **whether the correct code ever appeared in an observation** — if it did and the agent
   still answered wrongly, that is a prompt problem, not a retrieval problem.
 
+## Validating the predicted code
+
+Nothing stops a model from answering with a code that is not in your classification —
+an invented one, a real code written in the wrong notation, or no code at all. The
+classifier checks the answer against the classification system after every call and
+records the outcome on the prediction as `status`:
+
+```python
+prediction = classifier(input_item="docking station for the new laptops")
+
+prediction.status
+# 'valid_code'
+```
+
+| `status` | what happened |
+| --- | --- |
+| `valid_code` | the predicted code is a code of the classification system |
+| `invalid_code` | it is not — invented, wrongly formatted, or empty |
+| `no_validation` | the check was switched off with `output_validation=False` |
+
+The check is `ClassificationSystem.is_valid_code`, an exact lookup, so a code that is
+right but written differently — `'101010 '` with a trailing space, or the dotted form of
+a taxonomy that writes its codes without separators — counts as invalid. That is
+deliberate: a code you cannot look up is a code you cannot use.
+
+**An invalid prediction is still returned.** The classifier does not raise and does not
+substitute anything, so `status` has to be filtered on rather than caught:
+
+```python
+rows = [{"item": item, "code": p.spend_code, "status": p.status} for item, p in results]
+review = [r for r in rows if r["status"] != "valid_code"]
+```
+
+That is the honest end state for a coding pipeline: auto-code what validated, route the
+rest to a human. Pass `output_validation=False` to skip the lookup and get the model's
+raw answer untouched — `status` is then `no_validation` and nothing has been checked.
+
 ## Common pitfalls
 
 - **Structured-output failures.** The agent depends on the model following `dspy`'s
@@ -144,8 +184,8 @@ then `_1`, and so on. Three things are worth logging from it:
   at this and produce parser errors that are not classification errors. If a model throws
   these frequently, it is not usable in this approach even if it performs well in the
   [linear](../linear-rag/usage.md) one.
-- **`codes_to_include` is inert.** The agent does not index, so narrowing happens at
-  `store.index(codes_to_include=[...])`.
+- **The constructor takes no `codes_to_include`.** The agent does not index, so
+  narrowing happens at `store.index(codes_to_include=[...])`.
 - **The tool description does real work.** `search_category_tool_doc` is what the model
   reads when deciding how to call the retriever — including that it may pass `k`. A vague
   tool description produces one timid search and no re-query.

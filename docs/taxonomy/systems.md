@@ -45,9 +45,14 @@ class SpendTaxonomy(ClassificationSystem):
 **The rule `get_prefixes` must satisfy: return the ancestors of the code in order, ending
 with the code itself.** The parent of a code is then its second-to-last prefix, and that
 single convention is what the base class uses to build its children register and to
-answer every navigation call. Get it right and `get_children`, `get_parent`, `get_code`
-and `get_code_trace` all work; get it wrong and they fail in the two recognisable ways
-described below.
+answer every navigation call. Get it right and `get_children`, `get_parent`, `get_code`,
+`get_code_trace` and `is_valid_code` all work; get it wrong and they fail in the two
+recognisable ways described below.
+
+`is_valid_code` is the one the classifiers call themselves: after every classification
+they check the generated code against your system with it and record the outcome on the
+prediction as `status`. It is an exact lookup, so whatever notation you decided on in
+`get_prefixes` is also the notation a model has to produce to be counted correct.
 
 `get_root_categories` returns the top-level entries as `{code, description}` dicts. It is
 the only place where "where does a search start?" is answered, and it is the first thing

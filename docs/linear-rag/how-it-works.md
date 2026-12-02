@@ -71,6 +71,7 @@ directions: [Rewrite-Retrieve-Read](rrr.md) improves the single query,
 | signature                       | the system prompt and the I/O contract                 | [Prompt Overview](prompts.md)                      |
 | `query_field` / `context_field` | which input field holds the item, which the candidates | your signature's field names                       |
 | `dspy.ChainOfThought`           | the generation                                         | built from the signature                           |
+| code validation                 | checks the answer is a code of the taxonomy, sets `status` | `output_validation`, `is_valid_code`           |
 | LM                              | `model_name`, `api_key`, `api_base`                    | [Installation](../getting-started/installation.md) |
 | generation settings             | `temperature`, `max_tokens` and any other `dspy.LM` kwarg | [Generation settings](../getting-started/installation.md#generation-settings) |
 

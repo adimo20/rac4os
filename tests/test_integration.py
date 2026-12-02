@@ -64,7 +64,7 @@ def test_retrieval_recall_at_5(ollama_fiction_store, input_text, expected_code):
     ("Darth Vader Sith Lord", "112"),      
     ("Han Solo Rebellion", "121"),           
 ])
-def test_rag_classifier_end_to_end(ollama_fiction_store, register_fiction, input_text, expected_code):
+def test_rag_classifier_end_to_end(ollama_fiction_store, fiction, input_text, expected_code):
     import dspy
     from rac4os.rag.BaseRAG import BaseRAGCoT
 
@@ -76,7 +76,7 @@ def test_rag_classifier_end_to_end(ollama_fiction_store, register_fiction, input
         fiction_code: str = dspy.OutputField()
         explanation: str = dspy.OutputField()
 
-    rag = BaseRAGCoT(classification_name=register_fiction, api_key=API_KEY, model_name=LLM_MODEL,
+    rag = BaseRAGCoT(classification_system=fiction, api_key=API_KEY, model_name=LLM_MODEL,
                      api_base=None, signature=Sig, query_field="character",
                      context_field="retrieved_candidates", store=ollama_fiction_store)
     prediction = rag(query=input_text, k=8, where={"level": 3})

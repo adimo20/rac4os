@@ -132,7 +132,7 @@ Either pass the three configuration values directly to the base class:
 from rac4os.rag.BaseRAG import BaseRAGCoT
 
 classifier = BaseRAGCoT(
-    classification_name="SPEND_2026",
+    classification_system=cs,
     api_key="...",
     model_name="openai/gpt-4o-mini",
     signature=SpendRAGCoTSignature,
@@ -238,7 +238,7 @@ class SpendRAGCoTSignature(dspy.Signature):
 
 # 4. classify -------------------------------------------------------------
 classifier = BaseRAGCoT(
-    classification_name="SPEND_2026",
+    classification_system=cs,
     api_key="...",
     model_name="openai/gpt-4o-mini",
     signature=SpendRAGCoTSignature,
@@ -248,6 +248,8 @@ classifier = BaseRAGCoT(
 )
 
 prediction = classifier(query="two boxes of A4 paper for the printer", k=3)
+print(prediction.status)
+# valid_code
 print(prediction.spend_code, "|", prediction.explanation)
 # 101010 | Chosen 101010 because the item is copying paper, which that category covers ...
 ```
