@@ -1,0 +1,10 @@
+/* Material pins the whole layout (nav + content + table of contents) to
+   .md-grid { max-width: 61rem }, which leaves a wide screen mostly empty with the
+   page floating in the middle. Widen it; this only takes effect above the old
+   cap, so narrow screens and mobile are untouched.
+
+   The value is in rem on purpose, so it scales with the root font size Material
+   steps up at 100em and 125em. Change this one number to taste. */
+.md-grid {
+  max-width: 76rem;
+}

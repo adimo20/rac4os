@@ -2,7 +2,7 @@
 
 **📖 Documentation: <https://adimo20.github.io/rac4os/>**
 
-`rac4os` is an experimental prototype for applying Retrieval-Augmented Generation (RAG)
+`rac4os` is an experimental package for applying Retrieval-Augmented Generation (RAG)
 to classification tasks based on hierarchical statistical taxonomies. It is aimed at
 practitioners in official statistics, the social sciences and economics who want to
 classify free-text data against statistical taxonomies with RAG-based and agentic

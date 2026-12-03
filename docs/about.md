@@ -1,7 +1,7 @@
 # About
 
 `rac4os` — Retrieval Augmented Classification for Official Statistics — is an
-experimental prototype for classifying free text against hierarchical statistical
+experimental package for classifying free text against hierarchical statistical
 taxonomies with retrieval-augmented and agentic approaches.
 
 ## License

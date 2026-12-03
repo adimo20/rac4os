@@ -8,7 +8,6 @@ copyright: Copyright &copy; 2026 Adrian Montag — EUPL v. 1.2
 theme:
   name: material
   features:
-    - navigation.sections
     - navigation.indexes
     - navigation.top
     - content.code.copy
@@ -25,8 +24,17 @@ theme:
         icon: material/weather-sunny
         name: Switch to light mode
 
+extra_css:
+  - stylesheets/extra.css
+
 plugins:
   - search
+  # "Last updated" per page, taken from git. fallback_to_build_date keeps the
+  # build working in a shallow clone; for real dates CI needs fetch-depth: 0.
+  - git-revision-date-localized:
+      enable_creation_date: false
+      fallback_to_build_date: true
+      type: date
   - mkdocstrings:
       handlers:
         python:
@@ -37,6 +45,9 @@ plugins:
             show_symbol_type_heading: true
             members_order: source
             separate_signature: true
+            signature_crossrefs: true
+            docstring_section_style: table
+            filters: ["!^_[^_]", "!^__initialise"]
             heading_level: 3
 
 markdown_extensions:
@@ -51,6 +62,12 @@ markdown_extensions:
   - pymdownx.superfences
   - pymdownx.inlinehilite
   - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  # Lets a page embed a real file, so an example cannot drift from the code.
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
 
 nav:
   - Home: index.md
