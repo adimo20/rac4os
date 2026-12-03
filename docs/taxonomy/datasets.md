@@ -152,10 +152,7 @@ documentation included under `rac4os/_data/`:
 | `COICOP_2018`         | Eurostat/UN structure spreadsheet       |
 | `SEA_2021`            | Klassifikationsserver XML               |
 | `SEA_2021_REPHRASED`  | JSON, refined descriptions              |
-| `WZ_2008`             | Klassifikationsserver XML               |
-| `KLDB_2010`           | Klassifikationsserver XML               |
 | `ICATUS_2016`         | UN CSV table                            |
-| `NAF_rev2`            | JSON                                    |
 
 They are worked examples of the three steps on this page, nothing more. If your source is
 a Klassifikationsserver XML export, the `"KLASS_SERVER"` loader already reads it and you

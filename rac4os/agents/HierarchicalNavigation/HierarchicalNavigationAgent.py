@@ -21,7 +21,7 @@ class HierarchicalNavigationAgent(BaseHierarchicalNavigationAgent):
 
     def __init__(
         self,
-        classification_name:Literal["COICOP_2018", "ICATUS_2016", "NAF_rev2", "SEA_2021"],
+        classification_name:Literal["COICOP_2018", "ICATUS_2016", "SEA_2021"],
         **kwargs,
     ) -> None:
         """

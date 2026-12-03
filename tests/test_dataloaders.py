@@ -14,7 +14,7 @@ from rac4os.dataloaders.registry import get_loader, register
 # registry and base class
 # ---------------------------------------------------------------------------
 
-@pytest.mark.parametrize("name", ["KLASS_SERVER", "COICOP", "ICATUS", "NACE", "JSON"])
+@pytest.mark.parametrize("name", ["KLASS_SERVER", "COICOP", "ICATUS", "JSON"])
 def test_builtin_loaders_are_registered(name):
     assert name in dl_registry._REGISTRY_DL
 
@@ -94,13 +94,6 @@ def test_icatus_loader_flattens_three_code_columns():
     assert len(codes) == 230
     assert by_code["1"].level == 1 and by_code["11"].level == 2 and by_code["110"].level == 3
     assert set(by_code["110"].details) == {"includes", "excludes", "keywords"}
-
-
-def test_nace_loader():
-    codes = get_loader("NACE", make_path("NACE_Rev2.1_Structure_Explanatory_Notes_EN.xlsx")).load()
-    assert len(codes) > 500
-    assert all(isinstance(c.level, int) for c in codes)
-    assert all("parent_code" in c.details for c in codes)
 
 
 def test_json_loader_on_bundled_rephrased_sea():

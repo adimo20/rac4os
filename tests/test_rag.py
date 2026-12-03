@@ -120,7 +120,7 @@ def test_registered_configs_are_consistent(name, config):
 
 def test_unknown_classification_raises(make_store):
     with pytest.raises(ValueError, match="Unknown classification system"):
-        RAGChainOfThought(classification_name="WZ_2008", api_key=None,  # type: ignore[arg-type]
+        RAGChainOfThought(classification_name="NOT_A_DATASET", api_key=None,  # type: ignore[arg-type]
                           model_name="openai/x", store=make_store())
 
 
@@ -155,7 +155,7 @@ def test_rephraser_custom_signature():
 
 def test_rephraser_needs_name_or_signature():
     with pytest.raises(AssertionError, match="No rephrasing signature"):
-        QueryRephraser(lm=dspy.LM("openai/x"), classification_name="WZ_2008")
+        QueryRephraser(lm=dspy.LM("openai/x"), classification_name="NOT_A_DATASET")
 
 
 def test_rephraser_registered_name_wins_over_custom_signature():

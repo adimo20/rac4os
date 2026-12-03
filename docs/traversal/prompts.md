@@ -11,7 +11,6 @@ receives.
 | --------------------- | ------------------------------------------- |
 | `COICOP_2018`         | `CoicopHierarchicalSearchAgentSignature`    |
 | `ICATUS_2016`         | `IcatusHierarchicalSearchAgentSignature`    |
-| `NAF_rev2`            | `NafHierarchicalSearchAgentSignature`       |
 | `SEA_2021`            | `SeaHierarchicalSearchAgentSignature`       |
 | `SEA_2021_REPHRASED`  | `SeaHierarchicalSearchAgentSignature`       |
 
@@ -85,7 +84,5 @@ pass the signature and the four strings straight to
 ::: rac4os.agents.HierarchicalNavigation.registry.CoicopHierarchicalSearchAgentSignature
 
 ::: rac4os.agents.HierarchicalNavigation.registry.IcatusHierarchicalSearchAgentSignature
-
-::: rac4os.agents.HierarchicalNavigation.registry.NafHierarchicalSearchAgentSignature
 
 ::: rac4os.agents.HierarchicalNavigation.registry.SeaHierarchicalSearchAgentSignature

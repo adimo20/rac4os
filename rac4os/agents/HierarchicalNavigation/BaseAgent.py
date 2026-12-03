@@ -7,7 +7,7 @@ from ...classification_system.BaseClassificationSystem import (
 
 
 RegisteredClassifications = Literal[
-    "COICOP_2018", "ICATUS_2016", "NAF_rev2", "SEA_2021"
+    "COICOP_2018", "ICATUS_2016", "SEA_2021"
 ]
 
 

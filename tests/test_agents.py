@@ -64,7 +64,7 @@ def nav_agent():
 
 def test_navigation_unknown_classification_raises():
     with pytest.raises(ValueError, match="Unknown classification system"):
-        HierarchicalNavigationAgent(classification_name="WZ_2008",  # type: ignore[arg-type]
+        HierarchicalNavigationAgent(classification_name="NOT_A_DATASET",  # type: ignore[arg-type]
                                     api_key=None, model_name="openai/x")
 
 
@@ -146,7 +146,7 @@ def rag_agent(make_store):
 def test_rag_agent_unknown_classification_raises(make_store):
     from rac4os.agents.RAG.RAGAgent import RAGAgent
     with pytest.raises(ValueError, match="Unknown classification system"):
-        RAGAgent(classification_name="WZ_2008", api_key=None,  # type: ignore[arg-type]
+        RAGAgent(classification_name="NOT_A_DATASET", api_key=None,  # type: ignore[arg-type]
                  model_name="openai/x", store=make_store())
 
 

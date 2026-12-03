@@ -20,4 +20,3 @@ See [Data Loaders](../taxonomy/loaders.md) for how to write one.
 
 ::: rac4os.dataloaders.loaders.ICATUSLoader
 
-::: rac4os.dataloaders.loaders.NaceDataLoader

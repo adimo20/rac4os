@@ -1,8 +1,7 @@
-from .registry import get_loader, register  
 from .loaders import (
     CoicopDataLoader,
-    NaceDataLoader,
+    ICATUSLoader,
     KlassServerDataLoader,
     PredefinedJsonLoader,
-    ICATUSLoader
 )
+from .registry import get_loader, register

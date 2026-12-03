@@ -1,4 +1,5 @@
 from . import (
+    __version__,
     _data,
     _shared,
     agents,
@@ -10,6 +11,7 @@ from . import (
 )
 
 __all__ = [
+    "__version__",
     "_data",
     "_shared",
     "agents",
