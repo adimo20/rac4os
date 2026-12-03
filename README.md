@@ -105,7 +105,7 @@ Licensed under the EUPL v. 1.2
 @software{montag_rac4os,
   author  = {Montag, Adrian},
   title   = {{rac4os}: Retrieval Augmented Classification for Official Statistics},
-  version = {0.2.14},
+  version = {0.2.15},
   year    = {2026},
   url     = {https://github.com/adimo20/rac4os},
   license = {EUPL-1.2}
