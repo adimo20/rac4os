@@ -1,17 +1,32 @@
 """VectorStore: embedding backend selection, indexing and retrieval (offline)."""
+
+import importlib
 import json
+import sys
 
 import pytest
 
-pytest.importorskip("chromadb", reason="vector store needs an extra: pip install 'rac4os[ollama]'")
+import rac4os._vector_database.vector_store as vs
+from rac4os._vector_database.vector_store import VectorStore, get_ef
 
-import rac4os._vector_database.vector_store as vs  # noqa: E402
-from rac4os._vector_database.vector_store import VectorStore, get_ef  # noqa: E402
+# ---------------------------------------------------------------------------
+# catch missing extras
+# ---------------------------------------------------------------------------
+
+
+def test_missing_chromadb_names_the_extras(monkeypatch):
+    monkeypatch.setitem(sys.modules, "chromadb", None)  # as if no extra were installed
+    monkeypatch.delitem(
+        sys.modules, "rac4os._vector_database.vector_store", raising=False
+    )
+    with pytest.raises(ImportError, match=r"rac4os\[local\]"):
+        importlib.import_module("rac4os._vector_database.vector_store")
 
 
 # ---------------------------------------------------------------------------
 # get_ef
 # ---------------------------------------------------------------------------
+
 
 def test_get_ef_unknown_type_raises_value_error():
     with pytest.raises(ValueError, match="Unknown embedding function: 'cohere'"):
@@ -23,16 +38,27 @@ def test_get_ef_forwards_kwargs(fake_ef):
     assert ef.kwargs == {"model_name": "m", "url": "http://x"}
 
 
-@pytest.mark.parametrize("backend, extra", [
-    ("ollama", "ollama"), ("openai", "openai"), ("sentence_transformers", "local"),
-])
-@pytest.mark.parametrize("error", [
-    ImportError("No module named 'x'"),
-    ValueError("The x python package is not installed. Please install it"),
-])
-def test_get_ef_missing_package_points_to_the_right_extra(monkeypatch, backend, extra, error):
+@pytest.mark.parametrize(
+    "backend, extra",
+    [
+        ("ollama", "ollama"),
+        ("openai", "openai"),
+        ("sentence_transformers", "local"),
+    ],
+)
+@pytest.mark.parametrize(
+    "error",
+    [
+        ImportError("No module named 'x'"),
+        ValueError("The x python package is not installed. Please install it"),
+    ],
+)
+def test_get_ef_missing_package_points_to_the_right_extra(
+    monkeypatch, backend, extra, error
+):
     def raises(**kwargs):
         raise error
+
     monkeypatch.setitem(vs._EMEBEDDIG_FUNCTIONS, backend, raises)
     with pytest.raises(ImportError, match=rf'pip install "rac4os\[{extra}\]"'):
         get_ef(backend)
@@ -41,6 +67,7 @@ def test_get_ef_missing_package_points_to_the_right_extra(monkeypatch, backend, 
 def test_get_ef_other_value_errors_are_not_rewritten(monkeypatch):
     def raises(**kwargs):
         raise ValueError("model_name must be set")
+
     monkeypatch.setitem(vs._EMEBEDDIG_FUNCTIONS, "ollama", raises)
     with pytest.raises(ValueError, match="model_name must be set"):
         get_ef("ollama")
@@ -49,6 +76,7 @@ def test_get_ef_other_value_errors_are_not_rewritten(monkeypatch):
 # ---------------------------------------------------------------------------
 # construction
 # ---------------------------------------------------------------------------
+
 
 def test_new_store_is_empty(make_store):
     store = make_store()
@@ -71,6 +99,7 @@ def test_store_persists_between_instances(make_store, fiction):
 # index
 # ---------------------------------------------------------------------------
 
+
 def test_index_all_codes(fiction_store, fiction):
     assert fiction_store.collection.count() == len(fiction.codes)
 
@@ -88,13 +117,17 @@ def test_index_ids_are_deterministic(fiction_store):
 
 
 def test_index_embeds_only_the_description(fiction_store):
-    got = fiction_store.collection.get(ids=["id_111"], include=["documents", "metadatas"])
+    got = fiction_store.collection.get(
+        ids=["id_111"], include=["documents", "metadatas"]
+    )
     assert got["documents"] == ["Jedi and light side Force users"]
     assert "description" not in got["metadatas"][0]
 
 
 def test_index_flattens_details_to_json(fiction_store):
-    meta = fiction_store.collection.get(ids=["id_111"], include=["metadatas"])["metadatas"][0]
+    meta = fiction_store.collection.get(ids=["id_111"], include=["metadatas"])[
+        "metadatas"
+    ][0]
     assert meta["code"] == "111"
     assert meta["level"] == 3
     details = json.loads(meta["details"])
@@ -109,8 +142,12 @@ def test_reindexing_does_not_duplicate(fiction_store, fiction):
 
 @pytest.mark.parametrize("batch_size", [1, 5, 100])
 def test_batch_size_does_not_change_result(fake_ef, tmp_path, fiction, batch_size):
-    store = VectorStore("batched", str(tmp_path), embedding_function_type="fake",
-                        embedding_batch_size=batch_size)
+    store = VectorStore(
+        "batched",
+        str(tmp_path),
+        embedding_function_type="fake",
+        embedding_batch_size=batch_size,
+    )
     store.index(classification_system=fiction)
     assert store.collection.count() == len(fiction.codes)
 
@@ -118,6 +155,7 @@ def test_batch_size_does_not_change_result(fake_ef, tmp_path, fiction, batch_siz
 # ---------------------------------------------------------------------------
 # search_category
 # ---------------------------------------------------------------------------
+
 
 def test_search_returns_k_records_with_description(fiction_store):
     results = fiction_store.search_category("Jedi", k=3)

@@ -6,7 +6,7 @@ class Code:
     """
     The code class works a the base datatype for storing, retrieving and working with 
     codes from the classification systems. More or less every hierarchical classification
-    system in official statistics, like NACE or COICOP haven a extensive documentation available, 
+    system in official statistics, like SEA or COICOP haven a extensive documentation available, 
     what always contains 
     * `code` - Code in Form of digitis, e.g. 01111
     * `description` - overall description of the content of the code, e.g. Cereals (ND)

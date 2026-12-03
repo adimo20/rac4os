@@ -9,8 +9,9 @@ class KlassServerDataloader(ClassificationLoader):
   Loader for the XML exports of the German Klassifikationsserver, registered under
   "KLASS_SERVER".
 
-  One loader covers every classification published there, which is why SEA, WZ and KldB
-  all share it: the export format is the same and only the file differs. The explanatory
+  One loader covers every classification published there: the export format is the same
+  and only the file differs, so pointing it at another Klassifikationsserver export is
+  all it takes to load one. The explanatory
   notes are parsed out of the nested detail elements into `details`, and empty detail
   dicts are removed so that a category without notes does not carry an empty field into
   the prompt.

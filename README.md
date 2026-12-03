@@ -24,8 +24,8 @@ Three approaches to classification are available:
 All three are built on two shared components you can adapt: a **classification system**
 (the uniform interface to your taxonomy) and a **retriever** (semantic search over your
 categories). Both are built around _your_ classification — you describe it once, and
-every approach works on it. Worked entries for several official classifications (COICOP,
-SEA, WZ, KldB, ICATUS, NAF) ship with the package as examples.
+every approach works on it. Worked entries for three official classifications (COICOP
+2018, SEA 2021, ICATUS 2016) ship with the package as examples.
 
 ## Install
 
@@ -58,14 +58,15 @@ behind it, see
 Candidates were retrieved with `qwen3-embedding:0.6b`; the models named in the figures
 are the generators that chose among them. Predictions were made on COICOP level 4.
 
-![F1 score by COICOP level](img/1_f1_by_level.png)
+![F1 score by COICOP level](https://raw.githubusercontent.com/adimo20/rac4os/master/img/1_f1_by_level.png)
+
 
 Accuracy is governed by how fine the target level is. Every model stays above 0.96 at
 the two-digit division, where they are within 0.016 of each other, and the spread only
 opens up further down: at the four-digit subclass it reaches 0.145, between 0.852 for
 DeepSeek V4.1 Flash and 0.707 for Solar Mini 4.5. 
 
-![Subclass-level F1: RAG agent vs. Rephrase-Retrieve-Respond pipeline](img/2_f1_agent_vs_pipeline_subclass.png)
+![Subclass-level F1: RAG agent vs. Rephrase-Retrieve-Respond pipeline](https://raw.githubusercontent.com/adimo20/rac4os/master/img/2_f1_agent_vs_pipeline_subclass.png)
 
 At the most detailed level the agentic approach beats the linear
 Rephrase-Retrieve-Respond pipeline for every model tested, by between 0.036 and 0.069

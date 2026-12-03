@@ -1,6 +1,6 @@
 """
 Draws a sample of n cases from the coicop benchmark dataset and saves it to the folder examples/coicop/data.
-The coicop benchmark data that should be used here comes from the `Deutsche Bundesbank` and their classification at
+The coicop benchmark data that should be used here comes from the following authors and their classification at
 scale project.
 
 ```bibtex

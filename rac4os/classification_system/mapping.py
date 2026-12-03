@@ -13,14 +13,6 @@ def make_path(filename:str):
     return Path(__file__).resolve().parent.parent / "_data" / filename
 
 mapping = {
-    "NAF_rev2":{
-        "classification_system":"NAF_rev2", 
-        "loader_name":"JSON", 
-        "data_path":make_path("NAF_INSEE.json"), 
-        "metadata":{
-            "url":"https://unstats.un.org/unsd/demographic-social/time-use/icatus-2016/tableview",
-        }
-    },
     "ICATUS_2016":{
         "classification_system":"ICATUS", 
         "loader_name":"ICATUS", 
@@ -53,22 +45,6 @@ mapping = {
         "data_path":make_path("COICOP_2018_English_structure.xlsx"), 
         "metadata":{
             "url":"",
-        }
-    },
-    "WZ_2008":{
-        "classification_system":"WZ",      
-        "loader_name":"KLASS_SERVER",
-        "data_path":make_path("wz2008.xml"),
-        "metadata":{
-            "url":"https://klassifikationsserver.de/klassService/thyme/variant/wz2008"
-        }
-    },
-    "KLDB_2010":{
-        "classification_system":"KLDB",      
-        "loader_name":"KLASS_SERVER",
-        "data_path":make_path("kldb_2010.xml"),
-        "metadata":{
-            "url":"https://klassifikationsserver.de/klassService/thyme/variant/kldb2010"
         }
     }
 }

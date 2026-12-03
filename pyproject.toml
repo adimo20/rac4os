@@ -1,11 +1,14 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "rac4os"
 version = "0.2.14"
+description = "Retrieval-augmented classification of free text into hierarchical statistical taxonomies"
+readme = "README.md"
 requires-python = ">=3.12"
+license =  "EUPL-1.2"
 license-files = ["LICENSE"]
 authors = [{ name = "Adrian Montag", email = "adrimontag@gmail.com" }]
 keywords = [
@@ -13,7 +16,6 @@ keywords = [
     "icatus",
     "coicop",
     "sea",
-    "nace",
     "household-survey",
     "official-statistics",
 ]
@@ -27,26 +29,26 @@ classifiers = [
     "Programming Language :: Python :: 3.13",   
     "Programming Language :: Python :: 3.14",   
     "Programming Language :: Python :: 3.15",   
-    "Operating System :: OS Independent",
-    "Typing :: Typed",
+    "Operating System :: OS Independent"
 ]
-dependencies = [
-    "pandas",
-    "openpyxl",
-    "dspy",
-]
+dependencies = ["pandas>=2", "openpyxl", "dspy>=3.0,<3.5"]
 
 [project.optional-dependencies]
 local  = ["chromadb", "sentence-transformers"]
 ollama = ["chromadb", "ollama"]
 openai = ["chromadb", "openai"]
 
+[project.urls]
+Documentation = "https://adimo20.github.io/rac4os/"
+Source = "https://github.com/adimo20/rac4os"
+Issues = "https://github.com/adimo20/rac4os/issues"
+
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["rac4os*"]
 
 [tool.setuptools.package-data]
-"*" = ["*.txt", "*.json", "*.csv", "*.xml", "*.xlsx"]
+"*" = ["*.json", "*.csv", "*.xml", "*.xlsx"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

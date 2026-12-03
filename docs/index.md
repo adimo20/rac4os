@@ -25,8 +25,8 @@ All three approaches are built on two shared components you can adapt and custom
 
 Both components are built around **your** taxonomy. You describe a classification once —
 how its source file is read and how its codes nest — and all three approaches work on it
-without further wiring. Worked entries for several official classifications (COICOP, SEA,
-WZ, KldB, ICATUS, NAF) ship with the package as examples, but none of them is a
+without further wiring. Worked entries for three official classifications (COICOP 2018,
+SEA 2021, ICATUS 2016) ship with the package as examples, but none of them is a
 precondition for anything.
 
 Don't hesitate to open an issue on the [repository](https://github.com/adimo20/rac4os)

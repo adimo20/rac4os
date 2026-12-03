@@ -119,9 +119,8 @@ same objects around; it is a convenience, not a gate.
 
 !!! note "Bundled datasets"
 
-    The package ships worked entries for several official classifications (COICOP 2018,
-    SEA 2021, WZ 2008, KldB 2010, ICATUS 2016, NAF rév. 2), with their source
-    documentation under `rac4os/_data/`. They are reference implementations of the steps
+    The package ships worked entries for three official classifications (COICOP 2018,
+    SEA 2021, ICATUS 2016), with their source documentation under `rac4os/_data/`. They are reference implementations of the steps
     above: useful to run against before your own taxonomy is wired up, and useful as
     examples when your source format resembles one of theirs. No approach treats them
     differently from a taxonomy you register yourself.
