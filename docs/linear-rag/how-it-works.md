@@ -66,7 +66,7 @@ directions: [Rewrite-Retrieve-Read](rrr.md) improves the single query,
 
 | Component                       | Role                                                   | Where it comes from                                |
 | ------------------------------- | ------------------------------------------------------ | -------------------------------------------------- |
-| classification system           | the taxonomy; loaded from `classification_name`        | [Classification Systems](../taxonomy/systems.md)   |
+| classification system           | validates the predicted code; the flat interface suffices | [Classification Systems](../taxonomy/systems.md)   |
 | retriever                       | finds the candidates                                   | [Retrievers](../taxonomy/retrievers.md)            |
 | signature                       | the system prompt and the I/O contract                 | [Prompt Overview](prompts.md)                      |
 | `query_field` / `context_field` | which input field holds the item, which the candidates | your signature's field names                       |

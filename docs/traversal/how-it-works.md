@@ -71,7 +71,7 @@ committed to a branch at all, is at its strongest.
 
 | Component                | Role                                               | Where it comes from                               |
 | ------------------------ | -------------------------------------------------- | ------------------------------------------------- |
-| classification system    | the taxonomy; the agent's entire environment       | [Classification Systems](../taxonomy/systems.md)  |
+| classification system    | the agent's entire environment; must be hierarchical | [Classification Systems](../taxonomy/systems.md#two-interfaces) |
 | four tool descriptions   | what the model reads when choosing a tool          | [Prompt Overview](prompts.md)                      |
 | signature                | the system prompt (docstring) and the I/O contract | [Prompt Overview](prompts.md)                      |
 | `dspy.ReAct`             | the loop                                           | built from signature + four tools                  |

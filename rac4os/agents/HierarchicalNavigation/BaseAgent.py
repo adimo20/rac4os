@@ -1,13 +1,17 @@
 from typing import Literal, Any
 import dspy
 from ...classification_system import get_classification_system
-import warnings
+from ...classification_system.BaseClassificationSystem import (
+    HierarchicalClassificationSystem,
+)
 
 
-RegisteredClassifications = Literal["COICOP_2018", "ICATUS_2016", "NAF_rev2", "SEA_2021"]
+RegisteredClassifications = Literal[
+    "COICOP_2018", "ICATUS_2016", "NAF_rev2", "SEA_2021"
+]
+
 
 class BaseHierarchicalNavigationAgent(dspy.Module):
-    
     """
     Classifies an item by walking the taxonomy top-down instead of retrieving candidates.
 
@@ -33,23 +37,25 @@ class BaseHierarchicalNavigationAgent(dspy.Module):
         api_base (str|None): base URL of a self-hosted or proxied endpoint; None uses the provider's own.
 
     Attributes:
-        classification_system (ClassificationSystem): the taxonomy being navigated.
+        classification_system (HierarchicalClassificationSystem): the taxonomy being
+            navigated. This approach needs the hierarchy, so a flat `ClassificationSystem`
+            will not do.
         agent (dspy.ReAct): the reasoning loop over the four tools.
         lm (dspy.LM): the language model this module pins for its own calls.
     """
+
     def __init__(
         self,
-        classification_name:RegisteredClassifications,
-        api_key:str,
-        model_name:str,
-        signature:type[dspy.Signature],
-        get_root_categories_doc:str,
-        get_children_doc:str,
-        get_code_doc:str,
-        get_parent_doc:str,
-        api_base:str|None=None,
-    )->None:
-        
+        classification_name: RegisteredClassifications,
+        api_key: str,
+        model_name: str,
+        signature: type[dspy.Signature],
+        get_root_categories_doc: str,
+        get_children_doc: str,
+        get_code_doc: str,
+        get_parent_doc: str,
+        api_base: str | None = None,
+    ) -> None:
         """
         Builds the LM, loads the classification system and wires up the four navigation tools.
 
@@ -59,54 +65,40 @@ class BaseHierarchicalNavigationAgent(dspy.Module):
         """
         assert model_name is not None
         assert classification_name is not None
-        
-        self.signature:type[dspy.Signature] = signature
-        self.get_root_categories_doc:str = get_root_categories_doc
-        self.get_children_doc:str = get_children_doc
-        self.get_code_doc:str = get_code_doc
-        self.get_parent_doc:str = get_parent_doc
-        
-        
-        self.lm = dspy.LM(
-            api_key=api_key,
-            api_base=api_base,
-            model=model_name
-        )
-        dspy.configure(
-            lm=self.lm,
-            track_usage=True
-        )
-        
+
+        self.signature: type[dspy.Signature] = signature
+        self.get_root_categories_doc: str = get_root_categories_doc
+        self.get_children_doc: str = get_children_doc
+        self.get_code_doc: str = get_code_doc
+        self.get_parent_doc: str = get_parent_doc
+
+        self.lm = dspy.LM(api_key=api_key, api_base=api_base, model=model_name)
+        dspy.configure(lm=self.lm, track_usage=True)
+
         self.classification_name = classification_name
-        self.classification_system = get_classification_system(
-            classification_name
+        self.classification_system: HierarchicalClassificationSystem = (
+            get_classification_system(classification_name)
         )
         self.agent = dspy.ReAct(
-            self.signature, 
+            self.signature,
             tools=[
                 dspy.Tool(
                     self.get_root_categories_tool,
                     name="get_root_categories",
-                    desc=self.get_root_categories_doc, 
+                    desc=self.get_root_categories_doc,
                 ),
                 dspy.Tool(
-                    self.get_children_tool, 
+                    self.get_children_tool,
                     name="get_children",
-                    desc=self.get_children_doc, 
+                    desc=self.get_children_doc,
                 ),
                 dspy.Tool(
-                    self.get_parent_tool, 
-                    name="get_parent",
-                    desc=self.get_parent_doc  
+                    self.get_parent_tool, name="get_parent", desc=self.get_parent_doc
                 ),
-                dspy.Tool(
-                    self.get_code_tool, 
-                    name="get_code",
-                    desc=self.get_code_doc  
-                ),
+                dspy.Tool(self.get_code_tool, name="get_code", desc=self.get_code_doc),
             ],
         )
-    
+
     def get_code_tool(self, code: str) -> dict:
         """
         Tool: read the full record of one code.
@@ -141,7 +133,7 @@ class BaseHierarchicalNavigationAgent(dspy.Module):
         Returns:
             dict: the parent's `Code` record as a dict.
         """
-        return self.classification_system.get_parent(code).to_dict() # type: ignore
+        return self.classification_system.get_parent(code).to_dict()  # type: ignore
 
     def get_root_categories_tool(self) -> list[dict]:
         """
@@ -150,8 +142,8 @@ class BaseHierarchicalNavigationAgent(dspy.Module):
         Returns:
             list[dict]: one `code`/`description` dict per first-level category.
         """
-        return self.classification_system.get_root_categories() 
-    
+        return self.classification_system.get_root_categories()
+
     def forward(self, **kwargs: Any) -> dspy.Prediction:
         """
         Classify one item.
@@ -177,4 +169,3 @@ class BaseHierarchicalNavigationAgent(dspy.Module):
 
         with dspy.context(lm=self.lm, track_usage=True):
             return self.agent(**kwargs)
-      

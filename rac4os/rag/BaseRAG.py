@@ -28,7 +28,7 @@ class BaseRAGCoT(dspy.Module):
     its own.
 
     Parameters:
-        classification_system (ClassificationSystem): the taxonomy to classify against, built by you or resolved from a dataset name with `get_classification_system`.
+        classification_system (ClassificationSystem): the taxonomy to classify against, built by you or resolved from a dataset name with `get_classification_system`. Only the flat interface is used, so a `ClassificationSystem` is enough; a `HierarchicalClassificationSystem` is accepted and is what a registered dataset resolves to.
         api_key (str): credential for the LM provider.
         model_name (str): LiteLLM model identifier, e.g. "openai/gpt-4o-mini".
         signature (type[dspy.Signature]): the I/O contract; its docstring is the system

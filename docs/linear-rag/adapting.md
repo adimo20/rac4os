@@ -174,7 +174,9 @@ import dspy, pandas as pd
 from rac4os.dataloaders.BaseDataLoader import ClassificationLoader
 from rac4os.dataloaders.registry import register as register_loader
 from rac4os._shared.Code import Code
-from rac4os.classification_system.BaseClassificationSystem import ClassificationSystem
+from rac4os.classification_system.BaseClassificationSystem import (
+    HierarchicalClassificationSystem,
+)
 from rac4os.classification_system.registry import register as register_system
 from rac4os.classification_system.mapping import mapping
 from rac4os.classification_system import get_classification_system
@@ -196,7 +198,7 @@ class SpendLoader(ClassificationLoader):
 
 
 @register_system("SPEND")
-class SpendTaxonomy(ClassificationSystem):
+class SpendTaxonomy(HierarchicalClassificationSystem):
     def get_root_categories(self) -> list[dict]:
         return [{"code": c.code, "description": c.description}
                 for c in self.codes if len(c.code) == 2]

@@ -67,7 +67,7 @@ the classification.
 
 | Component                  | Role                                                 | Where it comes from                               |
 | -------------------------- | ---------------------------------------------------- | ------------------------------------------------- |
-| classification system      | the taxonomy, loaded from `classification_name`      | [Classification Systems](../taxonomy/systems.md)  |
+| classification system      | validates the predicted code; the flat interface suffices | [Classification Systems](../taxonomy/systems.md)  |
 | retriever                  | exposed to the model as the `search_category` tool   | [Retrievers](../taxonomy/retrievers.md)           |
 | `search_category_tool_doc` | the tool description the model reads before calling  | [Prompt Overview](prompts.md)                      |
 | signature                  | the system prompt (docstring) and the I/O contract   | [Prompt Overview](prompts.md)                      |
