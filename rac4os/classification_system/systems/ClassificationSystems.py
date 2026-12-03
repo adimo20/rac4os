@@ -1,16 +1,17 @@
-from ..BaseClassificationSystem import ClassificationSystem
+from ..BaseClassificationSystem import HierarchicalClassificationSystem
 from ..registry import register
 import re
 
-@register("NAF_rev2")
-class ClassificationSystemNAF(ClassificationSystem):
 
+@register("NAF_rev2")
+class ClassificationSystemNAF(HierarchicalClassificationSystem):
     """
     Classification system for the French NAF rév. 2, registered under "NAF_rev2".
 
     NAF codes are written as a two-digit division followed by dot-separated digits, so
     `01` sits above `01.1`, which sits above `01.11`.
     """
+
     def get_root_categories(self) -> list[dict]:
         """
         Return the first level of the hierarchy.
@@ -19,11 +20,12 @@ class ClassificationSystemNAF(ClassificationSystem):
             list[dict]: one `code`/`description` dict per two-digit division.
         """
         return [
-            {"code":c.code, "description":c.description} for c in self.codes if len(c.code) == 2
+            {"code": c.code, "description": c.description}
+            for c in self.codes
+            if len(c.code) == 2
         ]
 
     def get_prefixes(self, code: str) -> list[str]:
-
         """
         Return the prefixes of a NAF code, broadest first.
 
@@ -39,26 +41,24 @@ class ClassificationSystemNAF(ClassificationSystem):
         """
         code = code.replace(".", "")
         prefixes = []
-        for i in range(2,len(code)+1):
+        for i in range(2, len(code) + 1):
             if i <= 2:
                 prefixes.append(code[:i])
             else:
-                prefixes.append(code[:2]+"."+code[2:i])
-        
+                prefixes.append(code[:2] + "." + code[2:i])
+
         return prefixes
-        
-        
 
 
 @register("ICATUS")
-class ClassificationSystemICATUS(ClassificationSystem):
-
+class ClassificationSystemICATUS(HierarchicalClassificationSystem):
     """
     Classification system for ICATUS 2016, registered under "ICATUS".
 
     ICATUS codes are plain digit strings whose length is their level, so each additional
     digit descends one level: `1` above `11` above `111`.
     """
+
     def get_root_categories(self) -> list[dict]:
         """
         Return the first level of the hierarchy.
@@ -67,10 +67,12 @@ class ClassificationSystemICATUS(ClassificationSystem):
             list[dict]: one `code`/`description` dict per single-digit major division.
         """
         return [
-            {"code":c.code, "description":c.description} for c in self.codes if len(c.code) == 1
+            {"code": c.code, "description": c.description}
+            for c in self.codes
+            if len(c.code) == 1
         ]
 
-    def get_prefixes(self, code:str)->list[str]:
+    def get_prefixes(self, code: str) -> list[str]:
         """
         Return the prefixes of a ICATUS code, broadest first.
 
@@ -82,19 +84,18 @@ class ClassificationSystemICATUS(ClassificationSystem):
         Returns:
             list[str]: the code's prefixes, ending with the code itself.
         """
-        return [code[:i] for i in range(1, len(code)+1)]
-
+        return [code[:i] for i in range(1, len(code) + 1)]
 
 
 @register("COICOP")
-class ClassificationSystemCOICOP(ClassificationSystem):
-
+class ClassificationSystemCOICOP(HierarchicalClassificationSystem):
     """
     Classification system for COICOP 2018, registered under "COICOP".
 
     COICOP codes are dot-separated groups of digits and the number of groups is the level,
     so `01` sits above `01.1`, which sits above `01.1.1`.
     """
+
     def get_root_categories(self) -> list[dict]:
         """
         Return the first level of the hierarchy.
@@ -103,10 +104,12 @@ class ClassificationSystemCOICOP(ClassificationSystem):
             list[dict]: one `code`/`description` dict per two-digit division.
         """
         return [
-            {"code":c.code, "description":c.description} for c in self.codes if len(c.code) == 2
+            {"code": c.code, "description": c.description}
+            for c in self.codes
+            if len(c.code) == 2
         ]
 
-    def get_prefixes(self, code: str) -> list[str]:        
+    def get_prefixes(self, code: str) -> list[str]:
         """
         Return the prefixes of a COICOP code, broadest first.
 
@@ -120,12 +123,11 @@ class ClassificationSystemCOICOP(ClassificationSystem):
             list[str]: the code's prefixes, ending with the code itself.
         """
         codes = code.split(".")
-        return [".".join(codes[:i]) for i in range(1,len(codes)+1)]
+        return [".".join(codes[:i]) for i in range(1, len(codes) + 1)]
 
 
 @register("KLDB")
-class ClassificationSystemKldB(ClassificationSystem):
-
+class ClassificationSystemKldB(HierarchicalClassificationSystem):
     """
     Classification system for the KldB 2010, registered under "KLDB".
 
@@ -133,6 +135,7 @@ class ClassificationSystemKldB(ClassificationSystem):
     padded with spaces to a fixed width; the spaces are stripped before the hierarchy is
     derived.
     """
+
     def get_root_categories(self) -> list[dict]:
         """
         Return the first level of the hierarchy.
@@ -141,7 +144,9 @@ class ClassificationSystemKldB(ClassificationSystem):
             list[dict]: one `code`/`description` dict per single-digit Berufsbereich.
         """
         return [
-            {"code":c.code, "description":c.description} for c in self.codes if len(c.code) == 1
+            {"code": c.code, "description": c.description}
+            for c in self.codes
+            if len(c.code) == 1
         ]
 
     def get_prefixes(self, code: str) -> list[str]:
@@ -158,12 +163,11 @@ class ClassificationSystemKldB(ClassificationSystem):
             list[str]: the code's prefixes, ending with the code itself.
         """
         code = code.replace(" ", "")
-        return [code[:i] for i in range(1,len(code)+1)]
-   
-    
+        return [code[:i] for i in range(1, len(code) + 1)]
+
+
 @register("WZ")
-class ClassificationSystemWZ(ClassificationSystem):
-    
+class ClassificationSystemWZ(HierarchicalClassificationSystem):
     """
     Classification system for the WZ 2008, registered under "WZ".
 
@@ -171,12 +175,14 @@ class ClassificationSystemWZ(ClassificationSystem):
     that appear in the published notation are dropped, so a prefix is never left ending in
     a separator.
     """
+
     def get_root_categories(self) -> list[dict]:
         """This is generelly not right because its A,B,C and so on but for the moment it should be fine"""
         return [
-            {"code":c.code, "description":c.description} for c in self.codes if len(c.code) == 2
+            {"code": c.code, "description": c.description}
+            for c in self.codes
+            if len(c.code) == 2
         ]
-
 
     def get_prefixes(self, code: str) -> list[str]:
         """
@@ -193,16 +199,16 @@ class ClassificationSystemWZ(ClassificationSystem):
             list[str]: the code's prefixes, ending with the code itself.
         """
         prefixes = []
-        for i in range(2, len(code)+1):
+        for i in range(2, len(code) + 1):
             curr = re.sub(r"\.$", "", code[:i])
             if curr not in prefixes:
-                prefixes.append(curr)           
-                       
+                prefixes.append(curr)
+
         return prefixes
 
+
 @register("SEA")
-class ClassificationSystemSEA(ClassificationSystem):
-    
+class ClassificationSystemSEA(HierarchicalClassificationSystem):
     """
     Classification system for the SEA 2021, registered under "SEA".
 
@@ -210,6 +216,7 @@ class ClassificationSystemSEA(ClassificationSystem):
     sits above `0111`, which sits above `0111 100`. Spaces are stripped before the
     hierarchy is derived and re-inserted after the fourth digit.
     """
+
     def get_root_categories(self) -> list[dict]:
         """
         Return the first level of the hierarchy.
@@ -218,11 +225,12 @@ class ClassificationSystemSEA(ClassificationSystem):
             list[dict]: one `code`/`description` dict per two-digit division.
         """
         return [
-            {"code":c.code, "description":c.description} for c in self.codes if len(c.code) == 2
+            {"code": c.code, "description": c.description}
+            for c in self.codes
+            if len(c.code) == 2
         ]
-    
+
     def get_prefixes(self, code: str) -> list[str]:
-        
         """
         Return the prefixes of a SEA code, broadest first.
 
@@ -238,10 +246,9 @@ class ClassificationSystemSEA(ClassificationSystem):
         """
         code = code.replace(" ", "")
         prefixes = []
-        for i in range(2,len(code)+1):
+        for i in range(2, len(code) + 1):
             if i <= 4:
                 prefixes.append(code[:i])
-            else: 
+            else:
                 prefixes.append(code[:4] + " " + code[4:i])
         return prefixes
-    

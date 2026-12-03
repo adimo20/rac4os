@@ -18,17 +18,51 @@ that grow a fixed number of digits per level, dot-separated codes, codes that mi
 and digits, codes whose levels are irregular — each is simply a different implementation
 of the same contract.
 
-## How it works
+## Two interfaces
 
-A classification system subclasses `ClassificationSystem` and implements two methods:
+Not every classification nests, and not every approach needs one that does, so the
+package splits the contract in two:
+
+| Class | What it is | What it gives you |
+| --- | --- | --- |
+| `ClassificationSystem` | a flat set of codes | `get_code`, `is_valid_code`, `add_code`, `codes` |
+| `HierarchicalClassificationSystem` | codes that nest | the above, plus `get_root_categories`, `get_children`, `get_parent`, `get_code_trace` |
+
+The flat class is concrete: if your categories genuinely have no structure — a code list,
+a set of labels — construct it with your loader and you are done, with nothing to
+implement.
 
 ```python
 from rac4os.classification_system.BaseClassificationSystem import ClassificationSystem
+
+cs = ClassificationSystem(SpendLoader("spend.csv"))
+cs.get_code("101010")
+cs.is_valid_code("101010")
+```
+
+That is enough for [linear RAG](../linear-rag/usage.md) and
+[agentic RAG](../agentic-rag/usage.md), which look codes up and check the code a model
+produced, but never navigate. The [hierarchy traversal agent](../traversal/usage.md) and
+[taxonomy refinement](../refinement/usage.md) do navigate, so they need the hierarchical
+class — passing them a flat one fails.
+
+Most statistical taxonomies nest, so the rest of this page is about the hierarchical
+case.
+
+## How it works
+
+A hierarchical classification system subclasses `HierarchicalClassificationSystem` and
+implements two methods:
+
+```python
+from rac4os.classification_system.BaseClassificationSystem import (
+    HierarchicalClassificationSystem,
+)
 from rac4os.classification_system.registry import register as register_system
 
 
 @register_system("SPEND")
-class SpendTaxonomy(ClassificationSystem):
+class SpendTaxonomy(HierarchicalClassificationSystem):
     def get_root_categories(self) -> list[dict]:
         # the entry points of a top-down search: the two-digit codes
         return [
@@ -154,3 +188,5 @@ already-built system, registering it under `parent` when one is given. It exists
 patching — a category your source file is missing, a provisional code — and updates the
 lookup and the children register without re-reading the file. For anything systematic,
 change the loader instead, so that the next run reproduces it.
+
+The flat class takes `add_code(code)` without a parent, since it has nowhere to file one.

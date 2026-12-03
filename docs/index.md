@@ -1,6 +1,6 @@
 # rac4os Documentation
 
-`rac4os` is an experimental prototype for applying Retrieval-Augmented Generation (RAG)
+`rac4os` is an experimental package for applying Retrieval-Augmented Generation (RAG)
 to classification tasks based on hierarchical statistical taxonomies. It is aimed at
 practitioners in official statistics, the social sciences and economics who want to use
 RAG-based and agentic approaches to classify data against statistical taxonomies. The
@@ -143,7 +143,7 @@ If you use `rac4os` in published work, please cite it:
 @software{montag_rac4os,
   author  = {Montag, Adrian},
   title   = {{rac4os}: Retrieval Augmented Classification for Official Statistics},
-  version = {0.2.13},
+  version = {0.2.14},
   year    = {2026},
   url     = {https://github.com/adimo20/rac4os},
   license = {EUPL-1.2}

@@ -64,13 +64,15 @@ def register_fiction(monkeypatch):
     from rac4os.dataloaders.BaseDataLoader import ClassificationLoader
     from rac4os.classification_system import registry as cs_registry
     from rac4os.classification_system import mapping as mapping_module
-    from rac4os.classification_system.BaseClassificationSystem import ClassificationSystem
+    from rac4os.classification_system.BaseClassificationSystem import (
+        HierarchicalClassificationSystem,
+    )
 
     class FictionLoader(ClassificationLoader):
         def to_records(self):
             return json.loads(Path(self.path).read_text(encoding="utf-8"))
 
-    class FictionSystem(ClassificationSystem):
+    class FictionSystem(HierarchicalClassificationSystem):
         def get_root_categories(self):
             return [{"code": c.code, "description": c.description}
                     for c in self.codes if len(c.code) == 1]

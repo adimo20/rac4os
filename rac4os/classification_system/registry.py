@@ -1,15 +1,15 @@
 from collections.abc import Callable
-from .BaseClassificationSystem import ClassificationSystem
+from .BaseClassificationSystem import HierarchicalClassificationSystem
 from .mapping import mapping
 from ..dataloaders.registry import get_loader
 
-_REGISTRY_CS: dict[str, type[ClassificationSystem]] = {}
-
+_REGISTRY_CS: dict[str, type[HierarchicalClassificationSystem]] = {}
 
 
 def register(name: str) -> Callable:
     """
-    Class decorator that registers a `ClassificationSystem` implementation under a name.
+    Class decorator that registers a `HierarchicalClassificationSystem` implementation
+    under a name.
 
     The name is the one a dataset refers to in `mapping` through its
     `classification_system` key, which is how `get_classification_system` finds the class
@@ -21,6 +21,7 @@ def register(name: str) -> Callable:
     Returns:
         Callable: the decorator, which registers the class and returns it unchanged.
     """
+
     def deco(cls):
         """
         Registers the decorated class under the captured name.
@@ -29,13 +30,15 @@ def register(name: str) -> Callable:
             cls (type[ClassificationSystem]): the class being decorated.
 
         Returns:
-            type[ClassificationSystem]: the same class, unmodified.
+            type[HierarchicalClassificationSystem]: the same class, unmodified.
         """
         _REGISTRY_CS[name] = cls
         return cls
+
     return deco
 
-def get_classification_system(name: str) -> ClassificationSystem:
+
+def get_classification_system(name: str) -> HierarchicalClassificationSystem:
     """
     Build the classification system for a registered dataset name.
 
@@ -50,19 +53,17 @@ def get_classification_system(name: str) -> ClassificationSystem:
         name (str): a key of `mapping`, such as "COICOP_2018", or one you registered yourself.
 
     Returns:
-        ClassificationSystem: a system built from that dataset, ready to query.
+        HierarchicalClassificationSystem: a system built from that dataset, ready to query.
+            Every registered dataset is hierarchical; a flat classification is built by
+            constructing `ClassificationSystem` with your loader directly.
 
     Raises:
         ValueError: if the name is not in `mapping`, or if the class it names was never registered.
     """
     try:
         cls = _REGISTRY_CS[mapping[name]["classification_system"]]
-        loader = get_loader(
-            mapping[name]["loader_name"],
-            mapping[name]["data_path"]
-        )
+        loader = get_loader(mapping[name]["loader_name"], mapping[name]["data_path"])
         return cls(loader)
     except KeyError:
         raise ValueError(f"Unknown format {name!r}; known: {sorted(_REGISTRY_CS)}")
         return
-    

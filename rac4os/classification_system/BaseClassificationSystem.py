@@ -1,48 +1,143 @@
 from abc import ABC, abstractmethod
-from ..dataloaders.BaseDataLoader import ClassificationLoader
+from typing import override
+
 from .._shared.Code import Code
+from ..dataloaders.BaseDataLoader import ClassificationLoader
 
 
 class ClassificationSystem(ABC):
     """
-    The uniform interface every `rac4os` classifier is typed against. A classification
-    system wraps a loaded taxonomy and answers the structural questions the classifiers
-    ask of it: what the first level is, what a code means, and what sits below or above it.
+    A flat classification: a set of codes with no structure between them.
 
-    Subclasses implement `get_prefixes` and `get_root_categories` and nothing else. The
-    lookup, the parent/child register, `get_code`, `get_children`, `get_parent` and
-    `get_code_trace` are all derived from those two, so describing your own taxonomy comes
-    down to answering two questions about how its codes are written.
+    This is the smaller of the two interfaces and the one the retrieval-based
+    classifiers are typed against, because they never navigate a taxonomy. They look
+    a code up and ask whether a generated code is one of yours, which is all a flat
+    system has to answer. If your categories genuinely have no hierarchy — a flat code
+    list, a set of labels — this is the whole interface you need, and you can use it
+    directly rather than subclassing it.
+
+    If your codes do nest, use `HierarchicalClassificationSystem` instead. It adds the
+    parent/child accessors on top of everything here, and the hierarchy traversal
+    agent and the taxonomy refinement module both require them.
 
     Parameters:
         loader (ClassificationLoader): loader that yields the `Code` records this system is built from.
 
     Attributes:
         loader (ClassificationLoader): the loader that was passed in.
-        codes (list[Code]): every record the loader returned.
+        codes (list[Code]): every record the loader returned, in source order.
     """
 
     def __init__(self, loader: ClassificationLoader) -> None:
         """
-        Loads the taxonomy through the loader and builds the internal registers.
+        Loads the taxonomy through the loader and builds the code lookup.
 
-        Both happen eagerly, so constructing a classification system reads and parses the
-        source file.
+        This happens eagerly, so constructing a classification system reads and parses
+        the source file.
         """
         self.loader = loader
-        self.codes = self.loader.load()
+        self.codes: list[Code] = self.loader.load()
+        self._lookup: dict[str, Code] = {c.code: c for c in self.codes}
+
+    def add_code(self, code: dict) -> None:
+        """
+        Add a single code to the live system without rebuilding it.
+
+        Useful for patching in a category the source documentation omits. Only the lookup
+        is touched; `self.codes` stays as the loader returned it, so the addition does not
+        survive into a system built freshly from the same source.
+
+        A flat system has nowhere to file the new code, so it takes no parent. The
+        hierarchical subclass overrides this and accepts one.
+
+        Parameters:
+            code (dict): a `Code`-shaped dict; keys that `Code` does not define are dropped.
+        """
+        _code = Code.from_dict(code)
+        self._lookup[_code.code] = _code
+
+    def get_code(self, code: str) -> Code:
+        """
+        Look up the full record for a code.
+
+        Parameters:
+            code (str): the code to look up, written the way the classification system writes it.
+
+        Returns:
+            Code: the record for that code.
+
+        Raises:
+            ValueError: if the code is not part of this classification system. This is far more often a formatting mismatch, such as a missing separator, than a genuinely absent category.
+        """
+        try:
+            return self._lookup[code]
+        except KeyError as e:
+            raise ValueError(
+                f"Code {code!r} is not in the classification system. "
+                f"Check if your formatting was correct."
+            ) from e
+
+    def is_valid_code(self, code: str | None) -> bool:
+        """
+        Whether a code belongs to this classification system.
+
+        This is what the classifiers check a generated code against, so it decides what
+        counts as a usable answer. The comparison is exact: a code in the wrong notation,
+        with stray whitespace, or carrying a separator the system does not use is not
+        valid, even when the category it refers to exists. Codes added at runtime with
+        `add_code` are included.
+
+        Parameters:
+            code (str|None): the code to check. None and the empty string are not valid.
+
+        Returns:
+            bool: True if the code is one of this system's codes.
+        """
+        return code in self._lookup
+
+
+class HierarchicalClassificationSystem(ClassificationSystem):
+    """
+    A classification whose codes nest: the interface for a taxonomy with levels.
+
+    On top of the flat system's lookup it answers the structural questions — what the
+    first level is, and what sits below or above a code. This is what the hierarchy
+    traversal agent walks and what taxonomy refinement reads children from; the
+    retrieval-based classifiers accept it too, since it is a classification system like
+    any other, but they only use the flat part.
+
+    Subclasses implement `get_prefixes` and `get_root_categories` and nothing else. The
+    parent/child register, `get_children`, `get_parent` and `get_code_trace` are all
+    derived from those two, so describing your own taxonomy comes down to answering two
+    questions about how its codes are written.
+
+    Parameters:
+        loader (ClassificationLoader): loader that yields the `Code` records this system is built from.
+
+    Attributes:
+        loader (ClassificationLoader): the loader that was passed in.
+        codes (list[Code]): every record the loader returned, in source order.
+    """
+
+    def __init__(self, loader: ClassificationLoader) -> None:
+        """
+        Loads the taxonomy as the flat system does, then derives the hierarchy from it.
+
+        The parent/child register is built here, which means `get_prefixes` is called once
+        per code at construction: a mistake in it surfaces as a wrong hierarchy right
+        away rather than at the first navigation call.
+        """
+        super().__init__(loader)
         self.__initialise()
 
     def __initialise(self) -> None:
         """
-        Builds the two registers the derived accessors rely on.
+        Builds the register the navigation accessors rely on.
 
-        `_lookup` maps a code to its `Code` record for direct access, and
-        `_children_register` maps a code to the records directly below it. The second is
-        filled by asking `get_prefixes` for each code's second-to-last prefix, which is that
-        code's parent.
+        `_children_register` maps a code to the records directly below it, filled by asking
+        `get_prefixes` for each code's second-to-last prefix, which is that code's parent.
+        The code lookup itself is built by the flat base class.
         """
-        self._lookup: dict[str, Code] = {c.code: c for c in self.codes}
         self._children_register: dict[str, list[Code]] = {
             c.code: [] for c in self.codes
         }
@@ -109,9 +204,10 @@ class ClassificationSystem(ABC):
             return False
         return parent == potential_child_prefixes[num_prefixes - 2]
 
+    @override
     def add_code(self, code: dict, parent: str | None = None):
         """
-        Add a single code to the live system without rebuilding it.
+        Add a single code to the live system without rebuilding it, optionally under a parent.
 
         Useful for patching in a category the source documentation omits. Only the lookup and
         the parent's child list are touched; `self.codes` stays as the loader returned it, so
@@ -128,27 +224,6 @@ class ClassificationSystem(ABC):
                 self._children_register[parent].append(_code)
             else:
                 self._children_register[parent] = [_code]
-
-    def get_code(self, code: str) -> Code:
-        """
-        Look up the full record for a code.
-
-        Parameters:
-            code (str): the code to look up, written the way the classification system writes it.
-
-        Returns:
-            Code: the record for that code.
-
-        Raises:
-            ValueError: if the code is not part of this classification system. This is far more often a formatting mismatch, such as a missing separator, than a genuinely absent category.
-        """
-        try:
-            return self._lookup[code]
-        except KeyError as e:
-            raise ValueError(
-                f"Code {code!r} is not in the classification system. "
-                f"Check if your formatting was correct."
-            ) from e
 
     def get_children(self, code: str) -> list[Code]:
         """
@@ -204,21 +279,3 @@ class ClassificationSystem(ABC):
             except (ValueError, KeyError):
                 continue
         return trace
-
-    def is_valid_code(self, code: str | None) -> bool:
-        """
-        Whether a code belongs to this classification system.
-
-        This is what the classifiers check a generated code against, so it decides what
-        counts as a usable answer. The comparison is exact: a code in the wrong notation,
-        with stray whitespace, or carrying a separator the system does not use is not
-        valid, even when the category it refers to exists. Codes added at runtime with
-        `add_code` are included.
-
-        Parameters:
-            code (str|None): the code to check. None and the empty string are not valid.
-
-        Returns:
-            bool: True if the code is one of this system's codes.
-        """
-        return code in self._lookup

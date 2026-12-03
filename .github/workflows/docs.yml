@@ -23,7 +23,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      # fetch-depth: 0 — git-revision-date-localized reads each page's last commit,
+      # and the default shallow clone has no history, so every page would be stamped
+      # with the build date instead.
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:

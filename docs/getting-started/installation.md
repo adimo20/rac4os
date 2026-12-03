@@ -20,17 +20,32 @@ extra installs `chromadb` together with one embedding backend. The extras are ke
 separate because the embedding backends' dependencies are large — install the one you
 will use:
 
-```bash
-pip install "rac4os[local]  @ git+https://github.com/adimo20/rac4os.git"   # chromadb + sentence-transformers (in-process)
-```
+=== "Local"
 
-```bash
-pip install "rac4os[ollama] @ git+https://github.com/adimo20/rac4os.git"   # chromadb + ollama (self-hosted HTTP)
-```
+    Embeddings are computed in-process by `sentence-transformers`. No server, no key —
+    the largest download, and the one that works offline.
 
-```bash
-pip install "rac4os[openai] @ git+https://github.com/adimo20/rac4os.git"   # chromadb + openai (hosted API)
-```
+    ```bash
+    pip install "rac4os[local] @ git+https://github.com/adimo20/rac4os.git"
+    ```
+
+=== "Ollama"
+
+    Embeddings are computed by a self-hosted Ollama server you point the store at with
+    `url`. Keeps the model off your machine without sending data to a vendor.
+
+    ```bash
+    pip install "rac4os[ollama] @ git+https://github.com/adimo20/rac4os.git"
+    ```
+
+=== "OpenAI"
+
+    Embeddings are computed by the hosted API. The smallest install, and the one that
+    sends your category labels and your items to a third party.
+
+    ```bash
+    pip install "rac4os[openai] @ git+https://github.com/adimo20/rac4os.git"
+    ```
 
 | Extra      | `embedding_function_type` | Embeddings computed        |
 | ---------- | ------------------------- | -------------------------- |

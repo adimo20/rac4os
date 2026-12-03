@@ -74,7 +74,7 @@ than continuing with the live object.
 
 | Component                      | Role                                                 |
 | ------------------------------ | ---------------------------------------------------- |
-| classification system          | provides parents, children and their labels          |
+| classification system          | provides parents, children and their labels; must be hierarchical |
 | `GenerateParentDescription`    | the prompt and the I/O contract                      |
 | `dspy.ChainOfThought`          | the generation                                       |
 | LM                             | `model`, `api_key`                                   |

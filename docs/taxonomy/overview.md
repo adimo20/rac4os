@@ -65,26 +65,35 @@ Each layer is replaceable on its own. The
 reaches the classification system through its four operations; the RAG-based approaches
 take a retriever you have built and filled yourself.
 
-## The four operations every approach builds on
+## The operations every approach builds on
 
-Once your taxonomy is described, it answers four questions, and every approach in the
-package is written against these rather than against any particular classification:
+Once your taxonomy is described, it answers a fixed set of questions, and every approach
+in the package is written against these rather than against any particular
+classification:
 
-| Operation             | Question                              |
-| --------------------- | ------------------------------------- |
-| `get_root_categories` | where does a top-down search start?   |
-| `get_children`        | what falls under this code?           |
-| `get_parent`          | what is this code a special case of?  |
-| `get_code`            | what does this code say about itself? |
+| Operation             | Question                                     | Needs |
+| --------------------- | -------------------------------------------- | --- |
+| `get_code`            | what does this code say about itself?        | flat |
+| `is_valid_code`       | is this a code of mine at all?               | flat |
+| `get_root_categories` | where does a top-down search start?          | hierarchical |
+| `get_children`        | what falls under this code?                  | hierarchical |
+| `get_parent`          | what is this code a special case of?         | hierarchical |
+| `get_code_trace`      | what is the path from the top down to here?  | hierarchical |
 
-Adding a classification therefore makes it agent-ready automatically. There is no
-per-approach wiring beyond a prompt.
+The two retrieval-based approaches use only the first two: they find candidates through
+the retriever and ask the classification system to confirm the code the model returned.
+The [hierarchy traversal agent](../traversal/usage.md) and
+[taxonomy refinement](../refinement/usage.md) walk the structure and need all of them.
+
+Describing a nesting taxonomy once therefore makes it ready for every approach, with no
+per-approach wiring beyond a prompt. If your categories do not nest, the flat half is all
+you implement — and it is a concrete class, so there is nothing to implement at all.
 
 ## Steps
 
 1. [Data Loaders](loaders.md) — turn your source format into `Code` records.
-2. [Classification Systems](systems.md) — say how your codes nest; the four operations
-   follow.
+2. [Classification Systems](systems.md) — say how your codes nest; the navigation
+   operations follow. Skip the nesting rules if your categories are flat.
 3. [Datasets and the Registry](datasets.md) — give the dataset a name.
 4. [Retrievers](retrievers.md) — embed your categories once. Only for the RAG-based
    approaches.
@@ -103,8 +112,8 @@ and needs nothing else — and you can keep variants of the same taxonomy side b
 raw and a [refined](../refinement/usage.md) edition, two vintages, a subset) and switch
 between them by changing a string.
 
-Nothing in the package requires it. `ClassificationSystem` subclasses can be constructed
-directly from a loader instance, and the `Base…` variant of every classifier takes its
+Nothing in the package requires it. A classification system can be constructed directly
+from a loader instance, and the `Base…` variant of every classifier takes its
 configuration as plain constructor arguments. The registry saves you from passing the
 same objects around; it is a convenience, not a gate.
 
