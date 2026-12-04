@@ -4,6 +4,11 @@
 experimental package for classifying free text against hierarchical statistical
 taxonomies with retrieval-augmented and agentic approaches.
 
+## Disclaimer
+
+`rac4os` is an independent research package. It is not affiliated with or endorsed by
+any statistical office or other organisation whose classifications it works with.
+
 ## License
 
 Copyright (c) 2026 Adrian Montag
@@ -18,7 +23,7 @@ If you use `rac4os` in published work, please cite it:
 @software{montag_rac4os,
   author  = {Montag, Adrian},
   title   = {{rac4os}: Retrieval Augmented Classification for Official Statistics},
-  version = {0.2.15},
+  version = {0.2.16},
   year    = {2026},
   url     = {https://github.com/adimo20/rac4os},
   license = {EUPL-1.2}
@@ -26,4 +31,4 @@ If you use `rac4os` in published work, please cite it:
 ```
 
 Montag, A. (2026). _rac4os: Retrieval Augmented Classification for Official Statistics_
-(Version 0.2.15) [Computer software]. <https://github.com/adimo20/rac4os>
+(Version 0.2.16) [Computer software]. <https://github.com/adimo20/rac4os>

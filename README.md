@@ -78,7 +78,7 @@ One classification, one dataset, one subsample: read these as how the approaches
 to each other here, not as a leaderboard. Also note the distribution of the coicop dataset; 
 The dataset only consists out of products in the division `01` and `02`.
 
-The experiments behind both figures are in [`examples/coicop`](examples/coicop):
+The experiments behind both figures are in [`examples/coicop`](https://github.com/adimo20/rac4os/tree/master/examples/coicop):
 `sample.py` draws the subsample from the published dataset, `main.py` runs the RAG agent
 and the Rephrase-Retrieve-Respond pipeline over it, and the per-model predictions and
 scores are kept under `data/eval_results/`.
@@ -94,6 +94,11 @@ scores are kept under `data/eval_results/`.
 | [Hierarchy Traversal](https://rac4os.com/traversal/usage/)     | classify by descending the hierarchy        |
 | [Package Reference](https://rac4os.com/reference/classifiers/) | generated from the source                   |
 
+## Disclaimer
+
+`rac4os` is an independent research package. It is not affiliated with or endorsed by
+any statistical office or other organisation whose classifications it works with.
+
 ## License
 
 Copyright (c) 2026 Adrian Montag
@@ -105,7 +110,7 @@ Licensed under the EUPL v. 1.2
 @software{montag_rac4os,
   author  = {Montag, Adrian},
   title   = {{rac4os}: Retrieval Augmented Classification for Official Statistics},
-  version = {0.2.15},
+  version = {0.2.16},
   year    = {2026},
   url     = {https://github.com/adimo20/rac4os},
   license = {EUPL-1.2}
