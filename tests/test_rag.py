@@ -8,11 +8,9 @@ import json
 import dspy
 import pytest
 
-pytest.importorskip("chromadb", reason="RAG needs an extra: pip install 'rac4os[ollama]'")
-
-from rac4os.rag import registry as rag_registry  # noqa: E402
-from rac4os.rag.BaseRAG import BaseRAGCoT  # noqa: E402
-from rac4os.rag.RAG import QueryRephraser, RAGChainOfThought, RRR_RAGChainOfThought  # noqa: E402
+from rac4os.rag import registry as rag_registry
+from rac4os.rag.BaseRAG import BaseRAGCoT
+from rac4os.rag.RAG import QueryRephraser, RAGChainOfThought, RRR_RAGChainOfThought
 
 
 class FictionSignature(dspy.Signature):

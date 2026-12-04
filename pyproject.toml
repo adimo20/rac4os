@@ -28,18 +28,18 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",   
     "Programming Language :: Python :: 3.14",   
-    "Programming Language :: Python :: 3.15",   
     "Operating System :: OS Independent"
 ]
-dependencies = ["pandas>=2", "openpyxl", "dspy>=3.0,<3.5"]
+dependencies = ["pandas>=2.2.0", "openpyxl>=3.1", "dspy>=3.0,<3.5"]
 
 [project.optional-dependencies]
-local  = ["chromadb", "sentence-transformers"]
-ollama = ["chromadb", "ollama"]
-openai = ["chromadb", "openai"]
+local  = ["chromadb>=1.0", "sentence-transformers>=3.0"]
+ollama = ["chromadb>=1.0", "ollama>=0.3"]
+openai = ["chromadb>=1.0", "openai>=1.0"]
+test   = ["chromadb>=1.0", "pytest>=8.0", "pytest-socket>=0.7"]
 
 [project.urls]
-Documentation = "https://adimo20.github.io/rac4os/"
+Documentation = "https://rac4os.com/"
 Source = "https://github.com/adimo20/rac4os"
 Issues = "https://github.com/adimo20/rac4os/issues"
 

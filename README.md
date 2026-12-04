@@ -1,6 +1,6 @@
 # rac4os — Retrieval Augmented Classification for Official Statistics
 
-**📖 Documentation: <https://adimo20.github.io/rac4os/>**
+**📖 Documentation: <https://rac4os.com/>**
 
 `rac4os` is an experimental package for applying Retrieval-Augmented Generation (RAG)
 to classification tasks based on hierarchical statistical taxonomies. It is aimed at
@@ -87,12 +87,12 @@ scores are kept under `data/eval_results/`.
 
 |                                                                              |                                             |
 | ---------------------------------------------------------------------------- | ------------------------------------------- |
-| [Quickstart](https://adimo20.github.io/rac4os/getting-started/quickstart/)   | each approach run once, end to end          |
-| [Your Own Taxonomy](https://adimo20.github.io/rac4os/taxonomy/overview/)     | describe your classification in three steps |
-| [Linear RAG](https://adimo20.github.io/rac4os/linear-rag/usage/)             | retrieve once, reason once                  |
-| [Agentic RAG](https://adimo20.github.io/rac4os/agentic-rag/usage/)           | the retriever as a tool                     |
-| [Hierarchy Traversal](https://adimo20.github.io/rac4os/traversal/usage/)     | classify by descending the hierarchy        |
-| [Package Reference](https://adimo20.github.io/rac4os/reference/classifiers/) | generated from the source                   |
+| [Quickstart](https://rac4os.com/getting-started/quickstart/)   | each approach run once, end to end          |
+| [Your Own Taxonomy](https://rac4os.com/taxonomy/overview/)     | describe your classification in three steps |
+| [Linear RAG](https://rac4os.com/linear-rag/usage/)             | retrieve once, reason once                  |
+| [Agentic RAG](https://rac4os.com/agentic-rag/usage/)           | the retriever as a tool                     |
+| [Hierarchy Traversal](https://rac4os.com/traversal/usage/)     | classify by descending the hierarchy        |
+| [Package Reference](https://rac4os.com/reference/classifiers/) | generated from the source                   |
 
 ## License
 

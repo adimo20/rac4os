@@ -42,7 +42,6 @@ def test_navigation_registry_entries_match_constructor(name, config):
 
 
 def test_rag_agent_registry_entries_match_constructor():
-    pytest.importorskip("chromadb")
     from rac4os.agents.RAG.BaseAgentRAG import BaseRAGAgent
     from rac4os.agents.RAG.registry import registry as rag_agent_registry
     for name, config in rag_agent_registry.items():
@@ -137,7 +136,6 @@ def test_base_navigation_agent_with_custom_prompt(fiction, register_fiction):
 
 @pytest.fixture
 def rag_agent(make_store):
-    pytest.importorskip("chromadb")
     from rac4os.agents.RAG.RAGAgent import RAGAgent
     return RAGAgent(classification_name="ICATUS_2016", api_key=None,
                     model_name="openai/test", store=make_store("icatus_agent"))

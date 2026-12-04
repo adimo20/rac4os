@@ -19,8 +19,6 @@ try:
 except ImportError:
     pass
 
-pytest.importorskip("chromadb")
-
 OLLAMA_URL = os.getenv("rac4os_OLLAMA_URL")
 EMBEDDING_MODEL = os.getenv("rac4os_EMBEDDING_MODEL")
 LLM_MODEL = os.getenv("rac4os_LLM_MODEL")

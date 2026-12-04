@@ -1,0 +1,89 @@
+name: tests
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  ANONYMIZED_TELEMETRY: "False"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    continue-on-error: ${{ matrix.experimental }}
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
+        experimental: [false]
+        include:
+          - python-version: "3.14"
+            experimental: true
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          allow-prereleases: true
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - name: Install package and test dependencies
+        run: pip install -e ".[test]"
+
+      - name: Check the test dependencies are really there
+        run: python -c "import chromadb, numpy, dspy, pytest_socket"
+
+      - name: Run tests
+        run: |
+          pytest -m "not integration" \
+                 --disable-socket --allow-unix-socket \
+                 -q -ra
+
+  floor:
+    # Does ">=" in pyproject mean anything? This job installs the OLDEST version
+    # of every direct dependency that the declared bounds still allow, and runs
+    # the suite against it. Without it, the lower bounds are guesswork: the
+    # resolver always hands you the newest, so nothing ever exercises the floor.
+    #
+    # --resolution lowest-direct floors our OWN dependencies but lets their
+    # transitive ones resolve normally. Plain "lowest" would also drag every
+    # sub-dependency back to its first release, which breaks on packages nobody
+    # claims to support and tells you nothing about this package.
+    name: oldest supported dependencies
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          # The floor is tested on the lowest Python we support, because that is
+          # the combination with the fewest available wheels.
+          python-version: "3.12"
+
+      - name: Install uv
+        run: pip install uv
+
+      - name: Install the oldest allowed version of every direct dependency
+        run: uv pip install --system --resolution lowest-direct -e ".[test]"
+
+      - name: Show what "oldest" resolved to
+        run: uv pip list
+
+      - name: Check the test dependencies are really there
+        run: python -c "import chromadb, numpy, dspy, pytest_socket"
+
+      - name: Run tests
+        run: |
+          pytest -m "not integration" \
+                 --disable-socket --allow-unix-socket \
+                 -q -ra

@@ -5,6 +5,8 @@ import sys
 import tomllib
 from pathlib import Path
 
+from packaging.requirements import Requirement
+
 import pytest
 
 from rac4os.classification_system.mapping import mapping
@@ -54,14 +56,37 @@ def test_core_imports_do_not_need_optional_extras(statement):
     assert added_by_rac4os == set()
 
 
+def _distributions(requirements) -> set[str]:
+    """The distribution names in a requirement list, without version specifiers."""
+    return {Requirement(r).name for r in requirements}
+
+
 def test_optional_extras_are_declared():
     pyproject = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
     extras = pyproject["project"]["optional-dependencies"]
     assert {"local", "ollama", "openai"} <= set(extras)
     for name in ("local", "ollama", "openai"):
-        assert "chromadb" in extras[name], f"extra {name!r} must work on its own"
+        assert "chromadb" in _distributions(extras[name]), (
+            f"extra {name!r} must work on its own"
+        )
     core = pyproject["project"]["dependencies"]
-    assert not {"chromadb", "sentence-transformers", "torch"} & set(core)
+    assert not {"chromadb", "sentence-transformers", "torch"} & _distributions(core)
+
+
+def test_every_dependency_has_a_lower_bound():
+    """An unbounded `>=`-less requirement means version 0.0.1 is claimed to work.
+
+    The dependency-floor CI job resolves to the oldest version each bound allows,
+    so an unbounded requirement sends it back to a package's first ever release.
+    """
+    project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]
+    unbounded = [
+        r
+        for group in [project["dependencies"], *project["optional-dependencies"].values()]
+        for r in group
+        if not any(s.operator in (">=", "==", "~=", ">") for s in Requirement(r).specifier)
+    ]
+    assert not unbounded, f"no lower bound declared for: {unbounded}"
 
 
 def test_requires_python_matches_classifiers():

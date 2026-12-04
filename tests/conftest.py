@@ -137,7 +137,6 @@ def _make_fake_ef_class():
 @pytest.fixture
 def fake_ef(monkeypatch):
     """Makes embedding_function_type='fake' available in VectorStore."""
-    pytest.importorskip("chromadb", reason="vector store needs an extra: pip install 'rac4os[ollama]'")
     import rac4os._vector_database.vector_store as vs
     cls = _make_fake_ef_class()
     monkeypatch.setitem(vs._EMEBEDDIG_FUNCTIONS, "fake", cls)
