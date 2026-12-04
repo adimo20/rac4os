@@ -48,7 +48,7 @@ pip install "rac4os[local] @ git+https://github.com/adimo20/rac4os.git"
 ```python
 from rac4os.classification_system import get_classification_system
 
-cs = get_classification_system("SPEND_2026")       # a taxonomy you registered
+cs = get_classification_system("COICOP_2018")       # a taxonomy you registered
 cs.get_children("1010")
 # [Code(code='101010', description='Printing and copying paper', level=3, ...), ...]
 cs.get_code_trace("101010")
@@ -57,7 +57,7 @@ cs.get_code_trace("101010")
 
 ## Benchmark results
 
-Measured on COICOP 2018 against a 1,000-example subsample (25%) of the public
+Measured on COICOP 2018 against a 1,000-example subsample (20%) of the public
 [Palumbo et al. (2026) dataset](https://doi.org/10.5281/zenodo.18459651); for the work
 behind it, see
 [Palumbo & Nunes at UNECE (2025)](https://unece.org/sites/default/files/2025-05/GenAI2025_S3_Italy_Palumbo_P.pdf).
