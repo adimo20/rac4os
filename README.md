@@ -30,12 +30,18 @@ every approach works on it. Worked entries for three official classifications (C
 ## Install
 
 ```bash
-pip install "rac4os[local] @ git+https://github.com/adimo20/rac4os.git"
+pip install "rac4os[local]"
 ```
 
 Python ≥ 3.12. The core install covers parsing and navigating taxonomies only; the
 retrieval-based approaches need one embedding backend — `[local]`
 (sentence-transformers, in-process), `[ollama]` or `[openai]`.
+
+To install the current state of `master` instead of the latest release:
+
+```bash
+pip install "rac4os[local] @ git+https://github.com/adimo20/rac4os.git"
+```
 
 ## A first look
 

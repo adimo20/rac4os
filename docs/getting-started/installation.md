@@ -5,11 +5,19 @@ We recommend **Python 3.12+**.
 ## Install with pip
 
 ```bash
-pip install git+https://github.com/adimo20/rac4os.git
+pip install rac4os
 ```
 
 The core install covers only parsing and navigating taxonomies. Its dependencies are
 `pandas`, `openpyxl` and `dspy`.
+
+To install the current state of `master` rather than the latest release, point pip at
+the repository instead. The same form works with any extra below, by putting the extra
+before the `@`:
+
+```bash
+pip install "rac4os @ git+https://github.com/adimo20/rac4os.git"
+```
 
 ## Install with an embedding backend
 
@@ -26,7 +34,7 @@ will use:
     the largest download, and the one that works offline.
 
     ```bash
-    pip install "rac4os[local] @ git+https://github.com/adimo20/rac4os.git"
+    pip install "rac4os[local]"
     ```
 
 === "Ollama"
@@ -35,7 +43,7 @@ will use:
     `url`. Keeps the model off your machine without sending data to a vendor.
 
     ```bash
-    pip install "rac4os[ollama] @ git+https://github.com/adimo20/rac4os.git"
+    pip install "rac4os[ollama]"
     ```
 
 === "OpenAI"
@@ -44,7 +52,7 @@ will use:
     sends your category labels and your items to a third party.
 
     ```bash
-    pip install "rac4os[openai] @ git+https://github.com/adimo20/rac4os.git"
+    pip install "rac4os[openai]"
     ```
 
 | Extra      | `embedding_function_type` | Embeddings computed        |

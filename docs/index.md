@@ -44,12 +44,13 @@ if something is broken or if you have further questions.
 You can install `rac4os` using pip:
 
 ```bash
-pip install "rac4os[local] @ git+https://github.com/adimo20/rac4os.git"
+pip install "rac4os[local]"
 ```
 
 Requires Python ≥ 3.12. The core install covers only parsing and navigating taxonomies;
 the retrieval-based approaches need one embedding backend, which comes as an optional
-extra. See [Installation](getting-started/installation.md) for the other backends.
+extra. See [Installation](getting-started/installation.md) for the other backends and
+for installing the current state of `master` from the repository.
 
 ### Describing your taxonomy
 
