@@ -1,4 +1,5 @@
 """Packaging promises: slim core install, bundled data, Python version."""
+
 import subprocess
 import sys
 import tomllib
@@ -14,21 +15,34 @@ ROOT = Path(__file__).parent.parent
 OPTIONAL = ("chromadb", "sentence_transformers", "ollama", "openai", "torch")
 
 
+def test_version_is_a_string():
+    import rac4os
+
+    assert isinstance(rac4os.__version__, str)
+
+
 def _loaded_optional_modules(statement: str) -> set[str]:
     """Run `statement` in a fresh interpreter and report which optional modules it loaded."""
-    code = (f"{statement}\nimport sys\n"
-            f"print(','.join(m for m in {OPTIONAL!r} if m in sys.modules))")
-    result = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, cwd=ROOT)
+    code = (
+        f"{statement}\nimport sys\n"
+        f"print(','.join(m for m in {OPTIONAL!r} if m in sys.modules))"
+    )
+    result = subprocess.run(
+        [sys.executable, "-c", code], capture_output=True, text=True, cwd=ROOT
+    )
     assert result.returncode == 0, f"`{statement}` failed:\n{result.stderr}"
     out = result.stdout.strip().splitlines()
     return set(out[-1].split(",")) - {""} if out else set()
 
 
-@pytest.mark.parametrize("statement", [
-    "import rac4os",
-    "from rac4os.classification_system import get_classification_system",
-    "from rac4os.agents.HierarchicalNavigation import HierarchicalNavigationAgent",
-])
+@pytest.mark.parametrize(
+    "statement",
+    [
+        "import rac4os",
+        "from rac4os.classification_system import get_classification_system",
+        "from rac4os.agents.HierarchicalNavigation import HierarchicalNavigationAgent",
+    ],
+)
 def test_core_imports_do_not_need_optional_extras(statement):
     """The core install has no chromadb/torch, so rac4os itself must not import them.
 
@@ -51,10 +65,15 @@ def test_optional_extras_are_declared():
 
 
 def test_requires_python_matches_classifiers():
-    project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]
+    project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))[
+        "project"
+    ]
     minimum = project["requires-python"].removeprefix(">=")
-    versions = [c.rsplit(" ", 1)[-1] for c in project["classifiers"]
-                if c.startswith("Programming Language :: Python :: 3.")]
+    versions = [
+        c.rsplit(" ", 1)[-1]
+        for c in project["classifiers"]
+        if c.startswith("Programming Language :: Python :: 3.")
+    ]
     assert min(versions, key=lambda v: tuple(map(int, v.split(".")))) == minimum
 
 
@@ -62,14 +81,16 @@ def test_requires_python_matches_classifiers():
 def test_every_mapped_data_file_is_bundled(name):
     path = Path(mapping[name]["data_path"])
     assert path.exists(), f"{name}: {path} missing"
-    assert path.suffix.lstrip(".") in {"txt", "json", "csv", "xml", "xlsx"}, \
+    assert path.suffix.lstrip(".") in {"txt", "json", "csv", "xml", "xlsx"}, (
         "file type must be listed in [tool.setuptools.package-data]"
+    )
 
 
 @pytest.mark.parametrize("name", list(mapping))
 def test_mapping_entries_reference_registered_components(name):
     from rac4os.classification_system.registry import _REGISTRY_CS
     from rac4os.dataloaders.registry import _REGISTRY_DL
+
     entry = mapping[name]
     assert entry["classification_system"] in _REGISTRY_CS
     assert entry["loader_name"] in _REGISTRY_DL

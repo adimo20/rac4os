@@ -14,7 +14,7 @@ The core install covers only parsing and navigating taxonomies. Its dependencies
 ## Install with an embedding backend
 
 The retrieval-based approaches ([linear RAG](../linear-rag/usage.md),
-[Rewrite-Retrieve-Read](../linear-rag/rrr.md), [agentic RAG](../agentic-rag/usage.md))
+[Rephrase-Retrieve-Respond](../linear-rag/rrr.md), [agentic RAG](../agentic-rag/usage.md))
 additionally need a vector-store backend, which is available as an optional extra. Each
 extra installs `chromadb` together with one embedding backend. The extras are kept
 separate because the embedding backends' dependencies are large — install the one you

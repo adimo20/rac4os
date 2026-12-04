@@ -89,7 +89,7 @@ nav:
   - Linear RAG:
       - Usage: linear-rag/usage.md
       - How It Works: linear-rag/how-it-works.md
-      - Rewrite-Retrieve-Read: linear-rag/rrr.md
+      - Rephrase-Retrieve-Respond: linear-rag/rrr.md
       - Adapting Overview: linear-rag/adapting.md
       - Prompt Overview: linear-rag/prompts.md
   - Agentic RAG:

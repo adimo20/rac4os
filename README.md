@@ -16,7 +16,7 @@ Three approaches to classification are available:
   tools; no retriever and no embeddings required.
 - **linear RAG** — one retrieval call and one chain-of-thought generation per item. Comes
   in two variants: a naïve RAG implementation and a more advanced
-  Rephrase-Retrieve-Response RAG, which rewrites the query in the vocabulary of your
+  Rephrase-Retrieve-Respond RAG, which rewrites the query in the vocabulary of your
   labels before retrieving.
 - **agentic RAG** — exposes the retriever to the model as a tool, so it can reformulate
   its query and search again when the candidates do not fit.

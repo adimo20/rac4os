@@ -12,7 +12,7 @@ new use cases.
 ([quickstart](getting-started/quickstart.md#hierarchy-traversal-agent)), **linear RAG**
 ([quickstart](getting-started/quickstart.md#linear-rag)) and **agentic RAG**
 ([quickstart](getting-started/quickstart.md#agentic-rag)). Linear RAG comes in two
-variants, a naïve RAG implementation and a more advanced Rephrase-Retrieve-Response RAG.
+variants, a naïve RAG implementation and a more advanced Rephrase-Retrieve-Respond RAG.
 
 All three approaches are built on two shared components you can adapt and customize:
 
@@ -103,7 +103,7 @@ Consider reading one of the following sections to answer the related question:
 
 - How do I use linear RAG? → [Linear RAG > Usage](linear-rag/usage.md)
 - What does it actually do? → [Linear RAG > How It Works](linear-rag/how-it-works.md)
-- What is Rephrase-Retrieve-Response? → [Linear RAG > Rewrite-Retrieve-Read](linear-rag/rrr.md)
+- What is Rephrase-Retrieve-Respond? → [Linear RAG > Rephrase-Retrieve-Respond](linear-rag/rrr.md)
 - How do I run it on my taxonomy? → [Linear RAG > Adapting Overview](linear-rag/adapting.md)
 - What prompt does it send? → [Linear RAG > Prompt Overview](linear-rag/prompts.md)
 
@@ -124,12 +124,12 @@ Consider reading one of the following sections to answer the related question:
 | ---------------------------------------------- | ---------------------------------- | ---- | ----------------- | -------------------- |
 | [Hierarchy traversal](traversal/usage.md)      | none — walks your taxonomy         | yes  | no                | several              |
 | [Linear RAG](linear-rag/usage.md)              | once, on the raw item              | no   | yes               | one                  |
-| [Rewrite-Retrieve-Read](linear-rag/rrr.md)     | once, on a rewritten query         | no   | yes               | two                  |
+| [Rephrase-Retrieve-Respond](linear-rag/rrr.md) | once, on a rewritten query         | no   | yes               | two                  |
 | [Agentic RAG](agentic-rag/usage.md)            | as often as the agent calls for it | yes  | yes               | several              |
 
 Start with [linear RAG](linear-rag/usage.md): one retrieval call and one generation call
 per item, and the baseline the others have to beat. If retrieval misses because your
-items are worded nothing like your labels, add the [rewrite step](linear-rag/rrr.md). If
+items are worded nothing like your labels, add the [Rephrase step](linear-rag/rrr.md). If
 retrieval misses and you cannot improve the retriever, let the
 [agent](agentic-rag/usage.md) re-query. If your taxonomy's structure carries more signal
 than its labels — or you have no embedding backend at all —

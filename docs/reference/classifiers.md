@@ -22,7 +22,7 @@ dataset name.
 
 ::: rac4os.rag.RAG.RAGChainOfThought
 
-## Rewrite-Retrieve-Read
+## Rephrase-Retrieve-Respond
 
 ::: rac4os.rag.RAG.QueryRephraser
 

@@ -177,14 +177,14 @@ class SeaRAGChainOfThoughtSignature(dspy.Signature):
     )
 
 # ---------------------------------------------------------------------------
-# Rewrite step: rephraser signatures
+# Rephrase step: rephraser signatures
 #
 # The vector store only embeds each code's short `description` label
 # (e.g. "Eggplants (aubergines), fresh or chilled", "Steinobstkonserven, z.B.
 # Pflaumen-, ... Pfirsichkonserven", "Eating meals/snack"). Raw items (receipt
 # lines, brands, diary shorthand) sit far from those labels in embedding space.
 # The rephraser translates the item into the vocabulary of the labels; it does
-# NOT classify. The original item still goes to the Read step unchanged.
+# NOT classify. The original item still goes to the Respond step unchanged.
 # ---------------------------------------------------------------------------
 
 

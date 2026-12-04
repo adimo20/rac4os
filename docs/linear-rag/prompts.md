@@ -17,7 +17,7 @@ the model receives — it cannot drift from the code.
 | `SEA_2021`            | `SeaRAGChainOfThoughtSignature`        |
 | `SEA_2021_REPHRASED`  | `SeaRAGChainOfThoughtSignature`        |
 
-The rewrite step has its own signatures — see [Rephrasing signatures](#rephrasing-signatures).
+The Rephrase step has its own signatures — see [Rephrasing signatures](#rephrasing-signatures).
 
 Each entry in `RAGChainOfThought.CONFIGS` bundles the signature with the two field names
 the pipeline needs:
@@ -99,7 +99,7 @@ worth keeping.
 
 ### Rephrasing signatures
 
-Used by [Rewrite-Retrieve-Read](rrr.md). These do not classify — they restate the item in
+Used by [Rephrase-Retrieve-Respond](rrr.md). These do not classify — they restate the item in
 the vocabulary of the labels.
 
 ::: rac4os.rag.registry.CoicopRephrasingSignature

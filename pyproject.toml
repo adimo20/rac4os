@@ -9,8 +9,8 @@ description = "Retrieval-augmented classification of free text into hierarchical
 readme = "README.md"
 requires-python = ">=3.12"
 license =  "EUPL-1.2"
-license-files = ["LICENSE"]
-authors = [{ name = "Adrian Montag", email = "adrimontag@gmail.com" }]
+license-files = ["LICENSE", "NOTICE.md"]
+authors = [{ name = "Adrian Montag"}]
 keywords = [
     "classification",
     "icatus",

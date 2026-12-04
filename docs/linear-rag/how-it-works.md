@@ -59,7 +59,7 @@ classification pipeline. Two consequences:
   [how richly each candidate is described](../taxonomy/augmentation.md).
 
 The two other approaches in the package exist to address this bottleneck from different
-directions: [Rewrite-Retrieve-Read](rrr.md) improves the single query,
+directions: [Rephrase-Retrieve-Respond](rrr.md) improves the single query,
 [agentic RAG](../agentic-rag/how-it-works.md) allows more than one.
 
 ## Components

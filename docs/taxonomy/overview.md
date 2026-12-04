@@ -56,7 +56,7 @@ them.
             │                                                       (how codes are found)
             ▼
   hierarchy traversal agent    ─┐
-  linear RAG (+ rewrite step)   ├──►  code + explanation           reasoning layer
+  linear RAG (+ Rephrase step)  ├──►  code + explanation           reasoning layer
   agentic RAG                   ┘
 ```
 

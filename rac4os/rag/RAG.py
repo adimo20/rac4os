@@ -82,7 +82,7 @@ class RAGChainOfThought(BaseRAGCoT):
 
 
 # ---------------------------------------------------------------------------
-# Rewrite step: QueryRephraser
+# Rephrase step: QueryRephraser
 # ---------------------------------------------------------------------------
 
 
@@ -93,7 +93,7 @@ class QueryRephraser(dspy.Module):
 
     Picks the rephrasing signature for `classification_name` from
     `self.mapping` and runs it on its own `lm`, which can be the same LM as
-    the Read step or a smaller, cheaper one.
+    the Respond step or a smaller, cheaper one.
 
     Called as `rephraser(query=...)`; returns a `dspy.Prediction` with
     `rephrased_query`. The input field name of the signature
@@ -158,27 +158,27 @@ class QueryRephraser(dspy.Module):
 
 
 # ---------------------------------------------------------------------------
-# Rewrite-Retrieve-Read pipeline
+# Rephrase-Retrieve-Respond pipeline
 # ---------------------------------------------------------------------------
 
 
 class RRR_RAGChainOfThought(RAGChainOfThought):
     """
-    Rewrite-Retrieve-Read on top of `RAGChainOfThought`.
+    Rephrase-Retrieve-Respond on top of `RAGChainOfThought`.
 
-    1. Rewrite - `self.rephrasing_module` (a `QueryRephraser`) turns the raw
+    1. Rephrase - `self.rephrasing_module` (a `QueryRephraser`) turns the raw
        item into a query in the vocabulary of the classification's labels.
     2. Retrieve - the rephrased query is embedded and the k nearest codes are
        pulled from the vector store.
-    3. Read - the parent's ChainOfThought classifies the ORIGINAL item over
-       the retrieved candidates. The rewrite only steers retrieval; it never
+    3. Respond - the parent's ChainOfThought classifies the ORIGINAL item over
+       the retrieved candidates. The rephrasing only steers retrieval; it never
        replaces the item the model has to classify, so detail the rephraser
        dropped is not lost.
 
     Parameters (on top of `RAGChainOfThought`):
-        rephraser (QueryRephraser) - the rewrite step, with its own LM and prompt. The
+        rephraser (QueryRephraser) - the Rephrase step, with its own LM and prompt. The
             two steps are configured independently: `**generation_kwargs` passed here
-            reach the Read step, while the rewrite step takes its settings from the
+            reach the Respond step, while the Rephrase step takes its settings from the
             `dspy.LM` given to the rephraser.
     """
 
@@ -189,10 +189,10 @@ class RRR_RAGChainOfThought(RAGChainOfThought):
         **kwargs,
     ) -> None:
         """
-        Builds the linear pipeline and puts the rewrite step in front of it.
+        Builds the linear pipeline and puts the Rephrase step in front of it.
 
         Parameters:
-            rephraser (QueryRephraser): the rewrite step.
+            rephraser (QueryRephraser): the Rephrase step.
             *args (Any): forwarded to `RAGChainOfThought`.
             **kwargs (Any): forwarded to `RAGChainOfThought`, e.g. `classification_name`, `store`, `api_key`, `model_name`.
         """
@@ -220,7 +220,7 @@ class RRR_RAGChainOfThought(RAGChainOfThought):
 
         `status` is set exactly as in `BaseRAGCoT.forward`. Read it together with
         `rephrased_query`: an `"invalid_code"` next to a rewrite that drifted away from the
-        item points at the rewrite step, not at the generator.
+        item points at the Rephrase step, not at the generator.
         """
         rephrased_query = self.rephrasing_module(query=query).rephrased_query
         retrieved_context = self.store.search_category(rephrased_query, k, where=where)

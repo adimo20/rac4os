@@ -1,10 +1,9 @@
-# Rewrite-Retrieve-Read
+# Rephrase-Retrieve-Respond
 
 `RRR_RAGChainOfThought` · `QueryRephraser`
 
-Also referred to as Rephrase-Retrieve-Response. This is linear RAG with one step added in
-front of retrieval, and it addresses the most common reason retrieval misses: the item is
-worded nothing like your labels.
+This is linear RAG with one step added in front of retrieval, and it addresses the most
+common reason retrieval misses: the item is worded nothing like your labels.
 
 ## Why rewrite the query
 
@@ -22,18 +21,19 @@ model call — while removing the wording mismatch that the retriever cannot see
 ## The three steps
 
 ```
-item ──► rewrite ──► rewritten query ──► embed ──► nearest k ──┐
+item ──► rephrase ──► rephrased query ──► embed ──► nearest k ─┐
   │                                                            │
   └────────────────── the ORIGINAL item ──────────────────────► chain-of-thought ──► code
 ```
 
-1. **Rewrite.** A `QueryRephraser` turns the item into a retrieval query in the
+1. **Rephrase.** A `QueryRephraser` turns the item into a retrieval query in the
    vocabulary of your labels. It does not classify.
-2. **Retrieve.** The rewritten query is embedded and the *k* nearest categories are
+2. **Retrieve.** The rephrased query is embedded and the *k* nearest categories are
    pulled.
-3. **Read.** The chain-of-thought classifies the **original** item over those candidates.
+3. **Respond.** The chain-of-thought classifies the **original** item over those
+   candidates.
 
-Step 3 is the part worth noticing. The rewrite only steers retrieval; it never replaces
+Step 3 is the part worth noticing. The rephrasing only steers retrieval; it never replaces
 the item the model has to classify, so detail the rephraser dropped — a brand, a quantity,
 a qualifier that decides between two categories — is not lost on the way.
 
@@ -80,7 +80,7 @@ classifier = RRR_RAGChainOfThought(
     api_key="...",
     model_name="openai/gpt-4o-mini",             # the classifying model
     store=store,
-    temperature=0.0,                             # settings for the Read step only
+    temperature=0.0,                             # settings for the Respond step only
 )
 
 prediction = classifier(query="2x A4 Papier Kopierer", k=3)
@@ -91,9 +91,9 @@ field names from `CONFIGS` — hence the entry above. The rephraser is passed se
 because it is a module with its own LM and its own prompt.
 
 That separation extends to the decoding settings: the two steps are configured
-independently. Anything you pass to the classifier reaches the Read step's `dspy.LM` as
-`**generation_kwargs`, while the rewrite step takes its settings from the `dspy.LM` you
-hand to `QueryRephraser`. The two want different things — the Read step benefits from
+independently. Anything you pass to the classifier reaches the Respond step's `dspy.LM`
+as `**generation_kwargs`, while the Rephrase step takes its settings from the `dspy.LM`
+you hand to `QueryRephraser`. The two want different things — the Respond step benefits from
 `temperature=0.0`, because picking a code is a decision that should not vary between
 runs, whereas a little freedom in the rewrite can help it reach for vocabulary the
 item's own wording does not contain.
@@ -131,7 +131,7 @@ prediction.status
     Illustrative output — the shape of the prediction, not a measured result.
 
 Read `status` together with `rephrased_query`: an `invalid_code` next to a rewrite that
-drifted away from the item points at the rewrite step rather than at the generator. See
+drifted away from the item points at the Rephrase step rather than at the generator. See
 [Validating the predicted code](usage.md#validating-the-predicted-code).
 
 `rephrased_query` is the diagnostic that makes this approach worth its extra call. Log
@@ -141,7 +141,7 @@ the rephrasing prompt needs work rather than the classification prompt.
 
 ## When to use it
 
-Reach for the rewrite step when:
+Reach for the Rephrase step when:
 
 - retrieval misses on items whose wording is far from your labels — abbreviations, codes,
   brand names, another language register;

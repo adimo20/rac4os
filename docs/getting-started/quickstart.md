@@ -176,7 +176,7 @@ prediction.explanation
 
 → [Linear RAG](../linear-rag/usage.md)
 
-## Rewrite-Retrieve-Read
+## Rephrase-Retrieve-Respond
 
 A small model first restates the item in the vocabulary of your labels; only that
 rewritten query is embedded. The item the classifier reasons about stays the original.
@@ -217,7 +217,7 @@ prediction.spend_code
 # '101010'
 ```
 
-→ [Rewrite-Retrieve-Read](../linear-rag/rrr.md)
+→ [Rephrase-Retrieve-Respond](../linear-rag/rrr.md)
 
 ## Agentic RAG
 

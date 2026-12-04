@@ -164,7 +164,7 @@ bundle of keyword arguments. `query_field` and `context_field` must name input f
 that exist on the signature; both are asserted at construction, so a rename fails
 immediately rather than at the first call.
 
-Registering is also what [Rewrite-Retrieve-Read](rrr.md) needs, since it reads its
+Registering is also what [Rephrase-Retrieve-Respond](rrr.md) needs, since it reads its
 configuration from the same `CONFIGS`.
 
 ## End-to-End Example
