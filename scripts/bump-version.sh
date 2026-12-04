@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# Set the version everywhere.   usage: scripts/bump-version.sh 0.2.16
-# Replaces every X.Y.Z in the files below, so don't add other version numbers to them.
 set -eu
 
 new=${1#v}
-files=(pyproject.toml README.md docs/about.md docs/index.md)
 
-for f in "${files[@]}"; do
-    sed -i -E "s/[0-9]+\.[0-9]+\.[0-9]+/$new/g" "$f"
-done
+# pyproject: the project's own version line, never a dependency bound.
+sed -i -E "s/^version = \"[^\"]+\"/version = \"$new\"/" pyproject.toml
+
+# citations: BibTeX `version = {X},` and the prose `(Version X)`.
+sed -i -E "s/(version = \{)[^}]+(\})/\1$new\2/; s/\(Version [^)]+\)/(Version $new)/" \
+    README.md docs/about.md docs/index.md
 
 echo "set to $new"

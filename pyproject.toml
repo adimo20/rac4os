@@ -30,7 +30,7 @@ classifiers = [
     "Programming Language :: Python :: 3.14",   
     "Operating System :: OS Independent"
 ]
-dependencies = ["pandas>=0.2.16", "openpyxl>=3.1", "dspy>=3.0,<3.5"]
+dependencies = ["pandas>=2.2.0", "openpyxl>=3.1", "dspy>=3.0,<3.5"]
 
 [project.optional-dependencies]
 local  = ["chromadb>=1.0", "sentence-transformers>=3.0"]
