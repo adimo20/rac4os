@@ -35,7 +35,8 @@ pip install "rac4os[local]"
 
 Python ≥ 3.12. The core install covers parsing and navigating taxonomies only; the
 retrieval-based approaches need one embedding backend — `[local]`
-(sentence-transformers, in-process), `[ollama]` or `[openai]`.
+(sentence-transformers, in-process), `[ollama]` (a server you host), or `[openai]`,
+`[huggingface]`, `[mistral]`, `[gemini]` (hosted APIs).
 
 To install the current state of `master` instead of the latest release:
 
@@ -116,7 +117,7 @@ Licensed under the EUPL v. 1.2
 @software{montag_rac4os,
   author  = {Montag, Adrian},
   title   = {{rac4os}: Retrieval Augmented Classification for Official Statistics},
-  version = {0.2.16},
+  version = {0.2.17},
   year    = {2026},
   url     = {https://github.com/adimo20/rac4os},
   license = {EUPL-1.2}

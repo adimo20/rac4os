@@ -46,20 +46,29 @@ will use:
     pip install "rac4os[ollama]"
     ```
 
-=== "OpenAI"
+=== "Hosted API"
 
-    Embeddings are computed by the hosted API. The smallest install, and the one that
-    sends your category labels and your items to a third party.
+    Embeddings are computed by a vendor's API: OpenAI (or openai compatible embeddings endpoint), the HuggingFace Inference API,
+    Mistral or Gemini. 
 
     ```bash
     pip install "rac4os[openai]"
+    pip install "rac4os[huggingface]"
+    pip install "rac4os[mistral]"
+    pip install "rac4os[gemini]"
     ```
 
-| Extra      | `embedding_function_type` | Embeddings computed        |
-| ---------- | ------------------------- | -------------------------- |
-| `local`    | `"sentence_transformers"` | in-process, on your machine |
-| `ollama`   | `"ollama"`                | by a self-hosted server     |
-| `openai`   | `"openai"`                | by the hosted API           |
+| Extra         | `embedding_function_type` | Embeddings computed         |
+| ------------- | ------------------------- | --------------------------- |
+| `local`       | `"sentence_transformers"` | in-process, on your machine |
+| `ollama`      | `"ollama"`                | by a server you host        |
+| `openai`      | `"openai"`                | by the hosted API           |
+| `huggingface` | `"huggingface"`           | by the HF Inference API     |
+| `mistral`     | `"mistral"`               | by the hosted API           |
+| `gemini`      | `"gemini"`                | by the hosted API           |
+
+`rac4os[huggingface]` installs only `chromadb`: that backend calls the Inference API
+over HTTP and needs no client library of its own.
 
 !!! tip
 

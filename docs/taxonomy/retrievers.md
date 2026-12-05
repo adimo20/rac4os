@@ -35,14 +35,26 @@ Two practical consequences:
 implementation that ships with the package, backed by a persistent ChromaDB client with
 cosine distance.
 
-Three embedding backends are available, selected by `embedding_function_type`, and any
+Six embedding backends are available, selected by `embedding_function_type`, and any
 further keyword arguments are forwarded untouched to the backend:
 
-| `embedding_function_type` | Runs                            | Install extra   |
-| ------------------------- | ------------------------------- | --------------- |
-| `"sentence_transformers"` | in-process, offline after first download | `rac4os[local]`  |
-| `"ollama"`                | against a self-hosted server    | `rac4os[ollama]` |
-| `"openai"`                | against the hosted API          | `rac4os[openai]` |
+| `embedding_function_type` | Runs                                     | Install extra         |
+| ------------------------- | ---------------------------------------- | --------------------- |
+| `"sentence_transformers"` | in-process, offline after first download | `rac4os[local]`       |
+| `"ollama"`                | against a server you host                | `rac4os[ollama]`      |
+| `"openai"`                | against the hosted API                   | `rac4os[openai]`      |
+| `"huggingface"`           | against the HF Inference API             | `rac4os[huggingface]` |
+| `"mistral"`               | against the hosted API                   | `rac4os[mistral]`     |
+| `"gemini"`                | against the hosted API                   | `rac4os[gemini]`      |
+
+Only the first keeps your data on your machine, and only `"ollama"` lets you host the
+model yourself. The other four send every category label at index time, and every item
+at query time, to a vendor — which is a decision about the data, not only about cost.
+
+Because the keyword arguments go straight to the backend, they are not uniform. Most
+take `model_name`, but `"mistral"` takes `model`, `"ollama"` takes `url`, and the hosted
+backends take `api_key` or read it from the environment variable named by
+`api_key_env_var`.
 
 ```python
 from rac4os._vector_database.vector_store import VectorStore

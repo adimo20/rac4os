@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rac4os"
-version = "0.2.16"
+version = "0.2.17"
 description = "Retrieval-augmented classification of free text into hierarchical statistical taxonomies"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -36,6 +36,9 @@ dependencies = ["pandas>=2.2.0", "openpyxl>=3.1", "dspy>=3.0,<3.5"]
 local  = ["chromadb>=1.0", "sentence-transformers>=3.0"]
 ollama = ["chromadb>=1.0", "ollama>=0.3"]
 openai = ["chromadb>=1.0", "openai>=1.0"]
+huggingface = ["chromadb>=1.0"]
+mistral = ["chromadb>=1.0", "mistralai>=1.0"]
+gemini  = ["chromadb>=1.0", "google-genai>=1.0"]
 test   = ["chromadb>=1.0", "pytest>=8.0", "pytest-socket>=0.7"]
 
 [project.urls]

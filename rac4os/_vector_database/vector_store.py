@@ -8,6 +8,9 @@ try:
     import chromadb
     from chromadb.api.types import EmbeddingFunction
     from chromadb.utils.embedding_functions import (
+        GoogleGeminiEmbeddingFunction,
+        HuggingFaceEmbeddingFunction,
+        MistralEmbeddingFunction,
         OllamaEmbeddingFunction,
         OpenAIEmbeddingFunction,
         SentenceTransformerEmbeddingFunction,
@@ -16,19 +19,31 @@ except ImportError as e:
     raise ImportError(
         "VectorStore needs one of rac4os's embedding extras, which install chromadb. "
         'Install the one you will use: pip install "rac4os[local]" (sentence-transformers), '
-        '"rac4os[ollama]" or "rac4os[openai]".'
+        '"rac4os[ollama]", "rac4os[openai]", "rac4os[huggingface]", "rac4os[mistral]", "rac4os[gemini]".'
     ) from e
 
 
-EFType = Literal["openai", "ollama", "sentence_transformers"]
+EFType = Literal[
+    "openai", "ollama", "sentence_transformers", "huggingface", "mistral", "gemini"
+]
 
 _EMEBEDDIG_FUNCTIONS = {
     "openai": OpenAIEmbeddingFunction,
     "ollama": OllamaEmbeddingFunction,
     "sentence_transformers": SentenceTransformerEmbeddingFunction,
+    "huggingface": HuggingFaceEmbeddingFunction,
+    "mistral": MistralEmbeddingFunction,
+    "gemini": GoogleGeminiEmbeddingFunction,
 }
 
-_EXTRA = {"sentence_transformers": "local", "ollama": "ollama", "openai": "openai"}
+_EXTRA = {
+    "sentence_transformers": "local",
+    "ollama": "ollama",
+    "openai": "openai",
+    "huggingface": "huggingface",
+    "mistral": "mistral",
+    "gemini": "gemini",
+}
 
 
 def get_ef(embedding_function_type: EFType, **kwargs) -> EmbeddingFunction:
@@ -37,13 +52,24 @@ def get_ef(embedding_function_type: EFType, **kwargs) -> EmbeddingFunction:
     to the correct interface and returns the loaded ef interface, given the
     defined kwargs.
 
-    Paramters:
-        embedding_function_type (Literal["openai", "ollama", "sentence_transformers"]): tpye of embedding function to use.
-        **kwargs (Any): arguments used to specify what model and paramters to use when loading the embedding function. Must correspond to what the chromaDB embedding function takes as input
+    Parameters:
+        embedding_function_type (EFType): which backend embeds documents and queries.
+            `"sentence_transformers"` runs in-process; `"ollama"` calls a server you
+            host; `"openai"`, `"huggingface"`, `"mistral"` and `"gemini"` call a hosted
+            API.
+        **kwargs (Any): forwarded unchanged to the chosen chromaDB embedding function,
+            so the accepted names are that function's, not this one's. They are not
+            uniform: most take `model_name` but `"mistral"` takes `model`, `"ollama"`
+            takes `url`, and the hosted backends take `api_key` or read a key from the
+            environment variable named by `api_key_env_var`.
 
     Returns:
-        embedding function
+        EmbeddingFunction: the chromaDB embedding function, ready to pass to a collection.
 
+    Raises:
+        ValueError: if `embedding_function_type` is not one of the known backends.
+        ImportError: if the backend's package is not installed, naming the extra that
+            provides it.
     """
     try:
         ef_cls = _EMEBEDDIG_FUNCTIONS[embedding_function_type]
@@ -55,9 +81,10 @@ def get_ef(embedding_function_type: EFType, **kwargs) -> EmbeddingFunction:
         return ef_cls(**kwargs)
     except (ImportError, ValueError) as e:
         if "not installed" in str(e) or isinstance(e, ImportError):
+            extra = _EXTRA.get(embedding_function_type, embedding_function_type)
             raise ImportError(
                 f"The {embedding_function_type!r} embedding backend needs an extra: "
-                f'pip install "rac4os[{_EXTRA[embedding_function_type]}]"'
+                f'pip install "rac4os[{extra}]"'
             ) from e
         raise
 
@@ -70,21 +97,24 @@ class VectorStore(Retriever):
     Parameters:
         collection_name (str): name of the collection to create/load
         chromadb_path (str): path of the persistent client to load or create
-        embedding_function_type (str): which backend embeds documents and
-            queries - "openai", "ollama" or "sentence_transformers".
+        embedding_function_type (EFType): which backend embeds documents and
+            queries - "sentence_transformers" (in-process), "ollama" (a server you
+            host), or "openai", "huggingface", "mistral", "gemini" (hosted APIs).
+            Each needs its own extra; see `get_ef`.
         embedding_batch_size (int): how many documents go per `collection.add`
             call. Raise it for a local model, keep it low for a remote API.
         **embedding_kwargs (Any): forwarded untouched to the chosen embedding
-            function, e.g. `model_name`, `url`, `api_key`. Both sides of a
-            collection go through the same model, so a collection is only
-            meaningful together with the model that built it.
+            function, e.g. `model_name`, `url`, `api_key` - and `model` rather
+            than `model_name` for "mistral". Both sides of a collection go through
+            the same model, so a collection is only meaningful together with the
+            model that built it.
     """
 
     def __init__(
         self,
         collection_name: str,
         chromadb_path: str,
-        embedding_function_type: Literal["openai", "ollama", "sentence_transformers"],
+        embedding_function_type: EFType,
         embedding_batch_size: int = 16,
         **embedding_kwargs,
     ) -> None:
@@ -119,7 +149,7 @@ class VectorStore(Retriever):
         """
         Fills the chromaDB clients collection with the contents, that will be searchable afterwards.
 
-        Paramters:
+        Parameters:
             ids (list[str]): ids of the given tuple
             documents (list[str]): documents to be indexed/vectorised
             metadatas (list[dict[str, Any]]): metadata of the documents to be inserted into the db
@@ -212,7 +242,7 @@ class VectorStore(Retriever):
         """
         Function for searching the indexed chromaDB collection of the classification system.
 
-        Paramters:
+        Parameters:
             query (str): query to search the collection
             k (int): number of DB entries to be returned
             where (dict[str,Any]|None): optional metadata filter which can be used to set contraints to the returned results. See chromaDB documentation for references.
