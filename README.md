@@ -53,11 +53,11 @@ pip install "rac4os[local] @ git+https://github.com/adimo20/rac4os.git"
 ```python
 from rac4os.classification_system import get_classification_system
 
-cs = get_classification_system("COICOP_2018")       # a taxonomy you registered
-cs.get_children("1010")
-# [Code(code='101010', description='Printing and copying paper', level=3, ...), ...]
-cs.get_code_trace("101010")
-# [('10', 'Office supplies and consumables'), ('1010', 'Paper and paper products'), ...]
+cs = get_classification_system("COICOP_2018")       # bundled with the package
+cs.get_children("01.1")
+# [Code(code='01.1.1', description='Cereals and cereal products (ND)', level=3, ...), ...]
+cs.get_code_trace("01.1.1")
+# [('01', 'Food and non-alcoholic beverages'), ('01.1', 'Food'), ('01.1.1', 'Cereals and cereal products (ND)')]
 ```
 
 ## Benchmark results
