@@ -11,6 +11,13 @@ pip install rac4os
 The core install covers only parsing and navigating taxonomies. Its dependencies are
 `pandas`, `openpyxl` and `dspy`.
 
+The supported version ranges are declared in
+[`pyproject.toml`](https://github.com/adimo20/rac4os/blob/master/pyproject.toml) and are
+not repeated here, so they cannot fall out of step with what is actually installed. The
+`dspy` range is the one worth reading before you pin anything: `rac4os` is a thin layer
+over it, and its internals have changed between minor releases. Both ends of every range
+— oldest allowed and newest allowed — are installed and tested on every push.
+
 To install the current state of `master` rather than the latest release, point pip at
 the repository instead. The same form works with any extra below, by putting the extra
 before the `@`:
@@ -46,20 +53,29 @@ will use:
     pip install "rac4os[ollama]"
     ```
 
-=== "OpenAI"
+=== "Hosted API"
 
-    Embeddings are computed by the hosted API. The smallest install, and the one that
-    sends your category labels and your items to a third party.
+    Embeddings are computed by a vendor's API: OpenAI (or openai compatible embeddings endpoint), the HuggingFace Inference API,
+    Mistral or Gemini. 
 
     ```bash
     pip install "rac4os[openai]"
+    pip install "rac4os[huggingface]"
+    pip install "rac4os[mistral]"
+    pip install "rac4os[gemini]"
     ```
 
-| Extra      | `embedding_function_type` | Embeddings computed        |
-| ---------- | ------------------------- | -------------------------- |
-| `local`    | `"sentence_transformers"` | in-process, on your machine |
-| `ollama`   | `"ollama"`                | by a self-hosted server     |
-| `openai`   | `"openai"`                | by the hosted API           |
+| Extra         | `embedding_function_type` | Embeddings computed         |
+| ------------- | ------------------------- | --------------------------- |
+| `local`       | `"sentence_transformers"` | in-process, on your machine |
+| `ollama`      | `"ollama"`                | by a server you host        |
+| `openai`      | `"openai"`                | by the hosted API           |
+| `huggingface` | `"huggingface"`           | by the HF Inference API     |
+| `mistral`     | `"mistral"`               | by the hosted API           |
+| `gemini`      | `"gemini"`                | by the hosted API           |
+
+`rac4os[huggingface]` installs only `chromadb`: that backend calls the Inference API
+over HTTP and needs no client library of its own.
 
 !!! tip
 

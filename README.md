@@ -1,5 +1,9 @@
 # rac4os — Retrieval Augmented Classification for Official Statistics
 
+[![PyPI](https://img.shields.io/pypi/v/rac4os)](https://pypi.org/project/rac4os/)
+[![Python versions](https://img.shields.io/pypi/pyversions/rac4os)](https://pypi.org/project/rac4os/)
+[![License: EUPL-1.2](https://img.shields.io/pypi/l/rac4os)](https://github.com/adimo20/rac4os/blob/master/LICENSE)
+
 **📖 Documentation: <https://rac4os.com/>**
 
 `rac4os` is an experimental package for applying Retrieval-Augmented Generation (RAG)
@@ -35,7 +39,8 @@ pip install "rac4os[local]"
 
 Python ≥ 3.12. The core install covers parsing and navigating taxonomies only; the
 retrieval-based approaches need one embedding backend — `[local]`
-(sentence-transformers, in-process), `[ollama]` or `[openai]`.
+(sentence-transformers, in-process), `[ollama]` (a server you host), or `[openai]`,
+`[huggingface]`, `[mistral]`, `[gemini]` (hosted APIs).
 
 To install the current state of `master` instead of the latest release:
 
@@ -48,11 +53,11 @@ pip install "rac4os[local] @ git+https://github.com/adimo20/rac4os.git"
 ```python
 from rac4os.classification_system import get_classification_system
 
-cs = get_classification_system("COICOP_2018")       # a taxonomy you registered
-cs.get_children("1010")
-# [Code(code='101010', description='Printing and copying paper', level=3, ...), ...]
-cs.get_code_trace("101010")
-# [('10', 'Office supplies and consumables'), ('1010', 'Paper and paper products'), ...]
+cs = get_classification_system("COICOP_2018")       # bundled with the package
+cs.get_children("01.1")
+# [Code(code='01.1.1', description='Cereals and cereal products (ND)', level=3, ...), ...]
+cs.get_code_trace("01.1.1")
+# [('01', 'Food and non-alcoholic beverages'), ('01.1', 'Food'), ('01.1.1', 'Cereals and cereal products (ND)')]
 ```
 
 ## Benchmark results
@@ -116,7 +121,7 @@ Licensed under the EUPL v. 1.2
 @software{montag_rac4os,
   author  = {Montag, Adrian},
   title   = {{rac4os}: Retrieval Augmented Classification for Official Statistics},
-  version = {0.2.16},
+  version = {0.2.17},
   year    = {2026},
   url     = {https://github.com/adimo20/rac4os},
   license = {EUPL-1.2}

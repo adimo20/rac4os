@@ -1,4 +1,5 @@
 """Classification systems: navigation API, every bundled dataset, registration."""
+
 import pytest
 
 from rac4os.classification_system import registry as cs_registry
@@ -6,6 +7,7 @@ from rac4os.classification_system.mapping import mapping
 from rac4os.classification_system.registry import get_classification_system
 
 ALL_KEYS = [k for k in mapping]
+
 
 @pytest.fixture(scope="module")
 def systems():
@@ -16,12 +18,14 @@ def systems():
         if name not in cache:
             cache[name] = get_classification_system(name)
         return cache[name]
+
     return get
 
 
 # ---------------------------------------------------------------------------
 # children of known codes (existing tests)
 # ---------------------------------------------------------------------------
+
 
 @pytest.mark.parametrize(
     "input_code, formatted_output",
@@ -56,11 +60,25 @@ def test_classification_system_icatus(systems, input_code, formatted_output):
         ("01", ["01.1", "01.2", "01.3"]),
         ("02", ["02.1", "02.2", "02.3", "02.4"]),
         ("12", ["12.1", "12.2"]),
-        ("01.1", ["01.1.1", "01.1.2", "01.1.3", "01.1.4",
-                  "01.1.5", "01.1.6", "01.1.7", "01.1.8", "01.1.9"]),
+        (
+            "01.1",
+            [
+                "01.1.1",
+                "01.1.2",
+                "01.1.3",
+                "01.1.4",
+                "01.1.5",
+                "01.1.6",
+                "01.1.7",
+                "01.1.8",
+                "01.1.9",
+            ],
+        ),
         ("07.1", ["07.1.1", "07.1.2", "07.1.3", "07.1.4"]),
-        ("01.1.1", ["01.1.1.1", "01.1.1.2", "01.1.1.3",
-                    "01.1.1.4", "01.1.1.5", "01.1.1.9"]),
+        (
+            "01.1.1",
+            ["01.1.1.1", "01.1.1.2", "01.1.1.3", "01.1.1.4", "01.1.1.5", "01.1.1.9"],
+        ),
         ("02.1.1.0", []),
         ("12.6.1", []),
     ],
@@ -78,6 +96,7 @@ def test_classification_system_sea_children_keep_the_space(systems):
 # ---------------------------------------------------------------------------
 # navigation API, on the bundled SEA and on the custom fiction system
 # ---------------------------------------------------------------------------
+
 
 def test_get_code_returns_code_object(systems):
     c = systems("SEA_2021").get_code("0111 1")
@@ -114,7 +133,9 @@ def test_get_root_categories_shape(systems):
 
 
 def test_add_code_with_parent(fiction):
-    fiction.add_code({"code": "114", "description": "Grey Jedi", "level": 3}, parent="11")
+    fiction.add_code(
+        {"code": "114", "description": "Grey Jedi", "level": 3}, parent="11"
+    )
     assert fiction.get_code("114").description == "Grey Jedi"
     assert "114" in [c.code for c in fiction.get_children("11")]
 
@@ -127,6 +148,7 @@ def test_add_code_with_new_parent_key(fiction):
 # ---------------------------------------------------------------------------
 # every bundled dataset loads and is internally consistent
 # ---------------------------------------------------------------------------
+
 
 @pytest.mark.parametrize("name", ALL_KEYS)
 def test_every_mapped_system_loads(systems, name):
@@ -141,10 +163,10 @@ def test_codes_are_unique(systems, name):
     assert len(codes) == len(set(codes))
 
 
-
 # ---------------------------------------------------------------------------
 # lookup and registration
 # ---------------------------------------------------------------------------
+
 
 def test_unknown_name_raises_value_error():
     with pytest.raises(ValueError, match="Unknown format"):
@@ -168,7 +190,10 @@ def test_registration_does_not_leak_between_tests():
 
 
 def test_register_decorator_adds_system(monkeypatch):
-    from rac4os.classification_system.BaseClassificationSystem import ClassificationSystem
+    from rac4os.classification_system.BaseClassificationSystem import (
+        ClassificationSystem,
+    )
+
     monkeypatch.setattr(cs_registry, "_REGISTRY_CS", dict(cs_registry._REGISTRY_CS))
 
     @cs_registry.register("MY_SYSTEM")
@@ -185,10 +210,17 @@ def test_register_decorator_adds_system(monkeypatch):
 def test_bundled_icatus_class_works_for_fiction(monkeypatch):
     """Prefix codes need no new class: the ICATUS system + JSON loader is enough."""
     from pathlib import Path
-    FICTION_JSON = Path(__file__).parent / "resources" / "fiction.json"
-    monkeypatch.setitem(mapping, "FICTION_VIA_ICATUS", {
-        "classification_system": "ICATUS", "loader_name": "JSON",
-        "data_path": FICTION_JSON, "metadata": {},
-    })
+
+    FICTION_JSON = Path(__file__).parent / "resources" / "test_fiction.json"
+    monkeypatch.setitem(
+        mapping,
+        "FICTION_VIA_ICATUS",
+        {
+            "classification_system": "ICATUS",
+            "loader_name": "JSON",
+            "data_path": FICTION_JSON,
+            "metadata": {},
+        },
+    )
     cs = get_classification_system("FICTION_VIA_ICATUS")
     assert [c.code for c in cs.get_children("1")] == ["11", "12", "13"]

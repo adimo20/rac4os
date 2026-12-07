@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rac4os"
-version = "0.2.16"
+version = "0.2.17"
 description = "Retrieval-augmented classification of free text into hierarchical statistical taxonomies"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -30,18 +30,25 @@ classifiers = [
     "Programming Language :: Python :: 3.14",   
     "Operating System :: OS Independent"
 ]
-dependencies = ["pandas>=2.2.0", "openpyxl>=3.1", "dspy>=3.0,<3.5"]
+# The dspy cap is "tested up to", not a known incompatibility: rac4os is a thin
+# layer over dspy and its internals have changed within minors before. CI installs
+# the newest allowed version, so raising it is what tests the next one.
+dependencies = ["pandas>=2.2.0", "openpyxl>=3.1", "dspy>=3.0,<3.6"]
 
 [project.optional-dependencies]
-local  = ["chromadb>=1.0", "sentence-transformers>=3.0"]
-ollama = ["chromadb>=1.0", "ollama>=0.3"]
-openai = ["chromadb>=1.0", "openai>=1.0"]
-test   = ["chromadb>=1.0", "pytest>=8.0", "pytest-socket>=0.7"]
+local  = ["chromadb>=1.5.5", "sentence-transformers>=3.0"]
+ollama = ["chromadb>=1.5.5", "ollama>=0.3"]
+openai = ["chromadb>=1.5.5", "openai>=1.0"]
+huggingface = ["chromadb>=1.5.5"]
+mistral = ["chromadb>=1.5.5", "mistralai>=1.0"]
+gemini  = ["chromadb>=1.5.5", "google-genai>=1.0"]
+test   = ["chromadb>=1.5.5", "pytest>=8.0", "pytest-socket>=0.7"]
 
 [project.urls]
 Documentation = "https://rac4os.com/"
 Source = "https://github.com/adimo20/rac4os"
 Issues = "https://github.com/adimo20/rac4os/issues"
+Changelog = "https://github.com/adimo20/rac4os/blob/master/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 where = ["."]

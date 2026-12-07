@@ -14,7 +14,15 @@ from rac4os.classification_system.mapping import mapping
 ROOT = Path(__file__).parent.parent
 
 
-OPTIONAL = ("chromadb", "sentence_transformers", "ollama", "openai", "torch")
+OPTIONAL = (
+    "chromadb",
+    "sentence_transformers",
+    "ollama",
+    "openai",
+    "torch",
+    "mistralai",
+    "google.genai",
+)
 
 
 def test_version_is_a_string():
@@ -61,11 +69,14 @@ def _distributions(requirements) -> set[str]:
     return {Requirement(r).name for r in requirements}
 
 
+BACKEND_EXTRAS = ("local", "ollama", "openai", "huggingface", "mistral", "gemini")
+
+
 def test_optional_extras_are_declared():
     pyproject = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
     extras = pyproject["project"]["optional-dependencies"]
-    assert {"local", "ollama", "openai"} <= set(extras)
-    for name in ("local", "ollama", "openai"):
+    assert set(BACKEND_EXTRAS) <= set(extras)
+    for name in BACKEND_EXTRAS:
         assert "chromadb" in _distributions(extras[name]), (
             f"extra {name!r} must work on its own"
         )
@@ -79,12 +90,19 @@ def test_every_dependency_has_a_lower_bound():
     The dependency-floor CI job resolves to the oldest version each bound allows,
     so an unbounded requirement sends it back to a package's first ever release.
     """
-    project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]
+    project = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))[
+        "project"
+    ]
     unbounded = [
         r
-        for group in [project["dependencies"], *project["optional-dependencies"].values()]
+        for group in [
+            project["dependencies"],
+            *project["optional-dependencies"].values(),
+        ]
         for r in group
-        if not any(s.operator in (">=", "==", "~=", ">") for s in Requirement(r).specifier)
+        if not any(
+            s.operator in (">=", "==", "~=", ">") for s in Requirement(r).specifier
+        )
     ]
     assert not unbounded, f"no lower bound declared for: {unbounded}"
 

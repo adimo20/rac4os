@@ -24,7 +24,7 @@ def parallel_inference(
     ```
     The classifier module must already be initialised before you can insert it here.
 
-    Paramters:
+    Parameters:
         module (dspy.Module): a classifier the package provides, that inherits from dpsy.Module
         inputs (dict[Any]): the inputs the classifier should process
         num_threads (int): number of concurrent instances that process the inputs

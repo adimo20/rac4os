@@ -50,15 +50,6 @@ jobs:
                  -q -ra
 
   floor:
-    # Does ">=" in pyproject mean anything? This job installs the OLDEST version
-    # of every direct dependency that the declared bounds still allow, and runs
-    # the suite against it. Without it, the lower bounds are guesswork: the
-    # resolver always hands you the newest, so nothing ever exercises the floor.
-    #
-    # --resolution lowest-direct floors our OWN dependencies but lets their
-    # transitive ones resolve normally. Plain "lowest" would also drag every
-    # sub-dependency back to its first release, which breaks on packages nobody
-    # claims to support and tells you nothing about this package.
     name: oldest supported dependencies
     runs-on: ubuntu-latest
     steps:

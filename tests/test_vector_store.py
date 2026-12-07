@@ -2,7 +2,11 @@
 
 import importlib
 import json
+import re
 import sys
+import tomllib
+from pathlib import Path
+from typing import get_args
 
 import pytest
 
@@ -44,6 +48,9 @@ def test_get_ef_forwards_kwargs(fake_ef):
         ("ollama", "ollama"),
         ("openai", "openai"),
         ("sentence_transformers", "local"),
+        ("huggingface", "huggingface"),
+        ("mistral", "mistral"),
+        ("gemini", "gemini"),
     ],
 )
 @pytest.mark.parametrize(
@@ -62,6 +69,72 @@ def test_get_ef_missing_package_points_to_the_right_extra(
     monkeypatch.setitem(vs._EMEBEDDIG_FUNCTIONS, backend, raises)
     with pytest.raises(ImportError, match=rf'pip install "rac4os\[{extra}\]"'):
         get_ef(backend)
+
+
+# ---------------------------------------------------------------------------
+# the backend table has to stay consistent with itself and with pyproject
+# ---------------------------------------------------------------------------
+
+BACKENDS = sorted(vs._EMEBEDDIG_FUNCTIONS)
+
+
+def test_every_backend_is_in_the_eftype_literal():
+    """EFType is what callers type against, so a backend missing from it is
+    invisible to a type checker even though get_ef would accept it."""
+    assert set(get_args(vs.EFType)) == set(BACKENDS)
+
+
+@pytest.mark.parametrize("backend", BACKENDS)
+def test_every_backend_names_an_extra(backend):
+    """get_ef points a user at _EXTRA[backend] when the backend's package is
+    missing. A backend with no entry would raise KeyError instead."""
+    assert backend in vs._EXTRA
+
+
+@pytest.mark.parametrize("backend", BACKENDS)
+def test_every_named_extra_exists_in_pyproject(backend):
+    """The extra named in the error message must be installable: `pip install
+    "rac4os[huggingface]"` is useless advice if no such extra is declared."""
+    pyproject = tomllib.loads(
+        (Path(__file__).parent.parent / "pyproject.toml").read_text(encoding="utf-8")
+    )
+    assert vs._EXTRA[backend] in pyproject["project"]["optional-dependencies"]
+
+
+# A backend is installed by the extra of the same name. The one exception is
+# sentence_transformers, whose extra is called "local" because it is the backend
+# that runs in-process.
+EXTRA_ALIASES = {"sentence_transformers": "local"}
+
+
+@pytest.mark.parametrize("backend", BACKENDS)
+def test_backend_maps_to_its_own_extra(backend):
+    """Naming the wrong existing extra is worse than naming none: it sends the
+    user to install a package their backend does not use. huggingface is the
+    Inference API over httpx, not the in-process `local` backend."""
+    assert vs._EXTRA[backend] == EXTRA_ALIASES.get(backend, backend)
+
+
+def test_import_error_message_names_only_real_extras():
+    """The module-level ImportError lists extras to install; each must exist."""
+    pyproject = tomllib.loads(
+        (Path(__file__).parent.parent / "pyproject.toml").read_text(encoding="utf-8")
+    )
+    declared = set(pyproject["project"]["optional-dependencies"])
+    source = Path(vs.__file__).read_text(encoding="utf-8")
+    message = source.split("raise ImportError(", 1)[1].split(") from e", 1)[0]
+    named = set(re.findall(r'rac4os\[(\w+)\]', message))
+    assert named, "the import error should name the extras to install"
+    assert named <= declared, f"message names undeclared extras: {named - declared}"
+
+
+@pytest.mark.parametrize("backend", BACKENDS)
+def test_get_ef_resolves_each_backend_to_a_chromadb_class(backend):
+    """Every entry maps to a real chromadb embedding function, not a typo."""
+    import chromadb.utils.embedding_functions as chroma_efs
+
+    cls = vs._EMEBEDDIG_FUNCTIONS[backend]
+    assert getattr(chroma_efs, cls.__name__, None) is cls
 
 
 def test_get_ef_other_value_errors_are_not_rewritten(monkeypatch):
