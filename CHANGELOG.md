@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [0.2.17] - 2026-12-07
 
 ### Added
+
 - Three new embedding backends for `VectorStore`: `"huggingface"` (HF Inference API),
   `"mistral"` and `"gemini"`, each installed with the extra of the same name:
   `pip install "rac4os[huggingface]"`, `"rac4os[mistral]"` or `"rac4os[gemini]"`.
@@ -16,16 +17,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   differing keyword arguments each backend takes (for example `model` instead of
   `model_name` for `"mistral"`).
 - PyPI, Python version and licence badges in the README.
+- A link to this changelog on the PyPI project page.
 
 ### Changed
+
 - All embedding extras now require `chromadb>=1.5.5` (previously `>=1.0`).
   Installing or upgrading rac4os with an extra will upgrade an older chromadb.
+- `dspy` 3.5 is now supported (the cap was raised from `<3.5` to `<3.6`).
 
 ### Fixed
+
 - The README's first example now uses the bundled `COICOP_2018` instead of a
   taxonomy that doesn't ship with the package.
 - The README benchmark section gave the wrong share for the subsample (now 20%).
 - Typos in docstrings shown in the API reference.
+- The source distribution now includes the test fixtures, so the test suite
+  runs from the sdist.
 
 ## [0.2.16] - 2026-12-04
 
