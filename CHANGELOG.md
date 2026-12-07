@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.18] - 2026-12-07
+
+### Fixed
+- Installing rac4os with dspy 3.5 left out `litellm`, so every model call failed
+  with "litellm is required to use dspy.LM". rac4os now requires `dspy[litellm]`.
+
 ## [0.2.17] - 2026-12-07
 
 ### Added
@@ -38,5 +44,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 First release on PyPI.
 
+[0.2.18]: https://github.com/adimo20/rac4os/compare/v0.2.17...v0.2.18
 [0.2.17]: https://github.com/adimo20/rac4os/compare/v0.2.16...v0.2.17
 [0.2.16]: https://github.com/adimo20/rac4os/releases/tag/v0.2.16
