@@ -30,7 +30,10 @@ classifiers = [
     "Programming Language :: Python :: 3.14",   
     "Operating System :: OS Independent"
 ]
-dependencies = ["pandas>=2.2.0", "openpyxl>=3.1", "dspy>=3.0,<3.5"]
+# The dspy cap is "tested up to", not a known incompatibility: rac4os is a thin
+# layer over dspy and its internals have changed within minors before. CI installs
+# the newest allowed version, so raising it is what tests the next one.
+dependencies = ["pandas>=2.2.0", "openpyxl>=3.1", "dspy>=3.0,<3.6"]
 
 [project.optional-dependencies]
 local  = ["chromadb>=1.5.5", "sentence-transformers>=3.0"]
