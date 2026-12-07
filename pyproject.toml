@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rac4os"
-version = "0.2.17"
+version = "0.2.18"
 description = "Retrieval-augmented classification of free text into hierarchical statistical taxonomies"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -33,7 +33,7 @@ classifiers = [
 # The dspy cap is "tested up to", not a known incompatibility: rac4os is a thin
 # layer over dspy and its internals have changed within minors before. CI installs
 # the newest allowed version, so raising it is what tests the next one.
-dependencies = ["pandas>=2.2.0", "openpyxl>=3.1", "dspy>=3.0,<3.6"]
+dependencies = ["pandas>=2.2.0", "openpyxl>=3.1", "dspy[litellm]>=3.0,<3.6"]
 
 [project.optional-dependencies]
 local  = ["chromadb>=1.5.5", "sentence-transformers>=3.0"]
