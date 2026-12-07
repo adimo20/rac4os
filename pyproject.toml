@@ -48,6 +48,7 @@ test   = ["chromadb>=1.5.5", "pytest>=8.0", "pytest-socket>=0.7"]
 Documentation = "https://rac4os.com/"
 Source = "https://github.com/adimo20/rac4os"
 Issues = "https://github.com/adimo20/rac4os/issues"
+Changelog = "https://github.com/adimo20/rac4os/blob/master/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 where = ["."]

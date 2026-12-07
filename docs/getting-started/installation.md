@@ -11,6 +11,13 @@ pip install rac4os
 The core install covers only parsing and navigating taxonomies. Its dependencies are
 `pandas`, `openpyxl` and `dspy`.
 
+The supported version ranges are declared in
+[`pyproject.toml`](https://github.com/adimo20/rac4os/blob/master/pyproject.toml) and are
+not repeated here, so they cannot fall out of step with what is actually installed. The
+`dspy` range is the one worth reading before you pin anything: `rac4os` is a thin layer
+over it, and its internals have changed between minor releases. Both ends of every range
+— oldest allowed and newest allowed — are installed and tested on every push.
+
 To install the current state of `master` rather than the latest release, point pip at
 the repository instead. The same form works with any extra below, by putting the extra
 before the `@`:
