@@ -1,5 +1,9 @@
 # rac4os — Retrieval Augmented Classification for Official Statistics
 
+[![PyPI](https://img.shields.io/pypi/v/rac4os)](https://pypi.org/project/rac4os/)
+[![Python versions](https://img.shields.io/pypi/pyversions/rac4os)](https://pypi.org/project/rac4os/)
+[![License: EUPL-1.2](https://img.shields.io/pypi/l/rac4os)](https://github.com/adimo20/rac4os/blob/master/LICENSE)
+
 **📖 Documentation: <https://rac4os.com/>**
 
 `rac4os` is an experimental package for applying Retrieval-Augmented Generation (RAG)
