@@ -104,6 +104,27 @@ class BaseRAGAgent(dspy.Module):
             field for field in signature.output_fields if "code" in field
         )
 
+    def _check_inputs(self, kwargs: dict[str, Any]) -> None:
+        missing = set(self.signature.input_fields) - kwargs.keys()
+        if missing:
+            raise ValueError(f"Missing input fields: {sorted(missing)}")
+
+    def _check_code(self, prediction: dspy.Prediction) -> dspy.Prediction:
+
+        if not self.output_validation:
+            prediction.status = "no_validation"
+            return prediction
+
+        predicted_code = prediction.get(self.output_code_key)
+
+        prediction.status = (
+            "valid_code"
+            if self.classification_system.is_valid_code(code=predicted_code)
+            else "invalid_code"
+        )
+
+        return prediction
+
     def forward(self, **kwargs: Any) -> dspy.Prediction:
         """
         Classify one item.
@@ -131,23 +152,20 @@ class BaseRAGAgent(dspy.Module):
         Raises:
             ValueError: if an input field declared by the signature was not passed.
         """
-        missing = set(self.signature.input_fields) - kwargs.keys()
-        if missing:
-            raise ValueError(f"Missing input fields: {sorted(missing)}")
+        self._check_inputs(kwargs)
 
         with dspy.context(lm=self.lm, track_usage=True):
             prediction = self.agent(**kwargs)
 
-        if not self.output_validation:
-            prediction.status = "no_validation"
-            return prediction
+        return self._check_code(prediction)
 
-        predicted_code = prediction.get(self.output_code_key)
+    async def aforward(self, **kwargs: Any) -> dspy.Prediction:
+        """
+        Async twin of forwards
+        """
+        self._check_inputs(kwargs)
 
-        prediction.status = (
-            "valid_code"
-            if self.classification_system.is_valid_code(code=predicted_code)
-            else "invalid_code"
-        )
+        with dspy.context(lm=self.lm, track_usage=True):
+            prediction = await self.agent.acall(**kwargs)
 
-        return prediction
+        return self._check_code(prediction)
